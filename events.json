@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T06:54:01+08:00",
+  "updatedAt": "2026-11-29T07:15:31+08:00",
   "publishers": [
     {
       "name": "MONTSAME",
@@ -364,6 +364,26 @@
       "image": "https://assets.mnb.mn/media/2026/11/cbb300a95654-926215610-3554261371428300-3295994879767246106-n.full.webp"
     },
     {
+      "id": "mnb-2026-11-26-tusgaar-togtnol-2026-exhibition",
+      "title": "«Тусгаар тогтнол-2026» дүрслэх урлагийн үзэсгэлэн",
+      "titleMn": "«Тусгаар тогтнол-2026» дүрслэх урлагийн үзэсгэлэн",
+      "titleEn": "Independence 2026 fine arts exhibition",
+      "start": "2026-11-26",
+      "end": "2026-11-30",
+      "allDay": true,
+      "location": "МУЭ-ийн арт галерей",
+      "locationEn": "Union of Mongolian Artists Art Gallery",
+      "description": "The fifth yearly \"Independence\" exhibition, held under the patronage of the President of Mongolia, with 70 of the year's best works across the visual arts. On until 30 November.",
+      "category": "Arts & Museums",
+      "tags": [
+        "exhibition",
+        "art",
+        "үзэсгэлэн"
+      ],
+      "url": "https://www.mnb.mn/article/tusgaar-togtnol-2026-durslekh-urlagiin-uzesgelen-neeltee-khiilee-1249",
+      "sourceName": "MNB"
+    },
+    {
       "id": "ticketmn-2026-11-26-tengeriin-khuu",
       "title": "\"ТЭНГЭРИЙН ХҮҮ\" ЖҮЖИГ",
       "titleMn": "Тэнгэрийн хүү",
@@ -432,6 +452,27 @@
       "image": "https://talon-bucket-s3.s3.ap-southeast-1.amazonaws.com/event-groups/e8171fdd-71d9-419f-a873-c7030551cba9/1b180502-c969-48d8-b16e-617cb585baa3.webp"
     },
     {
+      "id": "mnb-2026-11-27-tsog-khiimoriin-shuteen-exhibition",
+      "title": "«Цог хийморийн шүтээн» үзэсгэлэн",
+      "titleMn": "«Цог хийморийн шүтээн» хүндэтгэлийн үзэсгэлэн",
+      "titleEn": "Tsog Khiimoriin Shuteen: Tsogmagnai memorial exhibition",
+      "start": "2026-11-27",
+      "end": "2026-12-14",
+      "allDay": true,
+      "location": "ССАЖЗЯ-ны үзэсгэлэнгийн танхим",
+      "locationEn": "Exhibition hall of the Ministry of Culture, Sports, Tourism and Youth",
+      "description": "A memorial exhibition for the renowned sculptor N. Tsogmagnai, showing his work, mainly sculptures of Mongolian horses. On until 14 December.",
+      "category": "Arts & Museums",
+      "tags": [
+        "exhibition",
+        "sculpture",
+        "horses",
+        "үзэсгэлэн"
+      ],
+      "url": "https://www.mnb.mn/article/tsog-khiimoriin-shuteen-uzesgelen-delgegdlee-8815",
+      "sourceName": "MNB"
+    },
+    {
       "id": "ticketmn-2026-11-29-uchirtai-gurvan-tolgoi",
       "title": "«Учиртай гурван толгой» дуурь",
       "titleMn": "«Учиртай гурван толгой» дуурь",
@@ -496,6 +537,26 @@
       "lat": 47.917851,
       "lng": 106.935278,
       "image": "https://news.mn/wp-content/uploads/2025/04/buh.jpg"
+    },
+    {
+      "id": "bilet-2026-11-29-erdene-duuregch-van",
+      "title": "«Эрдэнэ дүүрэгч ван» дуулалт жүжиг",
+      "titleMn": "«Эрдэнэ дүүрэгч ван» дуулалт жүжиг",
+      "titleEn": "Erdene Duuregch Van: a sung drama",
+      "start": "2026-11-29T18:00",
+      "allDay": false,
+      "location": "Монгол Улсын Хүүхэлдэйн Театр",
+      "locationEn": "Mongolian State Puppet Theatre",
+      "description": "A sung drama in two acts about Khotgoid Erdene Düüregch Van, deputy minister of the army in the Bogd Khan era, adapted by S. Dashnyam from O. Elbegtögs' award-winning novel.",
+      "cost": "from 30,000₮",
+      "category": "Music & Performance",
+      "tags": [
+        "theatre",
+        "history",
+        "жүжиг"
+      ],
+      "url": "https://bilet.mn/e/ext-ticket-mn-cd7cbbe6c3e6",
+      "sourceName": "bilet.mn"
     },
     {
       "id": "ticketmn-2026-11-30-khoimor-egshiglen",
@@ -583,7 +644,8 @@
       "sourceName": "bilet.mn",
       "lat": 47.915201,
       "lng": 106.917441,
-      "image": "https://api.fatcatjazzclub.com/images/2hi7o6ptkvvhfbp3bq14rak09vx0wauoiopn.jpeg"
+      "image": "https://api.fatcatjazzclub.com/images/2hi7o6ptkvvhfbp3bq14rak09vx0wauoiopn.jpeg",
+      "end": "2026-12-05"
     },
     {
       "id": "ticketmn-2026-12-02-vienna-gala-concert",
