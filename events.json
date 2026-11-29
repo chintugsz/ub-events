@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T07:15:31+08:00",
+  "updatedAt": "2026-11-30T06:54:36+08:00",
   "publishers": [
     {
       "name": "MONTSAME",
@@ -170,34 +170,6 @@
       "image": "https://www.artavenue.mn/uploads/6/9/6/3/69639339/img-6218.jpeg"
     },
     {
-      "id": "eventx-2026-10-30-amitny-ferm",
-      "title": "Амьтны ферм",
-      "titleMn": "Амьтны ферм",
-      "titleEn": "Animal Farm (meta-drama)",
-      "start": "2026-10-30T19:00",
-      "end": "2026-11-29",
-      "allDay": false,
-      "location": "Тусгаар тогтнолын ордон",
-      "locationEn": "Independence Palace",
-      "description": "Meta-drama based on George Orwell's \"Animal Farm\", directed by T. Tsend-Ayush. The run is extended to 29 November, with shows every Friday, Saturday and Sunday at 19:00. Each performance runs about 2 hours.",
-      "cost": "Партер 80,000₮ / Партер L 60,000₮ / Бэльтаж 40,000₮",
-      "category": "Music & Performance",
-      "tags": [
-        "theatre",
-        "Orwell",
-        "drama",
-        "play",
-        "жүжиг",
-        "мета драм",
-        "театр"
-      ],
-      "url": "https://www.ticket.mn/event/3333",
-      "sourceName": "Ticket.mn",
-      "lat": 47.918775,
-      "lng": 106.921609,
-      "image": "https://d12slmbmp0aiwz.cloudfront.net/1600x900_9bf87aab1b.jpg"
-    },
-    {
       "id": "ticketmn-2026-11-04-nomadic-legend",
       "title": "\"NOMADIC LEGEND\" Ардын Урлаг, Өв Соёлын тоглолт",
       "titleMn": "Nomadic Legend ардын урлаг, өв соёлын тоглолт",
@@ -218,52 +190,6 @@
       "url": "https://www.ticket.mn/event/2607",
       "sourceName": "Ticket.mn",
       "image": "https://www.ticket.mn/files/concerts/images/ticket_1_QABYOLS_nBG9Bjm_AJKEwtx_28YUSQj.webp"
-    },
-    {
-      "id": "mnb-2026-11-10-munkh-tengeriin-bichig-2026",
-      "title": "«Мөнх тэнгэрийн бичиг-2026» үзэсгэлэн",
-      "titleMn": "«Мөнх тэнгэрийн бичиг-2026» үзэсгэлэн",
-      "titleEn": "Eternal Sky Script 2026: Mongolian calligraphy exhibition",
-      "start": "2026-11-10",
-      "end": "2026-11-29",
-      "allDay": true,
-      "location": "Хүүхдийн урлан бүтээх төв, «ОРД» арт галерей",
-      "locationEn": "ORD Art Gallery, Mongolian Children's Creativity Centre",
-      "description": "An international Mongolian calligraphy exhibition held on the President's initiative, with more than 200 works from Mongolia, Buryatia, Kalmykia, Inner Mongolia and the Czech Republic. On until 29 November.",
-      "category": "Arts & Museums",
-      "tags": [
-        "exhibition",
-        "calligraphy",
-        "Mongolian script",
-        "монгол бичиг",
-        "үзэсгэлэн"
-      ],
-      "url": "https://www.mnb.mn/article/munkh-tengeriin-bichig-2026-uzesgelengiin-shildeg-buteeliin-ezed-todorchee-6851",
-      "sourceName": "MNB",
-      "image": "https://assets.mnb.mn/media/2026/11/5a25d1570aee-898420960-891248037345816-7032238489918375518-n.full.webp"
-    },
-    {
-      "id": "ticketmn-2026-11-21-love-letters",
-      "title": "\"Love Letters\" романтик драмын жүжиг",
-      "titleMn": "\"Love Letters\" романтик драмын жүжиг",
-      "titleEn": "Love Letters (romantic drama)",
-      "start": "2026-11-21",
-      "end": "2026-11-29",
-      "allDay": true,
-      "location": "Чингис хаан зочид буудал \"Өргөө\" танхим",
-      "locationEn": "Chinggis Khaan Hotel, Urguu hall",
-      "description": "Romantic drama staged by the Mongol theatre, on 21, 22, 28 and 29 November.",
-      "category": "Music & Performance",
-      "tags": [
-        "theatre",
-        "romantic drama",
-        "жүжиг",
-        "театр",
-        "Монгол театр"
-      ],
-      "url": "https://www.ticket.mn/event/3292",
-      "sourceName": "Ticket.mn",
-      "image": "https://www.ticket.mn/files/concerts/sliders/Ticket-1200x630-copy-1-_6084.jpg"
     },
     {
       "id": "urlag-2026-11-21-evening-museum-socialism",
@@ -289,30 +215,6 @@
       "lat": 47.920838,
       "lng": 106.915355,
       "image": "https://urlag.mn/wp-content/uploads/2026/11/849161361_28580265641637291_1615130788737943141_n.jpg"
-    },
-    {
-      "id": "urlag-2026-11-21-irmuun-bosoo-khundlun",
-      "title": "Ө.Ирмүүн: «Босоо · Хөндлөн»",
-      "titleMn": "Ө.Ирмүүний «Босоо · Хөндлөн» бие даасан үзэсгэлэн",
-      "titleEn": "Irmuun: Vertical · Horizontal",
-      "start": "2026-11-21",
-      "end": "2026-11-29",
-      "allDay": true,
-      "location": "Б контемпорари арт галерей",
-      "locationEn": "B Contemporary Art Gallery",
-      "description": "A solo show by Ö. Irmüün that uses text, images and marks to reflect on language, the passing of time and cultural memory. On until 29 November.",
-      "category": "Arts & Museums",
-      "tags": [
-        "exhibition",
-        "contemporary art",
-        "gallery",
-        "үзэсгэлэн"
-      ],
-      "url": "https://urlag.mn/post/163138",
-      "sourceName": "Urlag.mn",
-      "lat": 47.929437,
-      "lng": 106.928734,
-      "image": "https://urlag.mn/wp-content/uploads/2026/11/904513062_1809668310728329_7880157700523062726_n.jpg"
     },
     {
       "id": "ikon-2026-11-22-gamma-30-photo-exhibition",
@@ -385,31 +287,6 @@
       "image": "https://assets.mnb.mn/media/2026/11/2734e1f1a295-930414715-29925420917093232-9070354451786543164-n.full.webp"
     },
     {
-      "id": "ticketmn-2026-11-26-tengeriin-khuu",
-      "title": "\"ТЭНГЭРИЙН ХҮҮ\" ЖҮЖИГ",
-      "titleMn": "Тэнгэрийн хүү",
-      "titleEn": "Son of Heaven (historical epic play)",
-      "start": "2026-11-26",
-      "end": "2026-11-29",
-      "allDay": true,
-      "location": "Улсын Драмын Эрдмийн Театр",
-      "locationEn": "State Academic Drama Theatre",
-      "description": "A historical epic play about Modun Shanyu, ruler of the Xiongnu state, by B. Tsognemekh. On 26 to 29 November.",
-      "category": "Music & Performance",
-      "tags": [
-        "theatre",
-        "drama",
-        "history",
-        "жүжиг",
-        "театр"
-      ],
-      "url": "https://www.ticket.mn/event/2264",
-      "sourceName": "Ticket.mn",
-      "lat": 47.914621,
-      "lng": 106.914258,
-      "image": "https://www.ticket.mn/files/concerts/sliders/%D0%A2_1.png"
-    },
-    {
       "id": "urlag-2026-11-26-khonin-nuga-exhibition",
       "title": "«Хонин нуга» байгалийн судалбар үзэсгэлэн",
       "titleMn": "«Хонин нуга» байгалийн судалбар уран бүтээлийн хамтарсан үзэсгэлэн",
@@ -473,93 +350,6 @@
       "url": "https://www.mnb.mn/article/tsog-khiimoriin-shuteen-uzesgelen-delgegdlee-8815",
       "sourceName": "MNB",
       "image": "https://assets.mnb.mn/media/2026/11/a4cd33d6890d-2w46opvb8bhwygk207hmdnygsplytfphjmp44386ie5gprvwjhbsuegzsogekfcl.full.webp"
-    },
-    {
-      "id": "ticketmn-2026-11-29-uchirtai-gurvan-tolgoi",
-      "title": "«Учиртай гурван толгой» дуурь",
-      "titleMn": "«Учиртай гурван толгой» дуурь",
-      "titleEn": "The Three Fateful Hills (opera)",
-      "start": "2026-11-29",
-      "allDay": true,
-      "location": "Цэргийн дуу бүжгийн эрдмийн чуулга",
-      "locationEn": "Military Song and Dance Academic Ensemble",
-      "description": "B. Damdinsuren's classic opera, staged for the 120th anniversary of D. Natsagdorj's birth with the prize winners of the 8th competition for the best role in this opera and artists of the State Opera and Ballet Theatre.",
-      "category": "Music & Performance",
-      "tags": [
-        "opera",
-        "classical",
-        "дуурь"
-      ],
-      "url": "https://www.ticket.mn/event/3363",
-      "sourceName": "Ticket.mn",
-      "image": "https://www.ticket.mn/files/concerts/sliders/AIMAG-TsERGIIN-TsOLTOI-BOLON-ZALUU-BOKhChUUDIIN-BARILDAAN-33.png"
-    },
-    {
-      "id": "fiba-2026-11-29-asia-cup-pre-qualifiers",
-      "title": "FIBA Asia Cup 2029 Pre-Qualifiers: Group F (29 Nov)",
-      "titleMn": "Сагсан бөмбөгийн Азийн цом 2029-ийн урьдчилсан шат, F хэсэг (11/29)",
-      "titleEn": "FIBA Asia Cup 2029 Pre-Qualifiers: Group F (29 Nov)",
-      "start": "2026-11-29T13:00",
-      "allDay": false,
-      "location": "MBank arena, Ulaanbaatar",
-      "locationEn": "M Bank Arena",
-      "description": "Second-round men's national-team qualifiers hosted in Ulaanbaatar. Games: Fiji vs Indonesia, Thailand vs Hong Kong and Mongolia vs Malaysia.",
-      "category": "Sports",
-      "tags": [
-        "basketball",
-        "FIBA",
-        "national team",
-        "сагсан бөмбөг",
-        "шигшээ баг"
-      ],
-      "url": "https://www.fiba.basketball/en/events/fiba-asia-cup-2029-pre-qualifiers",
-      "sourceName": "FIBA"
-    },
-    {
-      "id": "newsmn-2026-11-29-altan-tsom-wrestling",
-      "title": "Алтан цомын төлөөх барилдаан",
-      "titleMn": "Алтан цомын төлөөх барилдаан",
-      "titleEn": "Altan Tsom (Golden Cup) team wrestling",
-      "start": "2026-11-29T15:00",
-      "allDay": false,
-      "location": "Монгол бөхийн өргөө",
-      "locationEn": "Mongolian Wrestling Palace",
-      "description": "A November bout of the Altan Tsom (Golden Cup) national team wrestling competition, at the Mongolian Wrestling Palace from 15:00.",
-      "category": "Sports",
-      "tags": [
-        "wrestling",
-        "bökh",
-        "Altan Tsom",
-        "бөх",
-        "барилдаан",
-        "Алтан цом"
-      ],
-      "url": "https://news.mn/r/2895297/",
-      "sourceName": "News.mn",
-      "lat": 47.917851,
-      "lng": 106.935278,
-      "image": "https://news.mn/wp-content/uploads/2025/04/buh.jpg"
-    },
-    {
-      "id": "bilet-2026-11-29-erdene-duuregch-van",
-      "title": "«Эрдэнэ дүүрэгч ван» дуулалт жүжиг",
-      "titleMn": "«Эрдэнэ дүүрэгч ван» дуулалт жүжиг",
-      "titleEn": "Erdene Duuregch Van: a sung drama",
-      "start": "2026-11-29T18:00",
-      "allDay": false,
-      "location": "Монгол Улсын Хүүхэлдэйн Театр",
-      "locationEn": "Mongolian State Puppet Theatre",
-      "description": "A sung drama in two acts about Khotgoid Erdene Düüregch Van, deputy minister of the army in the Bogd Khan era, adapted by S. Dashnyam from O. Elbegtögs' award-winning novel.",
-      "cost": "from 30,000₮",
-      "category": "Music & Performance",
-      "tags": [
-        "theatre",
-        "history",
-        "жүжиг"
-      ],
-      "url": "https://bilet.mn/e/ext-ticket-mn-cd7cbbe6c3e6",
-      "sourceName": "bilet.mn",
-      "image": "https://ticket.mn/files/concerts/sliders/Untitled-design-2026-11-24T114940.855.png"
     },
     {
       "id": "ticketmn-2026-11-30-khoimor-egshiglen",
