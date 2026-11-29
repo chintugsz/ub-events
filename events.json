@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T06:54:36+08:00",
+  "updatedAt": "2026-11-30T07:15:50+08:00",
   "publishers": [
     {
       "name": "MONTSAME",
@@ -314,11 +314,11 @@
       "titleMn": "Волейболын Үндэсний Дээд Лиг 2026/27",
       "titleEn": "National Volleyball League 2026/27",
       "start": "2026-11-26T14:00",
-      "end": "2026-12-01",
+      "end": "2026-12-25",
       "allDay": false,
       "location": "Спортын төв ордон",
       "locationEn": "Central Sports Palace",
-      "description": "Six game days of the Mongolian Volleyball Federation's 2026/27 top league: 26 and 27 November at 14:00, 28 and 29 November at 12:00, 30 November and 1 December at 14:00. Tickets on talon.mn.",
+      "description": "The Mongolian Volleyball Federation's 2026/27 top league at the Central Sports Palace. Game days on 30 November and on 1, 3–8, 10–15, 17–22, 24 and 25 December, starting at 12:00, 14:00 or 16:30 depending on the day. Tickets on talon.mn.",
       "category": "Sports",
       "tags": [
         "volleyball",
@@ -1351,6 +1351,25 @@
       "lat": 47.919491,
       "lng": 106.919385,
       "image": "https://ticket.mn/files/concerts/sliders/AIMAG-TsERGIIN-TsOLTOI-BOLON-ZALUU-BOKhChUUDIIN-BARILDAAN-37.png"
+    },
+    {
+      "id": "mba-2026-12-30-the-league-games",
+      "title": "The League: сагсан бөмбөгийн тоглолтууд (12/30)",
+      "titleMn": "Сагсан бөмбөгийн Үндэсний дээд лиг",
+      "titleEn": "The League: national basketball games (30 Dec)",
+      "start": "2026-12-30T13:00",
+      "allDay": false,
+      "location": "M Bank Arena",
+      "locationEn": "M Bank Arena",
+      "description": "Mongolian Basketball Federation top-league (2026/27) game day at M Bank Arena, from 13:00. Tickets on talon.mn.",
+      "category": "Sports",
+      "tags": [
+        "basketball",
+        "The League",
+        "сагсан бөмбөг"
+      ],
+      "url": "https://talon.mn/event-groups/the-league",
+      "sourceName": "talon.mn"
     },
     {
       "id": "tedx-2026-11-21-ulaanbaatar-elite-youth",
