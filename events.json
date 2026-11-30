@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T07:15:50+08:00",
+  "updatedAt": "2026-12-01T06:55:11+08:00",
   "publishers": [
     {
       "name": "MONTSAME",
@@ -170,28 +170,6 @@
       "image": "https://www.artavenue.mn/uploads/6/9/6/3/69639339/img-6218.jpeg"
     },
     {
-      "id": "ticketmn-2026-11-04-nomadic-legend",
-      "title": "\"NOMADIC LEGEND\" Ардын Урлаг, Өв Соёлын тоглолт",
-      "titleMn": "Nomadic Legend ардын урлаг, өв соёлын тоглолт",
-      "titleEn": "Nomadic Legend – folk art and heritage show",
-      "start": "2026-11-04T17:00",
-      "end": "2026-11-30",
-      "allDay": false,
-      "location": "ТБД андуудын баруун талд \"ГАН ЗАМ\" палас",
-      "locationEn": "\"Gan Zam\" Palace",
-      "description": "The Tsagaan Lavai ensemble's folk-art and cultural-heritage show at 17:00. Ticket.mn lists shows on 4, 6–8, 12–14, 16, 18–21, 23, 25–28 and 30 November.",
-      "category": "Music & Performance",
-      "tags": [
-        "folk",
-        "traditional",
-        "ардын урлаг",
-        "өв соёл"
-      ],
-      "url": "https://www.ticket.mn/event/2607",
-      "sourceName": "Ticket.mn",
-      "image": "https://www.ticket.mn/files/concerts/images/ticket_1_QABYOLS_nBG9Bjm_AJKEwtx_28YUSQj.webp"
-    },
-    {
       "id": "urlag-2026-11-21-evening-museum-socialism",
       "title": "Үдшийн музей – Социализмаар аялцгаая",
       "titleMn": "Үдшийн музей – Социализмаар аялцгаая",
@@ -217,30 +195,6 @@
       "image": "https://urlag.mn/wp-content/uploads/2026/11/849161361_28580265641637291_1615130788737943141_n.jpg"
     },
     {
-      "id": "ikon-2026-11-22-gamma-30-photo-exhibition",
-      "title": "«Гамма 30» гэрэл зургийн үзэсгэлэн",
-      "titleMn": "«Гамма 30» гэрэл зургийн үзэсгэлэн",
-      "titleEn": "Gamma 30 photo exhibition",
-      "start": "2026-11-22",
-      "end": "2026-11-30",
-      "allDay": true,
-      "location": "Занабазарын нэрэмжит Дүрслэх урлагийн музей, 1 давхар",
-      "locationEn": "Zanabazar Museum of Fine Arts, 1st floor",
-      "description": "More than 200 photographs marking 30 years of the Gamma photo agency and the three decades of Mongolian life it recorded. On until 30 November.",
-      "category": "Arts & Museums",
-      "tags": [
-        "exhibition",
-        "photography",
-        "museum",
-        "гэрэл зураг"
-      ],
-      "url": "https://ikon.mn/n/3rv8",
-      "sourceName": "iKon.mn",
-      "lat": 47.920172,
-      "lng": 106.90967,
-      "image": "https://content.ikon.mn/news/2026/11/23/hlvjwl_MPA45060_x974.jpg"
-    },
-    {
       "id": "mnb-2026-11-23-ilkhanate-persian-art",
       "title": "Монголчуудын ертөнц: Ил хаант улс ба Персийн урлаг",
       "titleMn": "Монголчуудын ертөнц: Ил хаант улс ба Персийн урлаг",
@@ -264,27 +218,6 @@
       "lat": 47.922685,
       "lng": 106.914879,
       "image": "https://assets.mnb.mn/media/2026/11/cbb300a95654-926215610-3554261371428300-3295994879767246106-n.full.webp"
-    },
-    {
-      "id": "mnb-2026-11-26-tusgaar-togtnol-2026-exhibition",
-      "title": "«Тусгаар тогтнол-2026» дүрслэх урлагийн үзэсгэлэн",
-      "titleMn": "«Тусгаар тогтнол-2026» дүрслэх урлагийн үзэсгэлэн",
-      "titleEn": "Independence 2026 fine arts exhibition",
-      "start": "2026-11-26",
-      "end": "2026-11-30",
-      "allDay": true,
-      "location": "МУЭ-ийн арт галерей",
-      "locationEn": "Union of Mongolian Artists Art Gallery",
-      "description": "The fifth yearly \"Independence\" exhibition, held under the patronage of the President of Mongolia, with 70 of the year's best works across the visual arts. On until 30 November.",
-      "category": "Arts & Museums",
-      "tags": [
-        "exhibition",
-        "art",
-        "үзэсгэлэн"
-      ],
-      "url": "https://www.mnb.mn/article/tusgaar-togtnol-2026-durslekh-urlagiin-uzesgelen-neeltee-khiilee-1249",
-      "sourceName": "MNB",
-      "image": "https://assets.mnb.mn/media/2026/11/2734e1f1a295-930414715-29925420917093232-9070354451786543164-n.full.webp"
     },
     {
       "id": "urlag-2026-11-26-khonin-nuga-exhibition",
@@ -350,29 +283,6 @@
       "url": "https://www.mnb.mn/article/tsog-khiimoriin-shuteen-uzesgelen-delgegdlee-8815",
       "sourceName": "MNB",
       "image": "https://assets.mnb.mn/media/2026/11/a4cd33d6890d-2w46opvb8bhwygk207hmdnygsplytfphjmp44386ie5gprvwjhbsuegzsogekfcl.full.webp"
-    },
-    {
-      "id": "ticketmn-2026-11-30-khoimor-egshiglen",
-      "title": "«Хоймор эгшиглэн» концерт",
-      "titleMn": "«Хоймор эгшиглэн» концерт",
-      "titleEn": "Khoimor Egshiglen concert",
-      "start": "2026-11-30",
-      "allDay": true,
-      "location": "Улсын филармони",
-      "locationEn": "Mongolian State Philharmonic",
-      "description": "A one-off concert by the J. Jargalsaikhan music ensemble from Khuvsgul's theatre, a first-place winner at the Morin Khuur Naadam, hosted by T. Ser-Od.",
-      "category": "Music & Performance",
-      "tags": [
-        "concert",
-        "morin khuur",
-        "traditional music",
-        "морин хуур"
-      ],
-      "url": "https://www.ticket.mn/event/3364",
-      "sourceName": "Ticket.mn",
-      "lat": 47.919534,
-      "lng": 106.920049,
-      "image": "https://www.ticket.mn/files/concerts/sliders/AIMAG-TsERGIIN-TsOLTOI-BOLON-ZALUU-BOKhChUUDIIN-BARILDAAN-35.png"
     },
     {
       "id": "talon-2026-11-30-mba-federation-cup",
