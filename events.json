@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T06:55:11+08:00",
+  "updatedAt": "2026-12-01T07:15:11+08:00",
   "publishers": [
     {
       "name": "MONTSAME",
@@ -285,6 +285,27 @@
       "image": "https://assets.mnb.mn/media/2026/11/a4cd33d6890d-2w46opvb8bhwygk207hmdnygsplytfphjmp44386ie5gprvwjhbsuegzsogekfcl.full.webp"
     },
     {
+      "id": "urlag-2026-11-30-ikh-mongolyn-shuteen-urlag",
+      "title": "«Их Монголын шүтээн урлаг» үзэсгэлэн",
+      "titleMn": "Г.Пүрэвбат агсны нэрэмжит «Их Монголын шүтээн урлаг» үзэсгэлэн",
+      "titleEn": "Great Mongolian Sacred Art exhibition",
+      "start": "2026-11-30",
+      "end": "2026-12-08",
+      "allDay": true,
+      "location": "Монголын уран зургийн галерей, үзүүлэнгийн их танхим",
+      "locationEn": "Mongolian Painting Gallery, main exhibition hall",
+      "description": "More than 150 works of Mongolian Buddhist sacred art by 21 artists, in an exhibition named after the late artist G. Pürevbat and organised by the Mongolian Traditional Art and Culture Center. On until 8 December.",
+      "category": "Arts & Museums",
+      "tags": [
+        "exhibition",
+        "buddhist art",
+        "painting",
+        "үзэсгэлэн"
+      ],
+      "url": "https://urlag.mn/post/164315",
+      "sourceName": "Urlag.mn"
+    },
+    {
       "id": "talon-2026-11-30-mba-federation-cup",
       "title": "МСБХ-ны холбооны цом 2026",
       "titleMn": "МСБХ-ны холбооны цом 2026",
@@ -349,6 +370,27 @@
       "lng": 106.917441,
       "image": "https://api.fatcatjazzclub.com/images/2hi7o6ptkvvhfbp3bq14rak09vx0wauoiopn.jpeg",
       "end": "2026-12-05"
+    },
+    {
+      "id": "mnb-2026-12-02-asian-powerlifting-championships",
+      "title": "Пауэрлифтингийн Азийн АШТ",
+      "titleMn": "Пауэрлифтингийн Азийн аварга шалгаруулах тэмцээн",
+      "titleEn": "Asian Powerlifting Championships",
+      "start": "2026-12-02",
+      "end": "2026-12-10",
+      "allDay": true,
+      "location": "Holiday Inn Ulaanbaatar зочид буудал",
+      "locationEn": "Holiday Inn Ulaanbaatar hotel",
+      "description": "The Asian open and masters powerlifting championships, held in Ulaanbaatar with more than 370 athletes from 21 countries registered. From 2 to 10 December.",
+      "category": "Sports",
+      "tags": [
+        "powerlifting",
+        "championship",
+        "sports",
+        "пауэрлифтинг"
+      ],
+      "url": "https://www.mnb.mn/article/mongol-ulsad-pauerliftingiin-aziin-asht-bolno-5007",
+      "sourceName": "MNB"
     },
     {
       "id": "ticketmn-2026-12-02-vienna-gala-concert",
@@ -435,6 +477,26 @@
       "lat": 47.917851,
       "lng": 106.935278,
       "image": "https://d12slmbmp0aiwz.cloudfront.net/eventx_post_312a455086.jpg"
+    },
+    {
+      "id": "montsame-2026-12-03-zurgiin-uvidas",
+      "title": "«Зургийн увидас» үзэсгэлэн, номын нээлт",
+      "titleMn": "«Зургийн увидас» үзэсгэлэн, номын нээлт",
+      "titleEn": "Zurgiin Uvidas: exhibition and book launch",
+      "start": "2026-12-03",
+      "allDay": true,
+      "location": "МУЭ-ийн үзэсгэлэнгийн танхим",
+      "locationEn": "Union of Mongolian Artists exhibition hall",
+      "description": "The opening of an exhibition by Honoured Teacher of Mongolia D. Batbayar, together with the launch of his book.",
+      "category": "Arts & Museums",
+      "tags": [
+        "exhibition",
+        "book launch",
+        "art",
+        "үзэсгэлэн"
+      ],
+      "url": "https://montsame.mn/mn/article/CIis92k29HAJ2IJbKego-",
+      "sourceName": "MONTSAME"
     },
     {
       "id": "ticketmn-2026-12-04-saaral-uye-album",
