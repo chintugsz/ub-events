@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T07:15:11+08:00",
+  "updatedAt": "2026-12-02T06:54:25+08:00",
   "publishers": [
     {
       "name": "MONTSAME",
@@ -144,32 +144,6 @@
   ],
   "events": [
     {
-      "id": "artavenue-2026-08-15-mining-enkhbold",
-      "title": "MINING",
-      "titleMn": "Олборлолт",
-      "titleEn": "Mining, by T. Enkhbold",
-      "start": "2026-08-15",
-      "end": "2026-12-01",
-      "allDay": true,
-      "location": "Монголын Үндэсний Урлагийн Галерей",
-      "locationEn": "Mongolian National Art Gallery",
-      "description": "A special exhibition by contemporary artist T. Enkhbold (Enkhbold Togmidshiirev), shown within the gallery's 2026 permanent exhibition. Open daily 11:00–17:00.",
-      "cost": "10,000₮ adults, 5,000₮ students and children",
-      "category": "Arts & Museums",
-      "tags": [
-        "contemporary art",
-        "exhibition",
-        "gallery",
-        "үзэсгэлэн",
-        "орчин үеийн урлаг"
-      ],
-      "url": "https://www.artavenue.mn/mining---by-enkhbold-togmidshiirev-820315-august---01-december-2026-the-national-art-gallery-of-mongolia.html",
-      "sourceName": "Art Avenue",
-      "lat": 47.919571,
-      "lng": 106.921046,
-      "image": "https://www.artavenue.mn/uploads/6/9/6/3/69639339/img-6218.jpeg"
-    },
-    {
       "id": "urlag-2026-11-21-evening-museum-socialism",
       "title": "Үдшийн музей – Социализмаар аялцгаая",
       "titleMn": "Үдшийн музей – Социализмаар аялцгаая",
@@ -305,49 +279,6 @@
       "url": "https://urlag.mn/post/164315",
       "sourceName": "Urlag.mn",
       "image": "https://urlag.mn/wp-content/uploads/2026/11/923008356_122209045652751557_1581855346571310121_n.jpg"
-    },
-    {
-      "id": "talon-2026-11-30-mba-federation-cup",
-      "title": "МСБХ-ны холбооны цом 2026",
-      "titleMn": "МСБХ-ны холбооны цом 2026",
-      "titleEn": "Basketball Federation Cup 2026",
-      "start": "2026-11-30T09:40",
-      "end": "2026-12-01",
-      "allDay": false,
-      "location": "M Bank Arena",
-      "locationEn": "M Bank Arena",
-      "description": "The Mongolian Basketball Federation's annual cup tournament, over two days: 30 November from 09:40 and 1 December from 08:00. Tickets on talon.mn.",
-      "category": "Sports",
-      "tags": [
-        "basketball",
-        "cup",
-        "сагсан бөмбөг"
-      ],
-      "url": "https://talon.mn/event-groups/mba-cup-2026",
-      "sourceName": "talon.mn",
-      "image": "https://talon-bucket-s3.s3.ap-southeast-1.amazonaws.com/event-groups/e8171fdd-71d9-419f-a873-c7030551cba9/c208f2e5-b1d9-4324-9bf0-15dfcf1a8603.jpg"
-    },
-    {
-      "id": "ticketmn-2026-12-01-goyol-2027",
-      "title": "GOYOL-2027",
-      "titleMn": "Гоёл-2027",
-      "titleEn": "Goyol 2027 (fashion festival)",
-      "start": "2026-12-01",
-      "allDay": true,
-      "location": "Shangri-la Grand Ballroom",
-      "locationEn": "Grand Ballroom, Shangri-La Ulaanbaatar",
-      "description": "The Goyol festival, billed as the leading event for trends and style in Mongolian fashion. Tickets are non-refundable.",
-      "category": "Arts & Museums",
-      "tags": [
-        "fashion",
-        "festival",
-        "design",
-        "хувцас загвар",
-        "Гоёл"
-      ],
-      "url": "https://www.ticket.mn/event/3350",
-      "sourceName": "Ticket.mn",
-      "image": "https://www.ticket.mn/files/concerts/sliders/AIMAG-TsERGIIN-TsOLTOI-BOLON-ZALUU-BOKhChUUDIIN-BARILDAAN-18.png"
     },
     {
       "id": "bilet-2026-12-01-jordis-band-fat-cat",
