@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T06:54:25+08:00",
+  "updatedAt": "2026-12-02T07:10:44+08:00",
   "publishers": [
     {
       "name": "MONTSAME",
@@ -366,6 +366,26 @@
       "url": "https://talon.mn/event-groups/socialpay-national-student-volleyball-league",
       "sourceName": "talon.mn",
       "image": "https://talon-bucket-s3.s3.ap-southeast-1.amazonaws.com/event-groups/d78b9035-1651-4c7d-915a-487a41f45779/32952cfb-02a5-4762-9dba-951f4f02294a.jpg"
+    },
+    {
+      "id": "talon-2026-11-30-mba-federation-cup",
+      "title": "МСБХ-ны холбооны цом 2026",
+      "titleMn": "МСБХ-ны холбооны цом 2026",
+      "titleEn": "Basketball Federation Cup 2026",
+      "start": "2026-12-02T14:00",
+      "end": "2026-12-03",
+      "allDay": false,
+      "location": "M Bank Arena",
+      "locationEn": "M Bank Arena",
+      "description": "The Mongolian Basketball Federation's annual cup tournament continues on 2 and 3 December, from 14:00 each day. Tickets on talon.mn.",
+      "category": "Sports",
+      "tags": [
+        "basketball",
+        "cup",
+        "сагсан бөмбөг"
+      ],
+      "url": "https://talon.mn/event-groups/mba-cup-2026",
+      "sourceName": "talon.mn"
     },
     {
       "id": "bilet-2026-12-02-virtuoso-gala-concert",
@@ -1090,6 +1110,30 @@
       "image": "https://urlag.mn/wp-content/uploads/2026/10/%D0%91.%D0%A1%D0%B0%D1%80%D0%B0%D0%BD%D1%82%D1%83%D1%8F%D0%B0.png"
     },
     {
+      "id": "bilet-2026-12-18-semester-off",
+      "title": "Semester Off",
+      "titleMn": "Semester Off",
+      "titleEn": "Semester Off",
+      "start": "2026-12-18T17:00",
+      "allDay": false,
+      "location": "ASA Arena",
+      "locationEn": "ASA Arena",
+      "description": "A big year-end show putting many of Mongolia's top acts on one stage: Sash, The Colors, Morningstar, The Lemons, Ginjin, Mrs.M, Vandebo, Tsetse, Compass, Foux, Becca, Cili and Enkhe x Erkhem, with DJs Mayaboi & Bilgwn. The ticket page gives 17:00 in its details and 18:00 in its header. Ages 16+. No refunds or exchanges.",
+      "cost": "from 69,000₮",
+      "category": "Music & Performance",
+      "tags": [
+        "concert",
+        "pop",
+        "live music",
+        "16+",
+        "тоглолт"
+      ],
+      "url": "https://bilet.mn/e/ext-shoppy-mn-6fba99d4fd78",
+      "sourceName": "bilet.mn",
+      "lat": 47.911971,
+      "lng": 106.907256
+    },
+    {
       "id": "wca-2026-12-19-mongolian-juniors-cup-2026",
       "title": "Mongolian Juniors Cup 2026",
       "titleMn": "Mongolian Juniors Cup 2026 (хүүхдийн Рубик шооны тэмцээн)",
@@ -1171,6 +1215,30 @@
       "sourceName": "talon.mn"
     },
     {
+      "id": "bilet-2026-12-24-christmas-charlie-brown-fat-cat",
+      "title": "A Christmas with Charlie Brown",
+      "titleMn": "A Christmas with Charlie Brown",
+      "titleEn": "A Christmas with Charlie Brown",
+      "start": "2026-12-24T21:00",
+      "end": "2026-12-26",
+      "allDay": false,
+      "location": "Fat Cat Jazz Club",
+      "locationEn": "Fat Cat Jazz Club",
+      "description": "Three evenings of holiday jazz inspired by the \"A Charlie Brown Christmas\" soundtrack, with Uilen (vocals), Dodi (piano), Billy (bass) and Bondo (drums). On 24, 25 and 26 December. Ages 18+ (16–17 with a parent).",
+      "cost": "from 45,000₮",
+      "category": "Music & Performance",
+      "tags": [
+        "jazz",
+        "christmas",
+        "live music",
+        "жазз"
+      ],
+      "url": "https://bilet.mn/e/ext-fatcatjazzclub-com-3688cf9179e6",
+      "sourceName": "bilet.mn",
+      "lat": 47.915201,
+      "lng": 106.917441
+    },
+    {
       "id": "urgoo-2026-12-25-angry-birds-movie-3",
       "title": "The Angry Birds Movie 3",
       "titleEn": "The Angry Birds Movie 3",
@@ -1233,6 +1301,27 @@
       ],
       "url": "https://talon.mn/event-groups/the-league",
       "sourceName": "talon.mn"
+    },
+    {
+      "id": "bilet-2026-12-25-the-colors-narbar",
+      "title": "The Colors",
+      "titleMn": "The Colors",
+      "titleEn": "The Colors",
+      "start": "2026-12-25T21:00",
+      "allDay": false,
+      "location": "NARBAR",
+      "locationEn": "NARBAR",
+      "description": "A Christmas-night standing live show by the band The Colors. Doors at 20:00. Online pre-registration is required and tickets are limited. Ages 16+, ID checked at the door.",
+      "cost": "from 80,000₮",
+      "category": "Music & Performance",
+      "tags": [
+        "band",
+        "live music",
+        "christmas",
+        "16+"
+      ],
+      "url": "https://bilet.mn/e/ext-narbar-mn-d4df4f1a470a",
+      "sourceName": "bilet.mn"
     },
     {
       "id": "bilet-2026-12-26-snow-melody-2027",
