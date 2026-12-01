@@ -385,7 +385,8 @@
         "сагсан бөмбөг"
       ],
       "url": "https://talon.mn/event-groups/mba-cup-2026",
-      "sourceName": "talon.mn"
+      "sourceName": "talon.mn",
+      "image": "https://talon-bucket-s3.s3.ap-southeast-1.amazonaws.com/event-groups/e8171fdd-71d9-419f-a873-c7030551cba9/c208f2e5-b1d9-4324-9bf0-15dfcf1a8603.jpg"
     },
     {
       "id": "bilet-2026-12-02-virtuoso-gala-concert",
@@ -1131,7 +1132,8 @@
       "url": "https://bilet.mn/e/ext-shoppy-mn-6fba99d4fd78",
       "sourceName": "bilet.mn",
       "lat": 47.911971,
-      "lng": 106.907256
+      "lng": 106.907256,
+      "image": "https://cdn.cody.mn/img/508554/1200x400xwebp/1920x648_(2).jpg?h=58ada67a5c1714748aff416ffb8a80df42604c31"
     },
     {
       "id": "wca-2026-12-19-mongolian-juniors-cup-2026",
@@ -1321,7 +1323,8 @@
         "16+"
       ],
       "url": "https://bilet.mn/e/ext-narbar-mn-d4df4f1a470a",
-      "sourceName": "bilet.mn"
+      "sourceName": "bilet.mn",
+      "image": "https://cdnp.cody.mn/spree/images/3847182/product/12x25a.jpg?1796110113"
     },
     {
       "id": "bilet-2026-12-26-snow-melody-2027",
