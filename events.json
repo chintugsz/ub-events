@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T06:53:53+08:00",
+  "updatedAt": "2026-12-03T07:16:01+08:00",
   "publishers": [
     {
       "name": "MONTSAME",
@@ -324,6 +324,29 @@
       "url": "https://www.mnb.mn/article/mongol-ulsad-pauerliftingiin-aziin-asht-bolno-5007",
       "sourceName": "MNB",
       "image": "https://assets.mnb.mn/media/2026/11/efcb1071e128-928381619-1460770496249965-5296693735594462963-n.full.webp"
+    },
+    {
+      "id": "montsame-2026-12-02-2000-year-old-textiles",
+      "title": "«2000 жилийн тэртээх нэхмэл эдлэл» үзэсгэлэн",
+      "titleMn": "«2000 жилийн тэртээх нэхмэл эдлэл» тусгай үзэсгэлэн",
+      "titleEn": "Textiles from 2,000 Years Ago: special exhibition",
+      "start": "2026-12-02",
+      "end": "2026-12-16",
+      "allDay": true,
+      "location": "Чингис хаан үндэсний музей",
+      "locationEn": "Chinggis Khaan National Museum",
+      "description": "A special exhibition of rare textiles about 2,000 years old, from the Institute of Archaeology of the Mongolian Academy of Sciences, with about 70 finds on show. On until 16 December.",
+      "category": "Arts & Museums",
+      "tags": [
+        "exhibition",
+        "history",
+        "archaeology",
+        "үзэсгэлэн"
+      ],
+      "url": "https://montsame.mn/mn/article/Xi8i9NZL_RdyovK9ju8RV",
+      "sourceName": "MONTSAME",
+      "lat": 47.922685,
+      "lng": 106.914879
     },
     {
       "id": "ticketmn-2026-12-02-vienna-gala-concert",
@@ -881,6 +904,28 @@
       "image": "https://www.ticket.mn/files/concerts/sliders/Untitled-Design-2026-10-22T174601.553.png"
     },
     {
+      "id": "montsame-2026-12-13-1024-wrestlers-tournament",
+      "title": "1024 бөхийн барилдаан",
+      "titleMn": "Аймаг, цэрэг, сумын цолтой 1024 бөхийн барилдаан",
+      "titleEn": "1,024-wrestler tournament",
+      "start": "2026-12-13T10:00",
+      "allDay": false,
+      "location": "Бөхийн өргөө",
+      "locationEn": "Mongolian Wrestling Palace",
+      "description": "A first-of-its-kind one-day Mongolian wrestling tournament for 1,024 wrestlers holding aimag, army or soum titles, organised by the Mongolian National Wrestling Federation. Bouts start at 10:00 and the winner takes 30 million ₮.",
+      "category": "Sports",
+      "tags": [
+        "wrestling",
+        "bökh",
+        "sports",
+        "бөх"
+      ],
+      "url": "https://montsame.mn/mn/article/CJlQz1KvLqh4QgSedM3W0",
+      "sourceName": "MONTSAME",
+      "lat": 47.917851,
+      "lng": 106.935278
+    },
+    {
       "id": "mba-2026-12-14-the-league-games",
       "title": "The League: сагсан бөмбөгийн тоглолтууд (12/14)",
       "titleMn": "Сагсан бөмбөгийн Үндэсний дээд лиг",
@@ -1310,6 +1355,27 @@
       "lat": 47.919491,
       "lng": 106.919385,
       "image": "https://ticket.mn/files/concerts/sliders/AIMAG-TsERGIIN-TsOLTOI-BOLON-ZALUU-BOKhChUUDIIN-BARILDAAN-37.png"
+    },
+    {
+      "id": "ticketmn-2026-12-26-candlelight-christmas-classics",
+      "title": "Candlelight Concert \"Christmas Classics\"",
+      "titleMn": "Candlelight Concert \"Christmas Classics\"",
+      "titleEn": "Candlelight Concert: Christmas Classics",
+      "start": "2026-12-26T20:00",
+      "allDay": false,
+      "location": "Зам тээврийн яам, Их нүүдэл танхим",
+      "locationEn": "Ministry of Road and Transport, Ikh Nuudel Hall",
+      "description": "An evening of classical pieces and Christmas tunes played by candlelight.",
+      "cost": "from 110,000₮",
+      "category": "Music & Performance",
+      "tags": [
+        "concert",
+        "classical",
+        "christmas",
+        "тоглолт"
+      ],
+      "url": "https://www.ticket.mn/event/3370",
+      "sourceName": "Ticket.mn"
     },
     {
       "id": "mba-2026-12-30-the-league-games",
