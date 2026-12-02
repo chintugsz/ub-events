@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T07:10:44+08:00",
+  "updatedAt": "2026-12-03T06:53:53+08:00",
   "publishers": [
     {
       "name": "MONTSAME",
@@ -349,25 +349,6 @@
       "image": "https://www.ticket.mn/files/concerts/sliders/Untitled-Design-2026-10-27T163051.418.png"
     },
     {
-      "id": "talon-2026-12-02-student-volleyball-league-opening",
-      "title": "SocialPay Student League Opening Ceremony",
-      "titleEn": "National Student Volleyball League 2026/27: opening day",
-      "start": "2026-12-02T12:00",
-      "allDay": false,
-      "location": "Спортын төв ордон",
-      "locationEn": "Central Sports Palace",
-      "description": "Opening day of the SocialPay National Student Volleyball League 2026/27. Tickets on talon.mn.",
-      "category": "Sports",
-      "tags": [
-        "volleyball",
-        "students",
-        "волейбол"
-      ],
-      "url": "https://talon.mn/event-groups/socialpay-national-student-volleyball-league",
-      "sourceName": "talon.mn",
-      "image": "https://talon-bucket-s3.s3.ap-southeast-1.amazonaws.com/event-groups/d78b9035-1651-4c7d-915a-487a41f45779/32952cfb-02a5-4762-9dba-951f4f02294a.jpg"
-    },
-    {
       "id": "talon-2026-11-30-mba-federation-cup",
       "title": "МСБХ-ны холбооны цом 2026",
       "titleMn": "МСБХ-ны холбооны цом 2026",
@@ -387,26 +368,6 @@
       "url": "https://talon.mn/event-groups/mba-cup-2026",
       "sourceName": "talon.mn",
       "image": "https://talon-bucket-s3.s3.ap-southeast-1.amazonaws.com/event-groups/e8171fdd-71d9-419f-a873-c7030551cba9/c208f2e5-b1d9-4324-9bf0-15dfcf1a8603.jpg"
-    },
-    {
-      "id": "bilet-2026-12-02-virtuoso-gala-concert",
-      "title": "Virtuoso Gala Concert",
-      "titleEn": "Virtuoso Gala Concert",
-      "start": "2026-12-02T19:00",
-      "allDay": false,
-      "location": "Монголын уран зургийн галерей",
-      "locationEn": "Mongolian Painting Gallery",
-      "description": "A gala by Virtuoso Academy of musicians and singers who stood out in 2026, mixing classical pieces with Mongolian instruments: tenor A. Otgonbold, baritone Kh. Myagmarsuren, violinist T. Gereltuya, students and others. Tickets are non-refundable.",
-      "cost": "from 80,000₮",
-      "category": "Music & Performance",
-      "tags": [
-        "classical",
-        "concert",
-        "гала концерт"
-      ],
-      "url": "https://bilet.mn/e/ext-ticket-mn-1cfdcca47047",
-      "sourceName": "bilet.mn",
-      "image": "https://ticket.mn/files/concerts/sliders/VIRTUOSO-2026-POSTER-Ticket.mn-1200-x-630-px.jpg"
     },
     {
       "id": "eventx-2026-12-03-samandyn-khuu",
