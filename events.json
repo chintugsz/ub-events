@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T06:53:34+08:00",
+  "updatedAt": "2026-12-04T07:17:49+08:00",
   "publishers": [
     {
       "name": "MONTSAME",
@@ -328,6 +328,27 @@
       "image": "https://montsame.mn/mn/share-image?v=3&src=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%252FbHCstHlIEc73b5VBUVjAW936184163_30475908001998446_4451087973270620554_n.jpg"
     },
     {
+      "id": "urlag-2026-12-03-khairkhan-budbayar",
+      "title": "«Хайрхан» үзэсгэлэн",
+      "titleMn": "Зураач Б.Будбаярын «Хайрхан» үзэсгэлэн",
+      "titleEn": "Khairkhan: B. Budbayar exhibition",
+      "start": "2026-12-03",
+      "end": "2026-12-05",
+      "allDay": true,
+      "location": "Hue арт галерей, NM tower Б блок, 2 давхар",
+      "locationEn": "Hue Art Gallery, NM Tower block B, 2nd floor",
+      "description": "An exhibition of paintings by artist B. Budbayar, named after the sacred mountains (khairkhan). NM Tower is behind the Central Stadium. On until 5 December.",
+      "category": "Arts & Museums",
+      "tags": [
+        "exhibition",
+        "painting",
+        "art",
+        "үзэсгэлэн"
+      ],
+      "url": "https://urlag.mn/post/164708",
+      "sourceName": "Urlag.mn"
+    },
+    {
       "id": "ticketmn-2026-12-04-saaral-uye-album",
       "title": "ХЭЗЭЭ НЭГЭН ЦАГТ БИД НИСЭЖ МАГАДГҮЙ",
       "titleMn": "Хэзээ нэгэн цагт бид нисэж магадгүй",
@@ -531,6 +552,29 @@
       "url": "https://bilet.mn/e/ext-portal-mn-aac5244b3da6",
       "sourceName": "bilet.mn",
       "image": "https://cdn.portal.mn/uploads/44877fb3-a051-4519-a484-0f70ebf68fb4.webp"
+    },
+    {
+      "id": "ticketmn-2026-12-06-youth-organisation-105-wrestling",
+      "title": "Залуучуудын байгууллагын 105 жилийн ойн барилдаан",
+      "titleMn": "Залуучуудын байгууллагын 105 жилийн ойн барилдаан",
+      "titleEn": "Youth Organisation 105th anniversary wrestling",
+      "start": "2026-12-06T13:00",
+      "allDay": false,
+      "location": "Бөхийн өргөө",
+      "locationEn": "Mongolian Wrestling Palace",
+      "description": "A Mongolian wrestling tournament of 128 wrestlers holding national and aimag titles, marking 105 years of Mongolia's youth organisation. The 32 wrestlers who were each year's youngest national nachin since 1994 are honoured. From 13:00.",
+      "cost": "from 20,000₮",
+      "category": "Sports",
+      "tags": [
+        "wrestling",
+        "bökh",
+        "sports",
+        "бөх"
+      ],
+      "url": "https://www.ticket.mn/event/3374",
+      "sourceName": "Ticket.mn",
+      "lat": 47.917851,
+      "lng": 106.935278
     },
     {
       "id": "mba-2026-12-08-the-league-games",
@@ -1076,6 +1120,31 @@
       "image": "https://cdn.portal.mn/uploads/9e0943da-6419-443a-86c3-73bb60de7d3c.webp"
     },
     {
+      "id": "ticketmn-2026-12-21-neujahrskonzert",
+      "title": "Шинэ жилийн концерт (Neujahrskonzert)",
+      "titleMn": "Шинэ жилийн концерт (NEUJAHRSKONZERT)",
+      "titleEn": "New Year Concert (Neujahrskonzert)",
+      "start": "2026-12-21T19:00",
+      "end": "2026-12-22",
+      "allDay": false,
+      "location": "Улсын филармони",
+      "locationEn": "State Philharmonic",
+      "description": "A New Year concert in the Viennese tradition by the Mongolian Youth Symphony Orchestra, conducted by Munkhbatyn Gerelsaikhan. On 21 and 22 December.",
+      "cost": "from 250,000₮",
+      "category": "Music & Performance",
+      "tags": [
+        "concert",
+        "classical",
+        "orchestra",
+        "new year",
+        "шинэ жил"
+      ],
+      "url": "https://www.ticket.mn/event/3373",
+      "sourceName": "Ticket.mn",
+      "lat": 47.919534,
+      "lng": 106.920049
+    },
+    {
       "id": "easl-2026-12-23-south-gobi-broncos-alvark-tokyo",
       "title": "EASL: South Gobi Broncos vs Alvark Tokyo",
       "titleEn": "EASL: South Gobi Broncos vs Alvark Tokyo",
@@ -1287,6 +1356,29 @@
       ],
       "url": "https://talon.mn/event-groups/the-league",
       "sourceName": "talon.mn"
+    },
+    {
+      "id": "urgoo-2027-01-01-artificial",
+      "title": "Artificial",
+      "titleMn": "Artificial",
+      "titleEn": "Artificial",
+      "start": "2027-01-01",
+      "allDay": true,
+      "location": "Өргөө кино театр",
+      "locationEn": "Urgoo Cinema",
+      "description": "A comedy-drama drawn from recent history (2 h 20 min, PG-13). Opens at Urgoo cinemas.",
+      "category": "Film",
+      "tags": [
+        "film",
+        "comedy",
+        "drama",
+        "кино",
+        "нээлт"
+      ],
+      "url": "https://new.urgoo.mn/movies/HO00001187",
+      "sourceName": "Urgoo Cinema",
+      "lat": 47.923515,
+      "lng": 106.87492
     },
     {
       "id": "tedx-2026-11-21-ulaanbaatar-elite-youth",
