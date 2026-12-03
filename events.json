@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T07:16:01+08:00",
+  "updatedAt": "2026-12-04T06:53:34+08:00",
   "publishers": [
     {
       "name": "MONTSAME",
@@ -194,28 +194,6 @@
       "image": "https://assets.mnb.mn/media/2026/11/cbb300a95654-926215610-3554261371428300-3295994879767246106-n.full.webp"
     },
     {
-      "id": "urlag-2026-11-26-khonin-nuga-exhibition",
-      "title": "«Хонин нуга» байгалийн судалбар үзэсгэлэн",
-      "titleMn": "«Хонин нуга» байгалийн судалбар уран бүтээлийн хамтарсан үзэсгэлэн",
-      "titleEn": "Khonin Nuga: nature-study art exhibition",
-      "start": "2026-11-26",
-      "end": "2026-12-03",
-      "allDay": true,
-      "location": "Монголын уран зургийн галерей, 2 давхар",
-      "locationEn": "Mongolian Painting Gallery, 2nd floor",
-      "description": "A group show of nature-study paintings of Mongolia's scenic places by G. Ganbaatar, B. Khongorzul, D. Soyolmaa, B. Munkhtsetseg, B. Badral, M. Bolortuya and J. Bud, supported by the Khan Khentii Strictly Protected Area. On until 3 December.",
-      "category": "Arts & Museums",
-      "tags": [
-        "exhibition",
-        "painting",
-        "nature",
-        "үзэсгэлэн"
-      ],
-      "url": "https://urlag.mn/post/163980",
-      "sourceName": "Urlag.mn",
-      "image": "https://urlag.mn/wp-content/uploads/2026/11/925178742_1680890790742289_4717094660302723344_n.jpg"
-    },
-    {
       "id": "talon-2026-11-26-volleyball-national-league",
       "title": "Волейболын Үндэсний Дээд Лиг 2026/27",
       "titleMn": "Волейболын Үндэсний Дээд Лиг 2026/27",
@@ -348,95 +326,6 @@
       "lat": 47.922685,
       "lng": 106.914879,
       "image": "https://montsame.mn/mn/share-image?v=3&src=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%252FbHCstHlIEc73b5VBUVjAW936184163_30475908001998446_4451087973270620554_n.jpg"
-    },
-    {
-      "id": "ticketmn-2026-12-02-vienna-gala-concert",
-      "title": "ВЕНИЙН ГАЛА КОНЦЕРТ Австрийн Хатан Хаан Сиссигийн Ордны Чуулга",
-      "titleMn": "Вений гала концерт: Австрийн Хатан хаан Сиссигийн ордны чуулга",
-      "titleEn": "Vienna Gala Concert: Court Ensemble of Empress Sisi of Austria",
-      "start": "2026-12-02",
-      "end": "2026-12-03",
-      "allDay": true,
-      "location": "Түмэн эх өргөө",
-      "locationEn": "Tumen Ekh Theatre",
-      "description": "A Viennese-style evening of classical music by a Schönbrunn Palace court orchestra, on its first visit to Mongolia. On 2 and 3 December.",
-      "category": "Music & Performance",
-      "tags": [
-        "classical",
-        "orchestra",
-        "Vienna",
-        "сонгодог",
-        "концерт"
-      ],
-      "url": "https://www.ticket.mn/event/3309",
-      "sourceName": "Ticket.mn",
-      "image": "https://www.ticket.mn/files/concerts/sliders/Untitled-Design-2026-10-27T163051.418.png"
-    },
-    {
-      "id": "talon-2026-11-30-mba-federation-cup",
-      "title": "МСБХ-ны холбооны цом 2026",
-      "titleMn": "МСБХ-ны холбооны цом 2026",
-      "titleEn": "Basketball Federation Cup 2026",
-      "start": "2026-12-02T14:00",
-      "end": "2026-12-03",
-      "allDay": false,
-      "location": "M Bank Arena",
-      "locationEn": "M Bank Arena",
-      "description": "The Mongolian Basketball Federation's annual cup tournament continues on 2 and 3 December, from 14:00 each day. Tickets on talon.mn.",
-      "category": "Sports",
-      "tags": [
-        "basketball",
-        "cup",
-        "сагсан бөмбөг"
-      ],
-      "url": "https://talon.mn/event-groups/mba-cup-2026",
-      "sourceName": "talon.mn",
-      "image": "https://talon-bucket-s3.s3.ap-southeast-1.amazonaws.com/event-groups/e8171fdd-71d9-419f-a873-c7030551cba9/c208f2e5-b1d9-4324-9bf0-15dfcf1a8603.jpg"
-    },
-    {
-      "id": "eventx-2026-12-03-samandyn-khuu",
-      "title": "САМАНДЫН ХҮҮ 12.03",
-      "titleMn": "Самандын хүү",
-      "titleEn": "Son of Samand (3 Dec)",
-      "start": "2026-12-03",
-      "allDay": true,
-      "location": "Бөхийн өргөө",
-      "locationEn": "Mongolian Wrestling Palace",
-      "description": "An added date of the \"Samandyn Khuu\" concert at the Wrestling Palace, listed by EventX for 3 December.",
-      "cost": "66,000₮",
-      "category": "Music & Performance",
-      "tags": [
-        "concert",
-        "Javkhlan",
-        "тоглолт",
-        "Жавхлан"
-      ],
-      "url": "https://www.eventx.mn/event/1922",
-      "sourceName": "EventX",
-      "lat": 47.917851,
-      "lng": 106.935278,
-      "image": "https://d12slmbmp0aiwz.cloudfront.net/eventx_post_312a455086.jpg"
-    },
-    {
-      "id": "montsame-2026-12-03-zurgiin-uvidas",
-      "title": "«Зургийн увидас» үзэсгэлэн, номын нээлт",
-      "titleMn": "«Зургийн увидас» үзэсгэлэн, номын нээлт",
-      "titleEn": "Zurgiin Uvidas: exhibition and book launch",
-      "start": "2026-12-03",
-      "allDay": true,
-      "location": "МУЭ-ийн үзэсгэлэнгийн танхим",
-      "locationEn": "Union of Mongolian Artists exhibition hall",
-      "description": "The opening of an exhibition by Honoured Teacher of Mongolia D. Batbayar, together with the launch of his book.",
-      "category": "Arts & Museums",
-      "tags": [
-        "exhibition",
-        "book launch",
-        "art",
-        "үзэсгэлэн"
-      ],
-      "url": "https://montsame.mn/mn/article/CIis92k29HAJ2IJbKego-",
-      "sourceName": "MONTSAME",
-      "image": "https://montsame.mn/mn/share-image?v=3&src=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%252FWvB0t7H4kxIFSA4S9s7co925783620_28934248572942941_1010468536607880187_n.jpg"
     },
     {
       "id": "ticketmn-2026-12-04-saaral-uye-album",
