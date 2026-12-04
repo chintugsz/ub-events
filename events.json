@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T06:53:38+08:00",
+  "updatedAt": "2026-12-05T07:17:47+08:00",
   "publishers": [
     {
       "name": "MONTSAME",
@@ -509,6 +509,26 @@
       "image": "https://www.ticket.mn/files/concerts/sliders/AIMAG-TsERGIIN-TsOLTOI-BOLON-ZALUU-BOKhChUUDIIN-BARILDAAN-41.png"
     },
     {
+      "id": "urlag-2026-12-06-gentle-charity-concert",
+      "title": "Артист Gentle-д зориулсан хандивын тоглолт",
+      "titleMn": "Артист Gentle-д зориулсан хандивын тоглолт",
+      "titleEn": "Charity concert for the singer Gentle",
+      "start": "2026-12-06T20:00",
+      "allDay": false,
+      "location": "Улаанбаатар театр",
+      "locationEn": "Ulaanbaatar Theatre",
+      "description": "A fundraising concert in support of the singer Gentle, on the Ulaanbaatar Theatre stage from 20:00. It is also streamed free on Facebook Live.",
+      "category": "Music & Performance",
+      "tags": [
+        "concert",
+        "charity",
+        "тоглолт",
+        "хандив"
+      ],
+      "url": "https://urlag.mn/post/164749",
+      "sourceName": "Urlag.mn"
+    },
+    {
       "id": "mba-2026-12-08-the-league-games",
       "title": "The League: сагсан бөмбөгийн тоглолтууд (12/08)",
       "titleMn": "Сагсан бөмбөгийн Үндэсний дээд лиг",
@@ -635,6 +655,27 @@
       "lat": 47.923515,
       "lng": 106.87492,
       "image": "https://new.urgoo.mn/movies/HO00001175/opengraph-image-122a59?9de437aa37addad2"
+    },
+    {
+      "id": "urlag-2026-12-11-otgonchimeg-colors-album",
+      "title": "Ятгач Н.Отгончимэг «Colors» пянзны нээлт",
+      "titleMn": "Ятгач Н.Отгончимэг «Colors» пянзны нээлт",
+      "titleEn": "Yatga player N. Otgonchimeg: \"Colors\" album launch",
+      "start": "2026-12-11T18:00",
+      "allDay": false,
+      "location": "Улаанбаатар театр",
+      "locationEn": "Ulaanbaatar Theatre",
+      "description": "The Ulaanbaatar Theatre's yatga (Mongolian zither) player N. Otgonchimeg launches her album \"Colors\", made up of yatga concertos by Mongolian composers B. Sharav, N. Jantsannorov, Ts. Chinzorig and Sh. Ölziibayar. From 18:00.",
+      "category": "Music & Performance",
+      "tags": [
+        "concert",
+        "traditional",
+        "yatga",
+        "album launch",
+        "тоглолт"
+      ],
+      "url": "https://urlag.mn/post/164733",
+      "sourceName": "Urlag.mn"
     },
     {
       "id": "bilet-2026-12-11-strawman-and-celine",
