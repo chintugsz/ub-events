@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T07:17:49+08:00",
+  "updatedAt": "2026-12-05T06:53:38+08:00",
   "publishers": [
     {
       "name": "MONTSAME",
@@ -348,76 +348,6 @@
       "url": "https://urlag.mn/post/164708",
       "sourceName": "Urlag.mn",
       "image": "https://urlag.mn/wp-content/uploads/2026/12/0-0-scaled.jpg"
-    },
-    {
-      "id": "ticketmn-2026-12-04-saaral-uye-album",
-      "title": "ХЭЗЭЭ НЭГЭН ЦАГТ БИД НИСЭЖ МАГАДГҮЙ",
-      "titleMn": "Хэзээ нэгэн цагт бид нисэж магадгүй",
-      "titleEn": "Someday We Might Fly (\"SAARAL UYE\" album)",
-      "start": "2026-12-04",
-      "allDay": true,
-      "location": "Grand Crown irish pub, The Grand Hill",
-      "locationEn": "Grand Crown Irish Pub, The Grand Hill",
-      "description": "An evening for the \"SAARAL UYE\" album \"Someday We Might Fly\", at Grand Crown Irish Pub in The Grand Hill. Tickets are non-refundable.",
-      "category": "Music & Performance",
-      "tags": [
-        "music",
-        "album release",
-        "live",
-        "тоглолт"
-      ],
-      "url": "https://www.ticket.mn/event/3344",
-      "sourceName": "Ticket.mn",
-      "image": "https://www.ticket.mn/files/concerts/sliders/1000041889.jpg"
-    },
-    {
-      "id": "urgoo-2026-12-04-home-a-loan",
-      "title": "Home A Loan",
-      "titleEn": "Home A Loan",
-      "start": "2026-12-04",
-      "allDay": true,
-      "location": "Өргөө кино театр",
-      "locationEn": "Urgoo Cinema",
-      "description": "Horror thriller (2 h 20 min) opening on Urgoo screens, about a woman who moves her family into an old building hoping to profit from its redevelopment. Rated PG13.",
-      "category": "Film",
-      "tags": [
-        "film",
-        "horror",
-        "thriller",
-        "new release",
-        "кино",
-        "Өргөө"
-      ],
-      "url": "https://new.urgoo.mn/movies/HO00001182",
-      "sourceName": "Urgoo Cinema",
-      "lat": 47.923515,
-      "lng": 106.87492,
-      "image": "https://new.urgoo.mn/movies/HO00001182/opengraph-image-122a59?9de437aa37addad2"
-    },
-    {
-      "id": "urgoo-2026-12-04-violent-night-2",
-      "title": "Violent Night 2",
-      "titleEn": "Violent Night 2",
-      "start": "2026-12-04",
-      "allDay": true,
-      "location": "Өргөө кино театр",
-      "locationEn": "Urgoo Cinema",
-      "description": "Action-comedy fantasy (1 h 50 min) opening on Urgoo screens: Santa, having lost his magic, asks Mrs. Claus for help to save a shopping mall. Rated PG13.",
-      "category": "Film",
-      "tags": [
-        "film",
-        "action",
-        "comedy",
-        "Christmas",
-        "new release",
-        "кино",
-        "Өргөө"
-      ],
-      "url": "https://new.urgoo.mn/movies/HO00001183",
-      "sourceName": "Urgoo Cinema",
-      "lat": 47.923515,
-      "lng": 106.87492,
-      "image": "https://new.urgoo.mn/movies/HO00001183/opengraph-image-122a59?9de437aa37addad2"
     },
     {
       "id": "bilet-2026-12-04-ezent-guren",
