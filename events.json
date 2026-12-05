@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T06:53:37+08:00",
+  "updatedAt": "2026-12-06T07:18:39+08:00",
   "publishers": [
     {
       "name": "MONTSAME",
@@ -416,6 +416,29 @@
       ],
       "url": "https://mongolia.basketball/mn/competitions/league/schedule?month=2026-12",
       "sourceName": "Mongolian Basketball Association"
+    },
+    {
+      "id": "bilet-2026-12-08-conservatory-jazz-ensembles-fat-cat",
+      "title": "Jazz Ensembles: Mongolian State Conservatory",
+      "titleMn": "Jazz Ensembles: Mongolian State Conservatory",
+      "titleEn": "Jazz Ensembles: Mongolian State Conservatory",
+      "start": "2026-12-08T21:00",
+      "allDay": false,
+      "location": "Fat Cat Jazz Club",
+      "locationEn": "Fat Cat Jazz Club",
+      "description": "Student ensembles from the Mongolian State Conservatory's jazz department play original compositions and new arrangements, with guest artists Jordi Roviró, Albin Ormegard, Maxim Burtsev, Gal Golob and Jan Zeimetz. Ages 18+ (16–17 with a parent).",
+      "cost": "from 45,000₮",
+      "category": "Music & Performance",
+      "tags": [
+        "jazz",
+        "live music",
+        "students",
+        "жазз"
+      ],
+      "url": "https://bilet.mn/e/ext-fatcatjazzclub-com-2e38b26bd82a",
+      "sourceName": "bilet.mn",
+      "lat": 47.915201,
+      "lng": 106.917441
     },
     {
       "id": "mba-2026-12-09-the-league-games",
