@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T07:18:39+08:00",
+  "updatedAt": "2026-12-07T06:53:44+08:00",
   "publishers": [
     {
       "name": "MONTSAME",
@@ -305,29 +305,6 @@
       "image": "https://montsame.mn/mn/share-image?v=3&src=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%252FbHCstHlIEc73b5VBUVjAW936184163_30475908001998446_4451087973270620554_n.jpg"
     },
     {
-      "id": "bilet-2026-12-04-ezent-guren",
-      "title": "«Эзэнт гүрэн»",
-      "titleMn": "«Эзэнт гүрэн»",
-      "titleEn": "Empire: winter season opening",
-      "start": "2026-12-04T18:00",
-      "end": "2026-12-06",
-      "allDay": false,
-      "location": "Үндэсний Урлагийн Их Театр",
-      "locationEn": "National Grand Theatre of Arts",
-      "description": "The theatre opens its 76th winter season with \"Empire\", a new epic production on the Mongol state tradition. Ticket.mn lists shows on 4, 5 and 6 December.",
-      "cost": "from 40,000₮",
-      "category": "Music & Performance",
-      "tags": [
-        "theatre",
-        "dance",
-        "history",
-        "тоглолт"
-      ],
-      "url": "https://bilet.mn/e/ext-ticket-mn-2d8f6bb38094",
-      "sourceName": "bilet.mn",
-      "image": "https://ticket.mn/files/concerts/sliders/AIMAG-TsERGIIN-TsOLTOI-BOLON-ZALUU-BOKhChUUDIIN-BARILDAAN-36.png"
-    },
-    {
       "id": "ticketmn-2026-12-05-nutcracker-rcnk",
       "title": "\"Щелкунчик\" цөмөгч цэрэг ба хулганы хаан",
       "titleMn": "\"Щелкунчик\": цөмөгч цэрэг ба хулганы хаан",
@@ -352,51 +329,6 @@
       "lat": 47.926224,
       "lng": 106.935273,
       "image": "https://www.ticket.mn/files/concerts/sliders/1200x630_AbvpbJB.jpg"
-    },
-    {
-      "id": "ticketmn-2026-12-06-youth-organisation-105-wrestling",
-      "title": "Залуучуудын байгууллагын 105 жилийн ойн барилдаан",
-      "titleMn": "Залуучуудын байгууллагын 105 жилийн ойн барилдаан",
-      "titleEn": "Youth Organisation 105th anniversary wrestling",
-      "start": "2026-12-06T13:00",
-      "allDay": false,
-      "location": "Бөхийн өргөө",
-      "locationEn": "Mongolian Wrestling Palace",
-      "description": "A Mongolian wrestling tournament of 128 wrestlers holding national and aimag titles, marking 105 years of Mongolia's youth organisation. The 32 wrestlers who were each year's youngest national nachin since 1994 are honoured. From 13:00.",
-      "cost": "from 20,000₮",
-      "category": "Sports",
-      "tags": [
-        "wrestling",
-        "bökh",
-        "sports",
-        "бөх"
-      ],
-      "url": "https://www.ticket.mn/event/3374",
-      "sourceName": "Ticket.mn",
-      "lat": 47.917851,
-      "lng": 106.935278,
-      "image": "https://www.ticket.mn/files/concerts/sliders/AIMAG-TsERGIIN-TsOLTOI-BOLON-ZALUU-BOKhChUUDIIN-BARILDAAN-41.png"
-    },
-    {
-      "id": "urlag-2026-12-06-gentle-charity-concert",
-      "title": "Артист Gentle-д зориулсан хандивын тоглолт",
-      "titleMn": "Артист Gentle-д зориулсан хандивын тоглолт",
-      "titleEn": "Charity concert for the singer Gentle",
-      "start": "2026-12-06T20:00",
-      "allDay": false,
-      "location": "Улаанбаатар театр",
-      "locationEn": "Ulaanbaatar Theatre",
-      "description": "A fundraising concert in support of the singer Gentle, on the Ulaanbaatar Theatre stage from 20:00. It is also streamed free on Facebook Live.",
-      "category": "Music & Performance",
-      "tags": [
-        "concert",
-        "charity",
-        "тоглолт",
-        "хандив"
-      ],
-      "url": "https://urlag.mn/post/164749",
-      "sourceName": "Urlag.mn",
-      "image": "https://urlag.mn/wp-content/uploads/2026/12/Gentle.png"
     },
     {
       "id": "mba-2026-12-08-the-league-games",
