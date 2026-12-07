@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T06:53:44+08:00",
+  "updatedAt": "2026-12-08T07:09:10+08:00",
   "publishers": [
     {
       "name": "MONTSAME",
@@ -140,6 +140,10 @@
     {
       "name": "talon.mn",
       "url": "https://talon.mn"
+    },
+    {
+      "name": "Burged61.mn",
+      "url": "https://burged61.mn"
     }
   ],
   "events": [
@@ -438,6 +442,29 @@
       "image": "https://ticket.mn/files/concerts/sliders/AIMAG-TsERGIIN-TsOLTOI-BOLON-ZALUU-BOKhChUUDIIN-BARILDAAN-32.png"
     },
     {
+      "id": "ticketmn-2026-12-10-democratic-revolution-wrestling",
+      "title": "Ардчилсан хувьсгалын ойд зориулсан уламжлалт барилдаан",
+      "titleMn": "Ардчилсан хувьсгалын ойд зориулсан уламжлалт барилдаан",
+      "titleEn": "Democratic Revolution anniversary wrestling",
+      "start": "2026-12-10T13:00",
+      "allDay": false,
+      "location": "Бөхийн өргөө",
+      "locationEn": "Mongolian Wrestling Palace",
+      "description": "A traditional Mongolian wrestling tournament of 128 wrestlers for the 37th anniversary of the democratic revolution and International Human Rights Day. From 13:00.",
+      "cost": "from 20,000₮",
+      "category": "Sports",
+      "tags": [
+        "wrestling",
+        "bökh",
+        "sports",
+        "бөх"
+      ],
+      "url": "https://www.ticket.mn/event/3376",
+      "sourceName": "Ticket.mn",
+      "lat": 47.917851,
+      "lng": 106.935278
+    },
+    {
       "id": "mba-2026-12-10-the-league-games",
       "title": "The League: сагсан бөмбөгийн тоглолтууд (12/10)",
       "titleMn": "Сагсан бөмбөгийн Үндэсний дээд лиг",
@@ -546,6 +573,28 @@
       "image": "https://cdn.portal.mn/uploads/265a7757-6544-41a8-8a7b-4dd7c7e5d220.webp"
     },
     {
+      "id": "burged61-2026-12-12-khurel-buga-leather-art",
+      "title": "«Хүрэл буга» арьсан урлагийн үзэсгэлэн",
+      "titleMn": "Монголын арьсан урлагийн «Хүрэл буга» нийгэмлэгийн 10 жилийн ойн хүндэтгэлийн үзэсгэлэн",
+      "titleEn": "Khürel Buga: Mongolian leather art, 10th anniversary exhibition",
+      "start": "2026-12-12",
+      "allDay": true,
+      "location": "Чингис хаан үндэсний музей",
+      "locationEn": "Chinggis Khaan National Museum",
+      "description": "A 10th-anniversary exhibition by the \"Khürel Buga\" Mongolian leather-art society, held with the first-day launch of a \"Mongolian leather art\" postage stamp. From MONTSAME's weekly roundup.",
+      "category": "Arts & Museums",
+      "tags": [
+        "exhibition",
+        "leather art",
+        "craft",
+        "үзэсгэлэн"
+      ],
+      "url": "https://burged61.mn/p/14732",
+      "sourceName": "Burged61.mn",
+      "lat": 47.922685,
+      "lng": 106.914879
+    },
+    {
       "id": "ticketmn-2026-12-12-tsumuukhei-ballet",
       "title": "П.И.Чайковский \"Цөмөөхэй\" балет",
       "titleMn": "\"Цөмөөхэй\" балет",
@@ -590,6 +639,29 @@
       ],
       "url": "https://www.worldcubeassociation.org/competitions/UlaanbaatarWinter2026",
       "sourceName": "World Cube Association"
+    },
+    {
+      "id": "ticketmn-2026-12-12-altan-tsom-round-3",
+      "title": "«Алтан цом 2026-2027» гуравдугаар тойргийн барилдаан",
+      "titleMn": "«Алтан цом 2026-2027» гуравдугаар тойргийн барилдаан",
+      "titleEn": "Altan Tsom 2026-27 team wrestling, round 3",
+      "start": "2026-12-12T13:00",
+      "allDay": false,
+      "location": "Бөхийн өргөө",
+      "locationEn": "Mongolian Wrestling Palace",
+      "description": "The third round of the Altan Tsom team wrestling series: Uvs Nuur Devjee and Khovd Devjee, Ajnai, Khatant International and MCS Energy against Ev Mongol. From 13:00.",
+      "cost": "from 10,000₮",
+      "category": "Sports",
+      "tags": [
+        "wrestling",
+        "bökh",
+        "team",
+        "бөх"
+      ],
+      "url": "https://www.ticket.mn/event/3375",
+      "sourceName": "Ticket.mn",
+      "lat": 47.917851,
+      "lng": 106.935278
     },
     {
       "id": "allevents-2026-12-12-frida-kahlo-letters-book-launch",
