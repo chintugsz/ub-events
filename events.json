@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T07:09:10+08:00",
+  "updatedAt": "2026-12-09T06:53:39+08:00",
   "publishers": [
     {
       "name": "MONTSAME",
@@ -241,28 +241,6 @@
       "image": "https://assets.mnb.mn/media/2026/11/a4cd33d6890d-2w46opvb8bhwygk207hmdnygsplytfphjmp44386ie5gprvwjhbsuegzsogekfcl.full.webp"
     },
     {
-      "id": "urlag-2026-11-30-ikh-mongolyn-shuteen-urlag",
-      "title": "«Их Монголын шүтээн урлаг» үзэсгэлэн",
-      "titleMn": "Г.Пүрэвбат агсны нэрэмжит «Их Монголын шүтээн урлаг» үзэсгэлэн",
-      "titleEn": "Great Mongolian Sacred Art exhibition",
-      "start": "2026-11-30",
-      "end": "2026-12-08",
-      "allDay": true,
-      "location": "Монголын уран зургийн галерей, үзүүлэнгийн их танхим",
-      "locationEn": "Mongolian Painting Gallery, main exhibition hall",
-      "description": "More than 150 works of Mongolian Buddhist sacred art by 21 artists, in an exhibition named after the late artist G. Pürevbat and organised by the Mongolian Traditional Art and Culture Center. On until 8 December.",
-      "category": "Arts & Museums",
-      "tags": [
-        "exhibition",
-        "buddhist art",
-        "painting",
-        "үзэсгэлэн"
-      ],
-      "url": "https://urlag.mn/post/164315",
-      "sourceName": "Urlag.mn",
-      "image": "https://urlag.mn/wp-content/uploads/2026/11/923008356_122209045652751557_1581855346571310121_n.jpg"
-    },
-    {
       "id": "mnb-2026-12-02-asian-powerlifting-championships",
       "title": "Пауэрлифтингийн Азийн АШТ",
       "titleMn": "Пауэрлифтингийн Азийн аварга шалгаруулах тэмцээн",
@@ -333,48 +311,6 @@
       "lat": 47.926224,
       "lng": 106.935273,
       "image": "https://www.ticket.mn/files/concerts/sliders/1200x630_AbvpbJB.jpg"
-    },
-    {
-      "id": "mba-2026-12-08-the-league-games",
-      "title": "The League: сагсан бөмбөгийн тоглолтууд (12/08)",
-      "titleMn": "Сагсан бөмбөгийн Үндэсний дээд лиг",
-      "titleEn": "The League: national basketball games (8 Dec)",
-      "start": "2026-12-08T18:00",
-      "allDay": false,
-      "location": "M Bank Arena",
-      "locationEn": "M Bank Arena",
-      "description": "Men's games: Sono Brothers vs Darkhan United at 18:00 and SG Apes vs South Gobi Broncos at 20:30.",
-      "category": "Sports",
-      "tags": [
-        "basketball",
-        "The League",
-        "сагсан бөмбөг"
-      ],
-      "url": "https://mongolia.basketball/mn/competitions/league/schedule?month=2026-12",
-      "sourceName": "Mongolian Basketball Association"
-    },
-    {
-      "id": "bilet-2026-12-08-conservatory-jazz-ensembles-fat-cat",
-      "title": "Jazz Ensembles: Mongolian State Conservatory",
-      "titleMn": "Jazz Ensembles: Mongolian State Conservatory",
-      "titleEn": "Jazz Ensembles: Mongolian State Conservatory",
-      "start": "2026-12-08T21:00",
-      "allDay": false,
-      "location": "Fat Cat Jazz Club",
-      "locationEn": "Fat Cat Jazz Club",
-      "description": "Student ensembles from the Mongolian State Conservatory's jazz department play original compositions and new arrangements, with guest artists Jordi Roviró, Albin Ormegard, Maxim Burtsev, Gal Golob and Jan Zeimetz. Ages 18+ (16–17 with a parent).",
-      "cost": "from 45,000₮",
-      "category": "Music & Performance",
-      "tags": [
-        "jazz",
-        "live music",
-        "students",
-        "жазз"
-      ],
-      "url": "https://bilet.mn/e/ext-fatcatjazzclub-com-2e38b26bd82a",
-      "sourceName": "bilet.mn",
-      "lat": 47.915201,
-      "lng": 106.917441
     },
     {
       "id": "mba-2026-12-09-the-league-games",
