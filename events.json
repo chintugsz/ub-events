@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T06:53:39+08:00",
+  "updatedAt": "2026-12-09T07:18:44+08:00",
   "publishers": [
     {
       "name": "MONTSAME",
@@ -311,6 +311,29 @@
       "lat": 47.926224,
       "lng": 106.935273,
       "image": "https://www.ticket.mn/files/concerts/sliders/1200x630_AbvpbJB.jpg"
+    },
+    {
+      "id": "urlag-2026-12-08-shivnee-battuya",
+      "title": "«Шивнээ» үзэсгэлэн",
+      "titleMn": "Зураач Ц.Баттуяагийн «Шивнээ» үзэсгэлэн",
+      "titleEn": "Shivnee (Whisper): Ts. Battuya exhibition",
+      "start": "2026-12-08",
+      "end": "2026-12-14",
+      "allDay": true,
+      "location": "Г.Занабазарын нэрэмжит Дүрслэх урлагийн музей",
+      "locationEn": "Zanabazar Museum of Fine Arts",
+      "description": "A solo show of more than 80 works by artist Ts. Battuya, journeying through colour, feeling and imagination. On until 14 December.",
+      "category": "Arts & Museums",
+      "tags": [
+        "exhibition",
+        "painting",
+        "art",
+        "үзэсгэлэн"
+      ],
+      "url": "https://urlag.mn/post/165185",
+      "sourceName": "Urlag.mn",
+      "lat": 47.920172,
+      "lng": 106.90967
     },
     {
       "id": "mba-2026-12-09-the-league-games",
@@ -1191,6 +1214,29 @@
       "lat": 47.923515,
       "lng": 106.87492,
       "image": "https://new.urgoo.mn/movies/HO00001187/opengraph-image-122a59?9de437aa37addad2"
+    },
+    {
+      "id": "urgoo-2027-01-08-pendulum",
+      "title": "Pendulum",
+      "titleMn": "Pendulum",
+      "titleEn": "Pendulum",
+      "start": "2027-01-08",
+      "allDay": true,
+      "location": "Өргөө кино театр",
+      "locationEn": "Urgoo Cinema",
+      "description": "Horror mystery (1 h 49 min, rated R, adults only): a couple travels to a treatment centre in New Mexico, where one falls under a leader's influence and the other begins to suspect a terrifying truth. Opens at Urgoo cinemas.",
+      "category": "Film",
+      "tags": [
+        "film",
+        "horror",
+        "mystery",
+        "кино",
+        "нээлт"
+      ],
+      "url": "https://new.urgoo.mn/movies/HO00001188",
+      "sourceName": "Urgoo Cinema",
+      "lat": 47.923515,
+      "lng": 106.87492
     },
     {
       "id": "tedx-2026-11-21-ulaanbaatar-elite-youth",
