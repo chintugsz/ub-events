@@ -333,7 +333,8 @@
       "url": "https://urlag.mn/post/165185",
       "sourceName": "Urlag.mn",
       "lat": 47.920172,
-      "lng": 106.90967
+      "lng": 106.90967,
+      "image": "https://urlag.mn/wp-content/uploads/2026/12/2-3-3.jpg"
     },
     {
       "id": "mba-2026-12-09-the-league-games",
@@ -1236,7 +1237,8 @@
       "url": "https://new.urgoo.mn/movies/HO00001188",
       "sourceName": "Urgoo Cinema",
       "lat": 47.923515,
-      "lng": 106.87492
+      "lng": 106.87492,
+      "image": "https://new.urgoo.mn/movies/HO00001188/opengraph-image-122a59?9de437aa37addad2"
     },
     {
       "id": "tedx-2026-11-21-ulaanbaatar-elite-youth",
