@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T07:18:44+08:00",
+  "updatedAt": "2026-12-10T06:53:28+08:00",
   "publishers": [
     {
       "name": "MONTSAME",
@@ -335,71 +335,6 @@
       "lat": 47.920172,
       "lng": 106.90967,
       "image": "https://urlag.mn/wp-content/uploads/2026/12/2-3-3.jpg"
-    },
-    {
-      "id": "mba-2026-12-09-the-league-games",
-      "title": "The League: сагсан бөмбөгийн тоглолтууд (12/09)",
-      "titleMn": "Сагсан бөмбөгийн Үндэсний дээд лиг",
-      "titleEn": "The League: national basketball games (9 Dec)",
-      "start": "2026-12-09T15:30",
-      "allDay": false,
-      "location": "M Bank Arena",
-      "locationEn": "M Bank Arena",
-      "description": "Men's games: Khan Falcons vs SUA TLG Tushig Bagana at 15:30, Western Warriors vs Selenge Bodons at 18:00 and BCH Knights vs Omni Erdenet Miners at 20:30.",
-      "category": "Sports",
-      "tags": [
-        "basketball",
-        "The League",
-        "сагсан бөмбөг"
-      ],
-      "url": "https://mongolia.basketball/mn/competitions/league/schedule?month=2026-12",
-      "sourceName": "Mongolian Basketball Association"
-    },
-    {
-      "id": "bilet-2026-12-09-khulangiin-udesh",
-      "title": "«Хулангийн үдэш» яруу найргийн цэнгүүн",
-      "titleMn": "«Хулангийн үдэш» яруу найргийн цэнгүүн",
-      "titleEn": "Khulangiin Udesh poetry evening",
-      "start": "2026-12-09T18:30",
-      "allDay": false,
-      "location": "РЦНК",
-      "locationEn": "Russian Centre for Science and Culture",
-      "description": "The fourth staging of this poetry show, held with the Russian Centre to mark 105 years of diplomatic relations between Mongolia and Russia.",
-      "cost": "from 30,000₮",
-      "category": "Music & Performance",
-      "tags": [
-        "poetry",
-        "show",
-        "яруу найраг"
-      ],
-      "url": "https://bilet.mn/e/ext-ticket-mn-c9bd453d7f91",
-      "sourceName": "bilet.mn",
-      "lat": 47.926224,
-      "lng": 106.935273,
-      "image": "https://ticket.mn/files/concerts/sliders/AIMAG-TsERGIIN-TsOLTOI-BOLON-ZALUU-BOKhChUUDIIN-BARILDAAN-29.png"
-    },
-    {
-      "id": "bilet-2026-12-09-advertisers-night-2026",
-      "title": "Advertiser's Night 2026",
-      "titleEn": "Advertiser's Night 2026",
-      "start": "2026-12-09T19:30",
-      "allDay": false,
-      "location": "Тэнгис кино театр",
-      "locationEn": "Tengis Cinema",
-      "description": "The sixth yearly non-profit screening of award-winning advertising from The One Show, CLIO, D&AD, ADC and other awards, with a talk about the thinking behind the work. Organised by Adstation and Project magazine. Tickets are non-refundable.",
-      "cost": "from 20,000₮",
-      "category": "Film",
-      "tags": [
-        "advertising",
-        "creative",
-        "screening",
-        "кино"
-      ],
-      "url": "https://bilet.mn/e/ext-ticket-mn-dd90a594261e",
-      "sourceName": "bilet.mn",
-      "lat": 47.922806,
-      "lng": 106.90449,
-      "image": "https://ticket.mn/files/concerts/sliders/AIMAG-TsERGIIN-TsOLTOI-BOLON-ZALUU-BOKhChUUDIIN-BARILDAAN-32.png"
     },
     {
       "id": "ticketmn-2026-12-10-democratic-revolution-wrestling",
