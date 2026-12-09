@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T06:53:28+08:00",
+  "updatedAt": "2026-12-10T07:13:09+08:00",
   "publishers": [
     {
       "name": "MONTSAME",
@@ -335,6 +335,27 @@
       "lat": 47.920172,
       "lng": 106.90967,
       "image": "https://urlag.mn/wp-content/uploads/2026/12/2-3-3.jpg"
+    },
+    {
+      "id": "urlag-2026-12-09-barguzin-tokhom-10",
+      "title": "«Баргужин төхөм – 10 жил» үзэсгэлэн",
+      "titleMn": "«Баргужин төхөм – 10 жил» хамтарсан үзэсгэлэн",
+      "titleEn": "Barguzin Tökhöm: 10 Years, group exhibition",
+      "start": "2026-12-09",
+      "end": "2026-12-15",
+      "allDay": true,
+      "location": "Монголын театрын музейн үзэсгэлэнгийн танхим",
+      "locationEn": "Mongolian Theatre Museum exhibition hall",
+      "description": "More than 50 works painted over ten years of plein-air trips to Barguzin in Buryatia, organised by the Mongolian Painters' Union with Buryatia's Barguzin Tökhöm centre. On until 15 December.",
+      "category": "Arts & Museums",
+      "tags": [
+        "exhibition",
+        "painting",
+        "art",
+        "үзэсгэлэн"
+      ],
+      "url": "https://urlag.mn/post/165306",
+      "sourceName": "Urlag.mn"
     },
     {
       "id": "ticketmn-2026-12-10-democratic-revolution-wrestling",
