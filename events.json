@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T07:13:09+08:00",
+  "updatedAt": "2026-12-11T06:53:30+08:00",
   "publishers": [
     {
       "name": "MONTSAME",
@@ -241,28 +241,6 @@
       "image": "https://assets.mnb.mn/media/2026/11/a4cd33d6890d-2w46opvb8bhwygk207hmdnygsplytfphjmp44386ie5gprvwjhbsuegzsogekfcl.full.webp"
     },
     {
-      "id": "mnb-2026-12-02-asian-powerlifting-championships",
-      "title": "Пауэрлифтингийн Азийн АШТ",
-      "titleMn": "Пауэрлифтингийн Азийн аварга шалгаруулах тэмцээн",
-      "titleEn": "Asian Powerlifting Championships",
-      "start": "2026-12-02",
-      "end": "2026-12-10",
-      "allDay": true,
-      "location": "Holiday Inn Ulaanbaatar зочид буудал",
-      "locationEn": "Holiday Inn Ulaanbaatar hotel",
-      "description": "The Asian open and masters powerlifting championships, held in Ulaanbaatar with more than 370 athletes from 21 countries registered. From 2 to 10 December.",
-      "category": "Sports",
-      "tags": [
-        "powerlifting",
-        "championship",
-        "sports",
-        "пауэрлифтинг"
-      ],
-      "url": "https://www.mnb.mn/article/mongol-ulsad-pauerliftingiin-aziin-asht-bolno-5007",
-      "sourceName": "MNB",
-      "image": "https://assets.mnb.mn/media/2026/11/efcb1071e128-928381619-1460770496249965-5296693735594462963-n.full.webp"
-    },
-    {
       "id": "montsame-2026-12-02-2000-year-old-textiles",
       "title": "«2000 жилийн тэртээх нэхмэл эдлэл» үзэсгэлэн",
       "titleMn": "«2000 жилийн тэртээх нэхмэл эдлэл» тусгай үзэсгэлэн",
@@ -357,49 +335,6 @@
       "url": "https://urlag.mn/post/165306",
       "sourceName": "Urlag.mn",
       "image": "https://urlag.mn/wp-content/uploads/2026/12/Untitled-Design-3.png"
-    },
-    {
-      "id": "ticketmn-2026-12-10-democratic-revolution-wrestling",
-      "title": "Ардчилсан хувьсгалын ойд зориулсан уламжлалт барилдаан",
-      "titleMn": "Ардчилсан хувьсгалын ойд зориулсан уламжлалт барилдаан",
-      "titleEn": "Democratic Revolution anniversary wrestling",
-      "start": "2026-12-10T13:00",
-      "allDay": false,
-      "location": "Бөхийн өргөө",
-      "locationEn": "Mongolian Wrestling Palace",
-      "description": "A traditional Mongolian wrestling tournament of 128 wrestlers for the 37th anniversary of the democratic revolution and International Human Rights Day. From 13:00.",
-      "cost": "from 20,000₮",
-      "category": "Sports",
-      "tags": [
-        "wrestling",
-        "bökh",
-        "sports",
-        "бөх"
-      ],
-      "url": "https://www.ticket.mn/event/3376",
-      "sourceName": "Ticket.mn",
-      "lat": 47.917851,
-      "lng": 106.935278,
-      "image": "https://www.ticket.mn/files/concerts/sliders/AIMAG-TsERGIIN-TsOLTOI-BOLON-ZALUU-BOKhChUUDIIN-BARILDAAN-43.png"
-    },
-    {
-      "id": "mba-2026-12-10-the-league-games",
-      "title": "The League: сагсан бөмбөгийн тоглолтууд (12/10)",
-      "titleMn": "Сагсан бөмбөгийн Үндэсний дээд лиг",
-      "titleEn": "The League: national basketball games (10 Dec)",
-      "start": "2026-12-10T15:30",
-      "allDay": false,
-      "location": "M Bank Arena",
-      "locationEn": "M Bank Arena",
-      "description": "Men's games: SG Apes vs Sono Brothers at 15:30 and Darkhan United vs South Gobi Broncos at 20:30.",
-      "category": "Sports",
-      "tags": [
-        "basketball",
-        "The League",
-        "сагсан бөмбөг"
-      ],
-      "url": "https://mongolia.basketball/mn/competitions/league/schedule?month=2026-12",
-      "sourceName": "Mongolian Basketball Association"
     },
     {
       "id": "urgoo-2026-12-11-above-the-below",
