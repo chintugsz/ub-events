@@ -357,7 +357,8 @@
       "url": "https://www.tengis.mn/film/tristestropiques",
       "sourceName": "Tengis Cinema",
       "lat": 47.922806,
-      "lng": 106.90449
+      "lng": 106.90449,
+      "image": "https://www.tengis.mn/resource/tengis-v2/movies/posters/KVf0A-29teXqxWTzuIWWQ-0001001241/horizontal.jpg"
     },
     {
       "id": "urgoo-2026-12-11-above-the-below",
@@ -886,7 +887,8 @@
         "сагсан бөмбөг"
       ],
       "url": "https://talon.mn/event-groups/mba-cup-2026",
-      "sourceName": "talon.mn"
+      "sourceName": "talon.mn",
+      "image": "https://talon-bucket-s3.s3.ap-southeast-1.amazonaws.com/event-groups/e8171fdd-71d9-419f-a873-c7030551cba9/c208f2e5-b1d9-4324-9bf0-15dfcf1a8603.jpg"
     },
     {
       "id": "ticketmn-2026-12-21-neujahrskonzert",
