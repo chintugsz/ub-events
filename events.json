@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T06:53:30+08:00",
+  "updatedAt": "2026-12-11T07:13:02+08:00",
   "publishers": [
     {
       "name": "MONTSAME",
@@ -337,6 +337,29 @@
       "image": "https://urlag.mn/wp-content/uploads/2026/12/Untitled-Design-3.png"
     },
     {
+      "id": "tengis-2026-12-11-tristes-tropiques",
+      "title": "Tristes Tropiques",
+      "titleMn": "Tristes Tropiques",
+      "titleEn": "Tristes Tropiques",
+      "start": "2026-12-11",
+      "allDay": true,
+      "location": "Тэнгис кино театр",
+      "locationEn": "Tengis Cinema",
+      "description": "Crime thriller (1 h 47 min, PG-13): after their mentor is killed, the young members of a gang swear revenge while suspecting one another and fighting rival gangs. Opens at Tengis and Tengis Gegeenten.",
+      "category": "Film",
+      "tags": [
+        "film",
+        "thriller",
+        "crime",
+        "кино",
+        "нээлт"
+      ],
+      "url": "https://www.tengis.mn/film/tristestropiques",
+      "sourceName": "Tengis Cinema",
+      "lat": 47.922806,
+      "lng": 106.90449
+    },
+    {
       "id": "urgoo-2026-12-11-above-the-below",
       "title": "Above the Below",
       "titleEn": "Above the Below",
@@ -565,8 +588,8 @@
     },
     {
       "id": "montsame-2026-12-13-1024-wrestlers-tournament",
-      "title": "1024 бөхийн барилдаан",
-      "titleMn": "Аймаг, цэрэг, сумын цолтой 1024 бөхийн барилдаан",
+      "title": "Бор аварга сангийн нэрэмжит 1024 бөхийн барилдаан",
+      "titleMn": "Бор аварга сангийн нэрэмжит АЦЦБЗ 1024 бөхийн барилдаан",
       "titleEn": "1,024-wrestler tournament",
       "start": "2026-12-13T10:00",
       "allDay": false,
@@ -580,11 +603,12 @@
         "sports",
         "бөх"
       ],
-      "url": "https://montsame.mn/mn/article/CJlQz1KvLqh4QgSedM3W0",
-      "sourceName": "MONTSAME",
+      "url": "https://www.ticket.mn/event/3377",
+      "sourceName": "Ticket.mn",
       "lat": 47.917851,
       "lng": 106.935278,
-      "image": "https://montsame.mn/mn/share-image?v=3&src=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%252FW1LW7PkBeftfT1PuTqGFVd62d694a-fc63-496d-8f30-75e6472ca344.jpeg"
+      "image": "https://montsame.mn/mn/share-image?v=3&src=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%252FW1LW7PkBeftfT1PuTqGFVd62d694a-fc63-496d-8f30-75e6472ca344.jpeg",
+      "cost": "from 30,000₮"
     },
     {
       "id": "mba-2026-12-14-the-league-games",
@@ -844,6 +868,25 @@
       "url": "https://bilet.mn/e/ext-portal-mn-1052536ff081",
       "sourceName": "bilet.mn",
       "image": "https://cdn.portal.mn/uploads/9e0943da-6419-443a-86c3-73bb60de7d3c.webp"
+    },
+    {
+      "id": "talon-2026-12-21-mba-cup-semifinals",
+      "title": "МСБХ-ны холбооны цом: хагас шигшээ",
+      "titleMn": "МСБХ-ны холбооны цомын тэмцээний хагас шигшээ шатны тоглолтууд",
+      "titleEn": "Basketball Federation Cup 2026: semifinals",
+      "start": "2026-12-21T13:00",
+      "allDay": false,
+      "location": "M Bank Arena",
+      "locationEn": "M Bank Arena",
+      "description": "The semifinal games of the Mongolian Basketball Federation's annual cup, from 13:00. Tickets on talon.mn (sales open soon).",
+      "category": "Sports",
+      "tags": [
+        "basketball",
+        "cup",
+        "сагсан бөмбөг"
+      ],
+      "url": "https://talon.mn/event-groups/mba-cup-2026",
+      "sourceName": "talon.mn"
     },
     {
       "id": "ticketmn-2026-12-21-neujahrskonzert",
