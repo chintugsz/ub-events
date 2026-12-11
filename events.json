@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T06:53:28+08:00",
+  "updatedAt": "2026-12-12T07:11:45+08:00",
   "publishers": [
     {
       "name": "MONTSAME",
@@ -996,6 +996,27 @@
       "url": "https://www.ticket.mn/event/3370",
       "sourceName": "Ticket.mn",
       "image": "https://www.ticket.mn/files/concerts/sliders/AIMAG-TsERGIIN-TsOLTOI-BOLON-ZALUU-BOKhChUUDIIN-BARILDAAN-38.png"
+    },
+    {
+      "id": "urlag-2026-12-27-jojo-night-of-a-thousand-lights",
+      "title": "Jojo: A Night of a Thousand Lights",
+      "titleMn": "Дуучин Jojo (Б.Өнөрзул) «A Night of a Thousand Lights»",
+      "titleEn": "Jojo: A Night of a Thousand Lights",
+      "start": "2026-12-27",
+      "allDay": true,
+      "location": "UG Palace",
+      "locationEn": "UG Palace",
+      "description": "Singer Jojo (B. Önörzul)'s New Year special: jazz versions of New Year songs with jazz singers, a symphony orchestra and a big band, in a daytime and an evening show. Part of the proceeds brings children from a target group to the show.",
+      "category": "Music & Performance",
+      "tags": [
+        "concert",
+        "jazz",
+        "new year",
+        "тоглолт",
+        "шинэ жил"
+      ],
+      "url": "https://urlag.mn/post/165409",
+      "sourceName": "Urlag.mn"
     },
     {
       "id": "mba-2026-12-30-the-league-games",
