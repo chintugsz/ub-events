@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T07:11:45+08:00",
+  "updatedAt": "2026-12-13T06:53:33+08:00",
   "publishers": [
     {
       "name": "MONTSAME",
@@ -337,29 +337,6 @@
       "image": "https://urlag.mn/wp-content/uploads/2026/12/Untitled-Design-3.png"
     },
     {
-      "id": "burged61-2026-12-12-khurel-buga-leather-art",
-      "title": "«Хүрэл буга» арьсан урлагийн үзэсгэлэн",
-      "titleMn": "Монголын арьсан урлагийн «Хүрэл буга» нийгэмлэгийн 10 жилийн ойн хүндэтгэлийн үзэсгэлэн",
-      "titleEn": "Khürel Buga: Mongolian leather art, 10th anniversary exhibition",
-      "start": "2026-12-12",
-      "allDay": true,
-      "location": "Чингис хаан үндэсний музей",
-      "locationEn": "Chinggis Khaan National Museum",
-      "description": "A 10th-anniversary exhibition by the \"Khürel Buga\" Mongolian leather-art society, held with the first-day launch of a \"Mongolian leather art\" postage stamp. From MONTSAME's weekly roundup.",
-      "category": "Arts & Museums",
-      "tags": [
-        "exhibition",
-        "leather art",
-        "craft",
-        "үзэсгэлэн"
-      ],
-      "url": "https://burged61.mn/p/14732",
-      "sourceName": "Burged61.mn",
-      "lat": 47.922685,
-      "lng": 106.914879,
-      "image": "https://burged61.mn/thumb/post/14732/46a7khonog_1200x630.jpeg?v=1796621291"
-    },
-    {
       "id": "ticketmn-2026-12-12-tsumuukhei-ballet",
       "title": "П.И.Чайковский \"Цөмөөхэй\" балет",
       "titleMn": "\"Цөмөөхэй\" балет",
@@ -382,74 +359,6 @@
       "lat": 47.919491,
       "lng": 106.919385,
       "image": "https://www.ticket.mn/files/concerts/sliders/Untitled-Design-2026-10-29T180048.183.png"
-    },
-    {
-      "id": "wca-2026-12-12-ulaanbaatar-winter-2026",
-      "title": "Ulaanbaatar Winter 2026",
-      "titleMn": "Ulaanbaatar Winter 2026 (Рубик шооны тэмцээн)",
-      "titleEn": "Ulaanbaatar Winter 2026 (speedcubing competition)",
-      "start": "2026-12-12",
-      "allDay": true,
-      "location": "Morning Star Event Hall, Morning Star Residence 34V, 42-р хороо, Баянзүрх",
-      "locationEn": "Morning Star Event Hall, Morning Star Residence Building 34V, 42nd khoroo, Bayanzurkh",
-      "description": "An official World Cube Association speedcubing (Rubik's cube) competition for up to 100 competitors. Spectators can attend for a 5,000₮ entry fee.",
-      "cost": "5,000₮ to watch",
-      "category": "Sports",
-      "tags": [
-        "speedcubing",
-        "Rubik's cube",
-        "competition",
-        "students",
-        "Рубик"
-      ],
-      "url": "https://www.worldcubeassociation.org/competitions/UlaanbaatarWinter2026",
-      "sourceName": "World Cube Association"
-    },
-    {
-      "id": "ticketmn-2026-12-12-altan-tsom-round-3",
-      "title": "«Алтан цом 2026-2027» гуравдугаар тойргийн барилдаан",
-      "titleMn": "«Алтан цом 2026-2027» гуравдугаар тойргийн барилдаан",
-      "titleEn": "Altan Tsom 2026-27 team wrestling, round 3",
-      "start": "2026-12-12T13:00",
-      "allDay": false,
-      "location": "Бөхийн өргөө",
-      "locationEn": "Mongolian Wrestling Palace",
-      "description": "The third round of the Altan Tsom team wrestling series: Uvs Nuur Devjee and Khovd Devjee, Ajnai, Khatant International and MCS Energy against Ev Mongol. From 13:00.",
-      "cost": "from 10,000₮",
-      "category": "Sports",
-      "tags": [
-        "wrestling",
-        "bökh",
-        "team",
-        "бөх"
-      ],
-      "url": "https://www.ticket.mn/event/3375",
-      "sourceName": "Ticket.mn",
-      "lat": 47.917851,
-      "lng": 106.935278,
-      "image": "https://www.ticket.mn/files/concerts/sliders/AIMAG-TsERGIIN-TsOLTOI-BOLON-ZALUU-BOKhChUUDIIN-BARILDAAN-42.png"
-    },
-    {
-      "id": "allevents-2026-12-12-frida-kahlo-letters-book-launch",
-      "title": "Фрида Кало «ЗАХИДАЛ» — Номын нээлт",
-      "titleMn": "Фрида Кало «Захидал» номын нээлт",
-      "titleEn": "Frida Kahlo \"Letters\": book launch",
-      "start": "2026-12-12T18:00",
-      "end": "2026-12-12T21:00",
-      "allDay": false,
-      "location": "Khukhnar.CAB / Khukhnar Contemporary Art Space",
-      "locationEn": "Khukhnar Contemporary Art Space",
-      "description": "Livre Publishing launches the Mongolian edition of Frida Kahlo's letters. The first 30 guests who share the event post get a free copy of the book.",
-      "category": "Talks & Learning",
-      "tags": [
-        "books",
-        "book launch",
-        "art",
-        "ном",
-        "номын нээлт"
-      ],
-      "url": "https://allevents.in/ulaanbaatar/Фрида-Кало-«ЗАХИДАЛ»-Номын-нээлт-Эхний-30-зочинд-ном-бэлэглэнэ/200031060607411",
-      "sourceName": "allevents.in"
     },
     {
       "id": "ticketmn-2026-12-13-zuruud-grinch",
