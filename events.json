@@ -468,7 +468,8 @@
         "кино"
       ],
       "url": "https://www.tix.mn/movies/avengers-infinity-night",
-      "sourceName": "tix.mn"
+      "sourceName": "tix.mn",
+      "image": "https://media.tix.mn/og/movies/d63a0efe-fbda-4ee7-902f-46773808dbe0-fcc778d2eeebecdabcfa94e3.jpg"
     },
     {
       "id": "mba-2026-12-16-the-league-games",
