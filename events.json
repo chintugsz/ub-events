@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T06:53:33+08:00",
+  "updatedAt": "2026-12-13T07:12:32+08:00",
   "publishers": [
     {
       "name": "MONTSAME",
@@ -144,6 +144,10 @@
     {
       "name": "Burged61.mn",
       "url": "https://burged61.mn"
+    },
+    {
+      "name": "tix.mn",
+      "url": "https://www.tix.mn"
     }
   ],
   "events": [
@@ -444,6 +448,27 @@
       ],
       "url": "https://mongolia.basketball/mn/competitions/league/schedule?month=2026-12",
       "sourceName": "Mongolian Basketball Association"
+    },
+    {
+      "id": "tixmn-2026-12-15-avengers-infinity-night",
+      "title": "Avengers Infinity Night: quiz & movie discussion",
+      "titleMn": "Avengers Infinity Night: Quiz Night & Movie Discussion",
+      "titleEn": "Avengers Infinity Night: quiz & movie discussion",
+      "start": "2026-12-15T19:00",
+      "end": "2026-12-15T21:00",
+      "allDay": false,
+      "location": "Cinema Next Skywing",
+      "locationEn": "Cinema Next Skywing",
+      "description": "A Marvel trivia night for teams of three, followed by a discussion of the films, three days before Avengers: Doomsday opens. Prizes total 950,000₮ plus 19 Avengers: Doomsday tickets. All ages.",
+      "category": "Film",
+      "tags": [
+        "quiz",
+        "marvel",
+        "movies",
+        "кино"
+      ],
+      "url": "https://www.tix.mn/movies/avengers-infinity-night",
+      "sourceName": "tix.mn"
     },
     {
       "id": "mba-2026-12-16-the-league-games",
