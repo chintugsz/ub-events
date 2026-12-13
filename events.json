@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T07:12:32+08:00",
+  "updatedAt": "2026-12-14T06:53:30+08:00",
   "publishers": [
     {
       "name": "MONTSAME",
@@ -386,30 +386,6 @@
       "url": "https://www.ticket.mn/event/3307",
       "sourceName": "Ticket.mn",
       "image": "https://www.ticket.mn/files/concerts/sliders/Untitled-Design-2026-10-22T174601.553.png"
-    },
-    {
-      "id": "montsame-2026-12-13-1024-wrestlers-tournament",
-      "title": "Бор аварга сангийн нэрэмжит 1024 бөхийн барилдаан",
-      "titleMn": "Бор аварга сангийн нэрэмжит АЦЦБЗ 1024 бөхийн барилдаан",
-      "titleEn": "1,024-wrestler tournament",
-      "start": "2026-12-13T10:00",
-      "allDay": false,
-      "location": "Бөхийн өргөө",
-      "locationEn": "Mongolian Wrestling Palace",
-      "description": "A first-of-its-kind one-day Mongolian wrestling tournament for 1,024 wrestlers holding aimag, army or soum titles, organised by the Mongolian National Wrestling Federation. Bouts start at 10:00 and the winner takes 30 million ₮.",
-      "category": "Sports",
-      "tags": [
-        "wrestling",
-        "bökh",
-        "sports",
-        "бөх"
-      ],
-      "url": "https://www.ticket.mn/event/3377",
-      "sourceName": "Ticket.mn",
-      "lat": 47.917851,
-      "lng": 106.935278,
-      "image": "https://montsame.mn/mn/share-image?v=3&src=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%252FW1LW7PkBeftfT1PuTqGFVd62d694a-fc63-496d-8f30-75e6472ca344.jpeg",
-      "cost": "from 30,000₮"
     },
     {
       "id": "mba-2026-12-14-the-league-games",
