@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T06:53:30+08:00",
+  "updatedAt": "2026-12-14T07:11:10+08:00",
   "publishers": [
     {
       "name": "MONTSAME",
@@ -405,6 +405,29 @@
       ],
       "url": "https://mongolia.basketball/mn/competitions/league/schedule?month=2026-12",
       "sourceName": "Mongolian Basketball Association"
+    },
+    {
+      "id": "mnb-2026-12-15-ulaanbaatar-winterland-opening",
+      "title": "Ulaanbaatar Winterland by Storepay нээлт",
+      "titleMn": "«Ulaanbaatar Winterland by Storepay» нээлт",
+      "titleEn": "Ulaanbaatar Winterland opens",
+      "start": "2026-12-15",
+      "allDay": true,
+      "location": "Сүхбаатарын талбай",
+      "locationEn": "Sükhbaatar Square",
+      "description": "A winter town opens on Sükhbaatar Square on 15 December, with a skating rink for adults and children, more than 20 ice sculptures by Mongolian ice artists, and hot food and drinks. It stays up for the winter season.",
+      "category": "Outdoors & Parks",
+      "tags": [
+        "winter",
+        "ice skating",
+        "ice sculptures",
+        "new year",
+        "шинэ жил"
+      ],
+      "url": "https://www.mnb.mn/article/ulaanbaatar-winterland-by-storepay-12-dugaar-saryn-15-nd-neeltee-khiine-4522",
+      "sourceName": "MNB",
+      "lat": 47.919045,
+      "lng": 106.91755
     },
     {
       "id": "mba-2026-12-15-the-league-games",
