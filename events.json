@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T07:11:10+08:00",
+  "updatedAt": "2026-12-15T06:53:31+08:00",
   "publishers": [
     {
       "name": "MONTSAME",
@@ -223,28 +223,6 @@
       "image": "https://talon-bucket-s3.s3.ap-southeast-1.amazonaws.com/event-groups/e8171fdd-71d9-419f-a873-c7030551cba9/1b180502-c969-48d8-b16e-617cb585baa3.webp"
     },
     {
-      "id": "mnb-2026-11-27-tsog-khiimoriin-shuteen-exhibition",
-      "title": "«Цог хийморийн шүтээн» үзэсгэлэн",
-      "titleMn": "«Цог хийморийн шүтээн» хүндэтгэлийн үзэсгэлэн",
-      "titleEn": "Tsog Khiimoriin Shuteen: Tsogmagnai memorial exhibition",
-      "start": "2026-11-27",
-      "end": "2026-12-14",
-      "allDay": true,
-      "location": "ССАЖЗЯ-ны үзэсгэлэнгийн танхим",
-      "locationEn": "Exhibition hall of the Ministry of Culture, Sports, Tourism and Youth",
-      "description": "A memorial exhibition for the renowned sculptor N. Tsogmagnai, showing his work, mainly sculptures of Mongolian horses. On until 14 December.",
-      "category": "Arts & Museums",
-      "tags": [
-        "exhibition",
-        "sculpture",
-        "horses",
-        "үзэсгэлэн"
-      ],
-      "url": "https://www.mnb.mn/article/tsog-khiimoriin-shuteen-uzesgelen-delgegdlee-8815",
-      "sourceName": "MNB",
-      "image": "https://assets.mnb.mn/media/2026/11/a4cd33d6890d-2w46opvb8bhwygk207hmdnygsplytfphjmp44386ie5gprvwjhbsuegzsogekfcl.full.webp"
-    },
-    {
       "id": "montsame-2026-12-02-2000-year-old-textiles",
       "title": "«2000 жилийн тэртээх нэхмэл эдлэл» үзэсгэлэн",
       "titleMn": "«2000 жилийн тэртээх нэхмэл эдлэл» тусгай үзэсгэлэн",
@@ -293,30 +271,6 @@
       "lat": 47.926224,
       "lng": 106.935273,
       "image": "https://www.ticket.mn/files/concerts/sliders/1200x630_AbvpbJB.jpg"
-    },
-    {
-      "id": "urlag-2026-12-08-shivnee-battuya",
-      "title": "«Шивнээ» үзэсгэлэн",
-      "titleMn": "Зураач Ц.Баттуяагийн «Шивнээ» үзэсгэлэн",
-      "titleEn": "Shivnee (Whisper): Ts. Battuya exhibition",
-      "start": "2026-12-08",
-      "end": "2026-12-14",
-      "allDay": true,
-      "location": "Г.Занабазарын нэрэмжит Дүрслэх урлагийн музей",
-      "locationEn": "Zanabazar Museum of Fine Arts",
-      "description": "A solo show of more than 80 works by artist Ts. Battuya, journeying through colour, feeling and imagination. On until 14 December.",
-      "category": "Arts & Museums",
-      "tags": [
-        "exhibition",
-        "painting",
-        "art",
-        "үзэсгэлэн"
-      ],
-      "url": "https://urlag.mn/post/165185",
-      "sourceName": "Urlag.mn",
-      "lat": 47.920172,
-      "lng": 106.90967,
-      "image": "https://urlag.mn/wp-content/uploads/2026/12/2-3-3.jpg"
     },
     {
       "id": "urlag-2026-12-09-barguzin-tokhom-10",
@@ -386,25 +340,6 @@
       "url": "https://www.ticket.mn/event/3307",
       "sourceName": "Ticket.mn",
       "image": "https://www.ticket.mn/files/concerts/sliders/Untitled-Design-2026-10-22T174601.553.png"
-    },
-    {
-      "id": "mba-2026-12-14-the-league-games",
-      "title": "The League: сагсан бөмбөгийн тоглолтууд (12/14)",
-      "titleMn": "Сагсан бөмбөгийн Үндэсний дээд лиг",
-      "titleEn": "The League: national basketball games (14 Dec)",
-      "start": "2026-12-14T15:30",
-      "allDay": false,
-      "location": "M Bank Arena",
-      "locationEn": "M Bank Arena",
-      "description": "Men's games: SUA TLG Tushig Bagana vs Selenge Bodons at 15:30, Sono Brothers vs Omni Erdenet Miners at 18:00 and SG Apes vs Western Warriors at 20:30.",
-      "category": "Sports",
-      "tags": [
-        "basketball",
-        "The League",
-        "сагсан бөмбөг"
-      ],
-      "url": "https://mongolia.basketball/mn/competitions/league/schedule?month=2026-12",
-      "sourceName": "Mongolian Basketball Association"
     },
     {
       "id": "mnb-2026-12-15-ulaanbaatar-winterland-opening",
