@@ -581,7 +581,8 @@
         "хүүхэлдэй"
       ],
       "url": "https://www.ticket.mn/event/3379",
-      "sourceName": "Ticket.mn"
+      "sourceName": "Ticket.mn",
+      "image": "https://www.ticket.mn/files/concerts/sliders/AIMAG-TsERGIIN-TsOLTOI-BOLON-ZALUU-BOKhChUUDIIN-BARILDAAN-46.png"
     },
     {
       "id": "bilet-2026-12-18-semester-off",
@@ -1002,7 +1003,8 @@
       "url": "https://www.ticket.mn/event/3380",
       "sourceName": "Ticket.mn",
       "lat": 47.919491,
-      "lng": 106.919385
+      "lng": 106.919385,
+      "image": "https://www.ticket.mn/files/concerts/sliders/AIMAG-TsERGIIN-TsOLTOI-BOLON-ZALUU-BOKhChUUDIIN-BARILDAAN-47.png"
     },
     {
       "id": "tedx-2026-11-21-ulaanbaatar-elite-youth",
