@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T06:53:31+08:00",
+  "updatedAt": "2026-12-15T07:07:52+08:00",
   "publishers": [
     {
       "name": "MONTSAME",
@@ -342,30 +342,6 @@
       "image": "https://www.ticket.mn/files/concerts/sliders/Untitled-Design-2026-10-22T174601.553.png"
     },
     {
-      "id": "mnb-2026-12-15-ulaanbaatar-winterland-opening",
-      "title": "Ulaanbaatar Winterland by Storepay нээлт",
-      "titleMn": "«Ulaanbaatar Winterland by Storepay» нээлт",
-      "titleEn": "Ulaanbaatar Winterland opens",
-      "start": "2026-12-15",
-      "allDay": true,
-      "location": "Сүхбаатарын талбай",
-      "locationEn": "Sükhbaatar Square",
-      "description": "A winter town opens on Sükhbaatar Square on 15 December, with a skating rink for adults and children, more than 20 ice sculptures by Mongolian ice artists, and hot food and drinks. It stays up for the winter season.",
-      "category": "Outdoors & Parks",
-      "tags": [
-        "winter",
-        "ice skating",
-        "ice sculptures",
-        "new year",
-        "шинэ жил"
-      ],
-      "url": "https://www.mnb.mn/article/ulaanbaatar-winterland-by-storepay-12-dugaar-saryn-15-nd-neeltee-khiine-4522",
-      "sourceName": "MNB",
-      "lat": 47.919045,
-      "lng": 106.91755,
-      "image": "https://assets.mnb.mn/media/2026/12/83f84756e41b-6b1e201d22dfb32b15f75daf.full.webp"
-    },
-    {
       "id": "mba-2026-12-15-the-league-games",
       "title": "The League: сагсан бөмбөгийн тоглолтууд (12/15)",
       "titleMn": "Сагсан бөмбөгийн Үндэсний дээд лиг",
@@ -383,6 +359,30 @@
       ],
       "url": "https://mongolia.basketball/mn/competitions/league/schedule?month=2026-12",
       "sourceName": "Mongolian Basketball Association"
+    },
+    {
+      "id": "mnb-2026-12-15-ulaanbaatar-winterland-opening",
+      "title": "Ulaanbaatar Winterland by Storepay нээлт",
+      "titleMn": "«Ulaanbaatar Winterland by Storepay» нээлт",
+      "titleEn": "Ulaanbaatar Winterland opens",
+      "start": "2026-12-15T19:00",
+      "allDay": false,
+      "location": "Сүхбаатарын талбай",
+      "locationEn": "Sükhbaatar Square",
+      "description": "A winter town opens on Sükhbaatar Square on 15 December at 19:00, with a skating rink for adults and children, more than 20 ice sculptures by Mongolian ice artists, and hot food and drinks. It stays up for the winter season.",
+      "category": "Outdoors & Parks",
+      "tags": [
+        "winter",
+        "ice skating",
+        "ice sculptures",
+        "new year",
+        "шинэ жил"
+      ],
+      "url": "https://www.mnb.mn/article/ulaanbaatar-winterland-by-storepay-12-dugaar-saryn-15-nd-neeltee-khiine-4522",
+      "sourceName": "MNB",
+      "lat": 47.919045,
+      "lng": 106.91755,
+      "image": "https://assets.mnb.mn/media/2026/12/83f84756e41b-6b1e201d22dfb32b15f75daf.full.webp"
     },
     {
       "id": "tixmn-2026-12-15-avengers-infinity-night",
@@ -558,6 +558,30 @@
       "url": "https://urlag.mn/post/161060",
       "sourceName": "Urlag.mn",
       "image": "https://urlag.mn/wp-content/uploads/2026/10/%D0%91.%D0%A1%D0%B0%D1%80%D0%B0%D0%BD%D1%82%D1%83%D1%8F%D0%B0.png"
+    },
+    {
+      "id": "ticketmn-2026-12-18-zaraa-bambaruush",
+      "title": "«Зараа Бамбарууш хоёр» шинэ жилийн хүүхэлдэйн жүжиг",
+      "titleMn": "«ЗАРАА БАМБАРУУШ ХОЁР» шинэ жилийн хүүхэлдэйн жүжиг",
+      "titleEn": "Zaraa and Bambaruush: a New Year puppet show",
+      "start": "2026-12-18T12:00",
+      "end": "2026-12-25",
+      "allDay": false,
+      "location": "Монгол Улсын Хүүхэлдэйн Театр",
+      "locationEn": "State Puppet Theatre of Mongolia",
+      "description": "A New Year puppet play for children: a hedgehog and a bear cub promise to see in the New Year together, but the bear cub is late. A story about friendship and saying sorry. Daily from 18 to 25 December.",
+      "cost": "from 20,000₮",
+      "category": "Kids & Family",
+      "tags": [
+        "puppet show",
+        "kids",
+        "theatre",
+        "new year",
+        "шинэ жил",
+        "хүүхэлдэй"
+      ],
+      "url": "https://www.ticket.mn/event/3379",
+      "sourceName": "Ticket.mn"
     },
     {
       "id": "bilet-2026-12-18-semester-off",
@@ -955,6 +979,30 @@
       "lat": 47.923515,
       "lng": 106.87492,
       "image": "https://new.urgoo.mn/movies/HO00001188/opengraph-image-122a59?9de437aa37addad2"
+    },
+    {
+      "id": "ticketmn-2027-01-09-zundar-premiere-screening",
+      "title": "«Зундарь» УСК нээлтийн тусгай үзвэр",
+      "titleMn": "«ЗУНДАРЬ» УСК нээлтийн тусгай үзвэр",
+      "titleEn": "Zundar: special premiere screening",
+      "start": "2027-01-09T16:00",
+      "allDay": false,
+      "location": "Соёлын төв өргөө",
+      "locationEn": "Central Cultural Palace",
+      "description": "A special opening screening of the feature film about Zundui Zundar, guitarist of the legendary rock band Soyol-Erdene.",
+      "cost": "from 30,000₮",
+      "category": "Film",
+      "tags": [
+        "film",
+        "premiere",
+        "rock",
+        "music",
+        "кино"
+      ],
+      "url": "https://www.ticket.mn/event/3380",
+      "sourceName": "Ticket.mn",
+      "lat": 47.919491,
+      "lng": 106.919385
     },
     {
       "id": "tedx-2026-11-21-ulaanbaatar-elite-youth",
