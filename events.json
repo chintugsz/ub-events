@@ -291,7 +291,8 @@
         "үзэсгэлэн"
       ],
       "url": "https://urlag.mn/post/165814",
-      "sourceName": "Urlag.mn"
+      "sourceName": "Urlag.mn",
+      "image": "https://urlag.mn/wp-content/uploads/2026/12/935566239_1912472979907953_7667120873755694060_n-scaled.jpg"
     },
     {
       "id": "ticketmn-2026-12-12-tsumuukhei-ballet",
@@ -607,7 +608,8 @@
       "url": "https://www.ticket.mn/event/3381",
       "sourceName": "Ticket.mn",
       "lat": 47.922685,
-      "lng": 106.914879
+      "lng": 106.914879,
+      "image": "https://www.ticket.mn/files/concerts/sliders/AIMAG-TsERGIIN-TsOLTOI-BOLON-ZALUU-BOKhChUUDIIN-BARILDAAN-48.png"
     },
     {
       "id": "talon-2026-12-21-mba-cup-semifinals",
@@ -649,7 +651,8 @@
         "хүүхдийн жүжиг"
       ],
       "url": "https://www.ticket.mn/event/3340",
-      "sourceName": "Ticket.mn"
+      "sourceName": "Ticket.mn",
+      "image": "https://www.ticket.mn/files/concerts/sliders/AIMAG-TsERGIIN-TsOLTOI-BOLON-ZALUU-BOKhChUUDIIN-BARILDAAN-7.png"
     },
     {
       "id": "ticketmn-2026-12-21-neujahrskonzert",
@@ -932,7 +935,8 @@
         "кино"
       ],
       "url": "https://www.ticket.mn/event/3383",
-      "sourceName": "Ticket.mn"
+      "sourceName": "Ticket.mn",
+      "image": "https://www.ticket.mn/files/concerts/sliders/AIMAG-TsERGIIN-TsOLTOI-BOLON-ZALUU-BOKhChUUDIIN-BARILDAAN-50.png"
     },
     {
       "id": "urgoo-2027-01-01-artificial",
@@ -1001,7 +1005,8 @@
         "18+"
       ],
       "url": "https://bilet.mn/e/ext-narbar-mn-61a958646187",
-      "sourceName": "bilet.mn"
+      "sourceName": "bilet.mn",
+      "image": "https://cdnp.cody.mn/spree/images/3866317/product/narbar_ungut.jpg?1796968763"
     },
     {
       "id": "tedx-2026-11-21-ulaanbaatar-elite-youth",
