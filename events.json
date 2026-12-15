@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T06:53:29+08:00",
+  "updatedAt": "2026-12-16T07:03:11+08:00",
   "publishers": [
     {
       "name": "MONTSAME",
@@ -273,6 +273,27 @@
       "image": "https://www.ticket.mn/files/concerts/sliders/1200x630_AbvpbJB.jpg"
     },
     {
+      "id": "urlag-2026-12-11-bid-neg-uyiinkhen",
+      "title": "«Бид нэг үеийнхэн» үзэсгэлэн",
+      "titleMn": "«Бид нэг үеийнхэн» үзэсгэлэн",
+      "titleEn": "\"We Are One Generation\" art exhibition",
+      "start": "2026-12-11",
+      "end": "2026-12-20",
+      "allDay": true,
+      "location": "Монголын урчуудын эвлэлийн үзэсгэлэнгийн танхим",
+      "locationEn": "Union of Mongolian Artists exhibition hall",
+      "description": "A joint exhibition by the 1981 graduates of the Fine Arts Secondary School. Open until 20 December.",
+      "category": "Arts & Museums",
+      "tags": [
+        "exhibition",
+        "art",
+        "painting",
+        "үзэсгэлэн"
+      ],
+      "url": "https://urlag.mn/post/165814",
+      "sourceName": "Urlag.mn"
+    },
+    {
       "id": "ticketmn-2026-12-12-tsumuukhei-ballet",
       "title": "П.И.Чайковский \"Цөмөөхэй\" балет",
       "titleMn": "\"Цөмөөхэй\" балет",
@@ -478,11 +499,11 @@
       "titleMn": "«ЗАРАА БАМБАРУУШ ХОЁР» шинэ жилийн хүүхэлдэйн жүжиг",
       "titleEn": "Zaraa and Bambaruush: a New Year puppet show",
       "start": "2026-12-18T12:00",
-      "end": "2026-12-25",
+      "end": "2026-12-27",
       "allDay": false,
       "location": "Монгол Улсын Хүүхэлдэйн Театр",
       "locationEn": "State Puppet Theatre of Mongolia",
-      "description": "A New Year puppet play for children: a hedgehog and a bear cub promise to see in the New Year together, but the bear cub is late. A story about friendship and saying sorry. Daily from 18 to 25 December.",
+      "description": "A New Year puppet play for children: a hedgehog and a bear cub promise to see in the New Year together, but the bear cub is late. A story about friendship and saying sorry. Daily from 18 to 27 December.",
       "cost": "from 20,000₮",
       "category": "Kids & Family",
       "tags": [
@@ -566,6 +587,29 @@
       "image": "https://cdn.portal.mn/uploads/9e0943da-6419-443a-86c3-73bb60de7d3c.webp"
     },
     {
+      "id": "ticketmn-2026-12-20-coach-jargaa-book-launch",
+      "title": "Номын нээлт: Көүч багш Жаргаа",
+      "titleMn": "Номын нээлт Көүч багш Жаргаа",
+      "titleEn": "Book launch: Coach Jargaa",
+      "start": "2026-12-20T11:00",
+      "allDay": false,
+      "location": "Чингис хаан Үндэсний музей",
+      "locationEn": "Chinggis Khaan National Museum",
+      "description": "Launch of coach-teacher Jargaa's book on inner healing, published in five languages.",
+      "cost": "150,000₮",
+      "category": "Talks & Learning",
+      "tags": [
+        "book launch",
+        "talk",
+        "self-help",
+        "ном"
+      ],
+      "url": "https://www.ticket.mn/event/3381",
+      "sourceName": "Ticket.mn",
+      "lat": 47.922685,
+      "lng": 106.914879
+    },
+    {
       "id": "talon-2026-12-21-mba-cup-semifinals",
       "title": "МСБХ-ны холбооны цом: хагас шигшээ",
       "titleMn": "МСБХ-ны холбооны цомын тэмцээний хагас шигшээ шатны тоглолтууд",
@@ -584,6 +628,28 @@
       "url": "https://talon.mn/event-groups/mba-cup-2026",
       "sourceName": "talon.mn",
       "image": "https://talon-bucket-s3.s3.ap-southeast-1.amazonaws.com/event-groups/e8171fdd-71d9-419f-a873-c7030551cba9/c208f2e5-b1d9-4324-9bf0-15dfcf1a8603.jpg"
+    },
+    {
+      "id": "ticketmn-2026-12-21-ireeduig-avarsan-ayalal",
+      "title": "«Ирээдүйг аварсан аялал» хүүхдийн жүжиг",
+      "titleMn": "«ИРЭЭДҮЙГ АВАРСАН АЯЛАЛ» хүүхдийн жүжиг",
+      "titleEn": "The Journey That Saved the Future: a children's play",
+      "start": "2026-12-21T15:00",
+      "end": "2026-12-26",
+      "allDay": false,
+      "location": "Монгол Улсын Хүүхэлдэйн Театр",
+      "locationEn": "State Puppet Theatre of Mongolia",
+      "description": "A children's play about the environment: in a polluted 2056, a scientist and three children travel back in time to save the Earth. Daily from 21 to 26 December.",
+      "cost": "from 20,000₮",
+      "category": "Kids & Family",
+      "tags": [
+        "kids",
+        "theatre",
+        "environment",
+        "хүүхдийн жүжиг"
+      ],
+      "url": "https://www.ticket.mn/event/3340",
+      "sourceName": "Ticket.mn"
     },
     {
       "id": "ticketmn-2026-12-21-neujahrskonzert",
@@ -847,6 +913,28 @@
       "sourceName": "talon.mn"
     },
     {
+      "id": "ticketmn-2026-12-30-movie-motivation-invictus",
+      "title": "Movie Motivation: Invictus",
+      "titleMn": "MOVIE MOTIVATION | INVICTUS",
+      "titleEn": "Movie Motivation: Invictus",
+      "start": "2026-12-30T19:00",
+      "allDay": false,
+      "location": "Skywing Center, 4 давхар, Зайсан",
+      "locationEn": "Skywing Center, 4th floor, Zaisan",
+      "description": "A screening of Invictus, the true story of Nelson Mandela and rugby captain François Pienaar, followed by a talk on leadership, unity and forgiveness.",
+      "cost": "from 50,000₮",
+      "category": "Film",
+      "tags": [
+        "film",
+        "screening",
+        "talk",
+        "leadership",
+        "кино"
+      ],
+      "url": "https://www.ticket.mn/event/3383",
+      "sourceName": "Ticket.mn"
+    },
+    {
       "id": "urgoo-2027-01-01-artificial",
       "title": "Artificial",
       "titleMn": "Artificial",
@@ -895,29 +983,25 @@
       "image": "https://new.urgoo.mn/movies/HO00001188/opengraph-image-122a59?9de437aa37addad2"
     },
     {
-      "id": "ticketmn-2027-01-09-zundar-premiere-screening",
-      "title": "«Зундарь» УСК нээлтийн тусгай үзвэр",
-      "titleMn": "«ЗУНДАРЬ» УСК нээлтийн тусгай үзвэр",
-      "titleEn": "Zundar: special premiere screening",
-      "start": "2027-01-09T16:00",
+      "id": "bilet-2027-01-15-dotor-khuree-narbar",
+      "title": "Dotor Khuree",
+      "titleMn": "Dotor Khuree",
+      "titleEn": "Dotor Khuree",
+      "start": "2027-01-15T22:00",
       "allDay": false,
-      "location": "Соёлын төв өргөө",
-      "locationEn": "Central Cultural Palace",
-      "description": "A special opening screening of the feature film about Zundui Zundar, guitarist of the legendary rock band Soyol-Erdene.",
-      "cost": "from 30,000₮",
-      "category": "Film",
+      "location": "NARBAR",
+      "locationEn": "NARBAR",
+      "description": "NARBAR's first show of 2027: Dotor Khuree celebrates their Shambhala festival debut and their first vinyl release. Doors 21:00, standing show, 18+, limited tickets with online pre-registration.",
+      "cost": "from 60,000₮",
+      "category": "Music & Performance",
       "tags": [
-        "film",
-        "premiere",
-        "rock",
-        "music",
-        "кино"
+        "concert",
+        "live music",
+        "club",
+        "18+"
       ],
-      "url": "https://www.ticket.mn/event/3380",
-      "sourceName": "Ticket.mn",
-      "lat": 47.919491,
-      "lng": 106.919385,
-      "image": "https://www.ticket.mn/files/concerts/sliders/AIMAG-TsERGIIN-TsOLTOI-BOLON-ZALUU-BOKhChUUDIIN-BARILDAAN-47.png"
+      "url": "https://bilet.mn/e/ext-narbar-mn-61a958646187",
+      "sourceName": "bilet.mn"
     },
     {
       "id": "tedx-2026-11-21-ulaanbaatar-elite-youth",
