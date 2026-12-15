@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T07:07:52+08:00",
+  "updatedAt": "2026-12-16T06:53:29+08:00",
   "publishers": [
     {
       "name": "MONTSAME",
@@ -273,28 +273,6 @@
       "image": "https://www.ticket.mn/files/concerts/sliders/1200x630_AbvpbJB.jpg"
     },
     {
-      "id": "urlag-2026-12-09-barguzin-tokhom-10",
-      "title": "«Баргужин төхөм – 10 жил» үзэсгэлэн",
-      "titleMn": "«Баргужин төхөм – 10 жил» хамтарсан үзэсгэлэн",
-      "titleEn": "Barguzin Tökhöm: 10 Years, group exhibition",
-      "start": "2026-12-09",
-      "end": "2026-12-15",
-      "allDay": true,
-      "location": "Монголын театрын музейн үзэсгэлэнгийн танхим",
-      "locationEn": "Mongolian Theatre Museum exhibition hall",
-      "description": "More than 50 works painted over ten years of plein-air trips to Barguzin in Buryatia, organised by the Mongolian Painters' Union with Buryatia's Barguzin Tökhöm centre. On until 15 December.",
-      "category": "Arts & Museums",
-      "tags": [
-        "exhibition",
-        "painting",
-        "art",
-        "үзэсгэлэн"
-      ],
-      "url": "https://urlag.mn/post/165306",
-      "sourceName": "Urlag.mn",
-      "image": "https://urlag.mn/wp-content/uploads/2026/12/Untitled-Design-3.png"
-    },
-    {
       "id": "ticketmn-2026-12-12-tsumuukhei-ballet",
       "title": "П.И.Чайковский \"Цөмөөхэй\" балет",
       "titleMn": "\"Цөмөөхэй\" балет",
@@ -340,71 +318,6 @@
       "url": "https://www.ticket.mn/event/3307",
       "sourceName": "Ticket.mn",
       "image": "https://www.ticket.mn/files/concerts/sliders/Untitled-Design-2026-10-22T174601.553.png"
-    },
-    {
-      "id": "mba-2026-12-15-the-league-games",
-      "title": "The League: сагсан бөмбөгийн тоглолтууд (12/15)",
-      "titleMn": "Сагсан бөмбөгийн Үндэсний дээд лиг",
-      "titleEn": "The League: national basketball games (15 Dec)",
-      "start": "2026-12-15T18:00",
-      "allDay": false,
-      "location": "M Bank Arena",
-      "locationEn": "M Bank Arena",
-      "description": "Men's games: Darkhan United vs Khan Falcons at 18:00 and BCH Knights vs South Gobi Broncos at 20:30.",
-      "category": "Sports",
-      "tags": [
-        "basketball",
-        "The League",
-        "сагсан бөмбөг"
-      ],
-      "url": "https://mongolia.basketball/mn/competitions/league/schedule?month=2026-12",
-      "sourceName": "Mongolian Basketball Association"
-    },
-    {
-      "id": "mnb-2026-12-15-ulaanbaatar-winterland-opening",
-      "title": "Ulaanbaatar Winterland by Storepay нээлт",
-      "titleMn": "«Ulaanbaatar Winterland by Storepay» нээлт",
-      "titleEn": "Ulaanbaatar Winterland opens",
-      "start": "2026-12-15T19:00",
-      "allDay": false,
-      "location": "Сүхбаатарын талбай",
-      "locationEn": "Sükhbaatar Square",
-      "description": "A winter town opens on Sükhbaatar Square on 15 December at 19:00, with a skating rink for adults and children, more than 20 ice sculptures by Mongolian ice artists, and hot food and drinks. It stays up for the winter season.",
-      "category": "Outdoors & Parks",
-      "tags": [
-        "winter",
-        "ice skating",
-        "ice sculptures",
-        "new year",
-        "шинэ жил"
-      ],
-      "url": "https://www.mnb.mn/article/ulaanbaatar-winterland-by-storepay-12-dugaar-saryn-15-nd-neeltee-khiine-4522",
-      "sourceName": "MNB",
-      "lat": 47.919045,
-      "lng": 106.91755,
-      "image": "https://assets.mnb.mn/media/2026/12/83f84756e41b-6b1e201d22dfb32b15f75daf.full.webp"
-    },
-    {
-      "id": "tixmn-2026-12-15-avengers-infinity-night",
-      "title": "Avengers Infinity Night: quiz & movie discussion",
-      "titleMn": "Avengers Infinity Night: Quiz Night & Movie Discussion",
-      "titleEn": "Avengers Infinity Night: quiz & movie discussion",
-      "start": "2026-12-15T19:00",
-      "end": "2026-12-15T21:00",
-      "allDay": false,
-      "location": "Cinema Next Skywing",
-      "locationEn": "Cinema Next Skywing",
-      "description": "A Marvel trivia night for teams of three, followed by a discussion of the films, three days before Avengers: Doomsday opens. Prizes total 950,000₮ plus 19 Avengers: Doomsday tickets. All ages.",
-      "category": "Film",
-      "tags": [
-        "quiz",
-        "marvel",
-        "movies",
-        "кино"
-      ],
-      "url": "https://www.tix.mn/movies/avengers-infinity-night",
-      "sourceName": "tix.mn",
-      "image": "https://media.tix.mn/og/movies/d63a0efe-fbda-4ee7-902f-46773808dbe0-fcc778d2eeebecdabcfa94e3.jpg"
     },
     {
       "id": "mba-2026-12-16-the-league-games",
