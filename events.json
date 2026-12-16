@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T07:03:11+08:00",
+  "updatedAt": "2026-12-17T06:54:21+08:00",
   "publishers": [
     {
       "name": "MONTSAME",
@@ -223,30 +223,6 @@
       "image": "https://talon-bucket-s3.s3.ap-southeast-1.amazonaws.com/event-groups/e8171fdd-71d9-419f-a873-c7030551cba9/1b180502-c969-48d8-b16e-617cb585baa3.webp"
     },
     {
-      "id": "montsame-2026-12-02-2000-year-old-textiles",
-      "title": "«2000 жилийн тэртээх нэхмэл эдлэл» үзэсгэлэн",
-      "titleMn": "«2000 жилийн тэртээх нэхмэл эдлэл» тусгай үзэсгэлэн",
-      "titleEn": "Textiles from 2,000 Years Ago: special exhibition",
-      "start": "2026-12-02",
-      "end": "2026-12-16",
-      "allDay": true,
-      "location": "Чингис хаан үндэсний музей",
-      "locationEn": "Chinggis Khaan National Museum",
-      "description": "A special exhibition of rare textiles about 2,000 years old, from the Institute of Archaeology of the Mongolian Academy of Sciences, with about 70 finds on show. On until 16 December.",
-      "category": "Arts & Museums",
-      "tags": [
-        "exhibition",
-        "history",
-        "archaeology",
-        "үзэсгэлэн"
-      ],
-      "url": "https://montsame.mn/mn/article/Xi8i9NZL_RdyovK9ju8RV",
-      "sourceName": "MONTSAME",
-      "lat": 47.922685,
-      "lng": 106.914879,
-      "image": "https://montsame.mn/mn/share-image?v=3&src=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%252FbHCstHlIEc73b5VBUVjAW936184163_30475908001998446_4451087973270620554_n.jpg"
-    },
-    {
       "id": "ticketmn-2026-12-05-nutcracker-rcnk",
       "title": "\"Щелкунчик\" цөмөгч цэрэг ба хулганы хаан",
       "titleMn": "\"Щелкунчик\": цөмөгч цэрэг ба хулганы хаан",
@@ -340,25 +316,6 @@
       "url": "https://www.ticket.mn/event/3307",
       "sourceName": "Ticket.mn",
       "image": "https://www.ticket.mn/files/concerts/sliders/Untitled-Design-2026-10-22T174601.553.png"
-    },
-    {
-      "id": "mba-2026-12-16-the-league-games",
-      "title": "The League: сагсан бөмбөгийн тоглолтууд (12/16)",
-      "titleMn": "Сагсан бөмбөгийн Үндэсний дээд лиг",
-      "titleEn": "The League: national basketball games (16 Dec)",
-      "start": "2026-12-16T18:00",
-      "allDay": false,
-      "location": "M Bank Arena",
-      "locationEn": "M Bank Arena",
-      "description": "Men's games: SUA TLG Tushig Bagana vs Sono Brothers at 18:00 and Omni Erdenet Miners vs SG Apes at 20:30.",
-      "category": "Sports",
-      "tags": [
-        "basketball",
-        "The League",
-        "сагсан бөмбөг"
-      ],
-      "url": "https://mongolia.basketball/mn/competitions/league/schedule?month=2026-12",
-      "sourceName": "Mongolian Basketball Association"
     },
     {
       "id": "mba-2026-12-17-the-league-games",
