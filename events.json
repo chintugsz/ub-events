@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T06:54:21+08:00",
+  "updatedAt": "2026-12-17T07:05:49+08:00",
   "publishers": [
     {
       "name": "MONTSAME",
@@ -269,6 +269,29 @@
       "url": "https://urlag.mn/post/165814",
       "sourceName": "Urlag.mn",
       "image": "https://urlag.mn/wp-content/uploads/2026/12/935566239_1912472979907953_7667120873755694060_n-scaled.jpg"
+    },
+    {
+      "id": "burged61-2026-12-12-mongol-mori-exhibition",
+      "title": "«Монгол морь» үзэсгэлэн",
+      "titleMn": "«Монгол морь» уран бүтээлчдийн хамтарсан үзэсгэлэн",
+      "titleEn": "\"Mongol Horse\" leather art exhibition",
+      "start": "2026-12-12",
+      "end": "2026-12-22",
+      "allDay": true,
+      "location": "Чингис хаан үндэсний музей",
+      "locationEn": "Chinggis Khaan National Museum",
+      "description": "About 20 artists show horse-themed leather appliqué, leather carving and leather sculpture. Open until 22 December.",
+      "category": "Arts & Museums",
+      "tags": [
+        "exhibition",
+        "leather art",
+        "horse",
+        "үзэсгэлэн"
+      ],
+      "url": "https://burged61.mn/p/14782",
+      "sourceName": "Burged61.mn",
+      "lat": 47.922685,
+      "lng": 106.914879
     },
     {
       "id": "ticketmn-2026-12-12-tsumuukhei-ballet",
@@ -896,6 +919,25 @@
       "image": "https://www.ticket.mn/files/concerts/sliders/AIMAG-TsERGIIN-TsOLTOI-BOLON-ZALUU-BOKhChUUDIIN-BARILDAAN-50.png"
     },
     {
+      "id": "mba-2026-12-31-the-league-games",
+      "title": "The League: сагсан бөмбөгийн тоглолтууд (12/31)",
+      "titleMn": "Сагсан бөмбөгийн Үндэсний дээд лиг",
+      "titleEn": "The League: national basketball games (31 Dec)",
+      "start": "2026-12-31T13:00",
+      "allDay": false,
+      "location": "M Bank Arena",
+      "locationEn": "M Bank Arena",
+      "description": "Mongolian Basketball Federation top-league (2026/27) game day at M Bank Arena on New Year's Eve, from 13:00. Tickets on talon.mn.",
+      "category": "Sports",
+      "tags": [
+        "basketball",
+        "The League",
+        "сагсан бөмбөг"
+      ],
+      "url": "https://talon.mn/event-groups/the-league",
+      "sourceName": "talon.mn"
+    },
+    {
       "id": "urgoo-2027-01-01-artificial",
       "title": "Artificial",
       "titleMn": "Artificial",
@@ -942,6 +984,29 @@
       "lat": 47.923515,
       "lng": 106.87492,
       "image": "https://new.urgoo.mn/movies/HO00001188/opengraph-image-122a59?9de437aa37addad2"
+    },
+    {
+      "id": "urgoo-2027-01-15-viqueens",
+      "title": "ViQueens",
+      "titleMn": "ViQueens",
+      "titleEn": "ViQueens",
+      "start": "2027-01-15",
+      "allDay": true,
+      "location": "Өргөө кино театр",
+      "locationEn": "Urgoo Cinema",
+      "description": "Animated family adventure (1 h 27 min, rated G, all ages): two Viking girls cross icy fjords, Byzantium and the Silk Road to bring a runaway boy home. Opens at Urgoo cinemas.",
+      "category": "Film",
+      "tags": [
+        "film",
+        "animation",
+        "family",
+        "кино",
+        "нээлт"
+      ],
+      "url": "https://new.urgoo.mn/movies/HO00001192",
+      "sourceName": "Urgoo Cinema",
+      "lat": 47.923515,
+      "lng": 106.87492
     },
     {
       "id": "bilet-2027-01-15-dotor-khuree-narbar",
