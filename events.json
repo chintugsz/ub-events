@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T07:05:49+08:00",
+  "updatedAt": "2026-12-18T06:53:54+08:00",
   "publishers": [
     {
       "name": "MONTSAME",
@@ -340,25 +340,6 @@
       "url": "https://www.ticket.mn/event/3307",
       "sourceName": "Ticket.mn",
       "image": "https://www.ticket.mn/files/concerts/sliders/Untitled-Design-2026-10-22T174601.553.png"
-    },
-    {
-      "id": "mba-2026-12-17-the-league-games",
-      "title": "The League: сагсан бөмбөгийн тоглолтууд (12/17)",
-      "titleMn": "Сагсан бөмбөгийн Үндэсний дээд лиг",
-      "titleEn": "The League: national basketball games (17 Dec)",
-      "start": "2026-12-17T15:30",
-      "allDay": false,
-      "location": "M Bank Arena",
-      "locationEn": "M Bank Arena",
-      "description": "Men's games: BCH Knights vs Khan Falcons at 15:30, Darkhan United vs Western Warriors at 18:00 and South Gobi Broncos vs Selenge Bodons at 20:30.",
-      "category": "Sports",
-      "tags": [
-        "basketball",
-        "The League",
-        "сагсан бөмбөг"
-      ],
-      "url": "https://mongolia.basketball/mn/competitions/league/schedule?month=2026-12",
-      "sourceName": "Mongolian Basketball Association"
     },
     {
       "id": "tengis-2026-12-18-avengers-doomsday",
