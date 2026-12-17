@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T06:53:54+08:00",
+  "updatedAt": "2026-12-18T07:03:51+08:00",
   "publishers": [
     {
       "name": "MONTSAME",
@@ -340,6 +340,29 @@
       "url": "https://www.ticket.mn/event/3307",
       "sourceName": "Ticket.mn",
       "image": "https://www.ticket.mn/files/concerts/sliders/Untitled-Design-2026-10-22T174601.553.png"
+    },
+    {
+      "id": "urlag-2026-12-17-contemporary-art-of-mongolia",
+      "title": "«Contemporary Art of Mongolia» үзэсгэлэн",
+      "titleMn": "«Contemporary Art of Mongolia» төсөл үзэсгэлэн",
+      "titleEn": "Contemporary Art of Mongolia exhibition",
+      "start": "2026-12-17",
+      "end": "2026-12-27",
+      "allDay": true,
+      "location": "Б Контемпорари арт галерей",
+      "locationEn": "B Contemporary Art Gallery",
+      "description": "The ninth edition of a juried show of contemporary Mongolian art: 18 artists with sculpture, installation, painting and video performance. Open until 27 December.",
+      "category": "Arts & Museums",
+      "tags": [
+        "exhibition",
+        "contemporary art",
+        "gallery",
+        "үзэсгэлэн"
+      ],
+      "url": "https://urlag.mn/post/165947",
+      "sourceName": "Urlag.mn",
+      "lat": 47.929437,
+      "lng": 106.928734
     },
     {
       "id": "tengis-2026-12-18-avengers-doomsday",
