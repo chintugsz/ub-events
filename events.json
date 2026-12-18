@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T06:53:43+08:00",
+  "updatedAt": "2026-12-19T07:03:50+08:00",
   "publishers": [
     {
       "name": "MONTSAME",
@@ -340,6 +340,29 @@
       "url": "https://www.ticket.mn/event/3307",
       "sourceName": "Ticket.mn",
       "image": "https://www.ticket.mn/files/concerts/sliders/Untitled-Design-2026-10-22T174601.553.png"
+    },
+    {
+      "id": "urlag-2026-12-16-philately-100-exhibition",
+      "title": "«Олон улсын Филателийн холбоо 100» маркийн үзэсгэлэн",
+      "titleMn": "«Олон улсын Филателийн холбоо 100 – Монголын филателистууд дэлхийд» тусгай үзэсгэлэн",
+      "titleEn": "Rare stamps: 100 years of the International Philatelic Federation",
+      "start": "2026-12-16",
+      "end": "2026-12-20",
+      "allDay": true,
+      "location": "Д.Занабазарын нэрэмжит Дүрслэх урлагийн музей",
+      "locationEn": "Zanabazar Museum of Fine Arts",
+      "description": "More than 300 rare stamp collections by Mongolian collectors, shown for the International Philatelic Federation's 100th anniversary. Open until 20 December.",
+      "category": "Arts & Museums",
+      "tags": [
+        "exhibition",
+        "stamps",
+        "museum",
+        "үзэсгэлэн"
+      ],
+      "url": "https://urlag.mn/post/166109",
+      "sourceName": "Urlag.mn",
+      "lat": 47.920172,
+      "lng": 106.90967
     },
     {
       "id": "urlag-2026-12-17-contemporary-art-of-mongolia",
@@ -764,6 +787,26 @@
       "url": "https://urlag.mn/post/165409",
       "sourceName": "Urlag.mn",
       "image": "https://urlag.mn/wp-content/uploads/2026/12/Jojo.png"
+    },
+    {
+      "id": "allevents-2026-12-30-food-lovers-meetup-2",
+      "title": "Food Lovers Meetup Ulaanbaatar #2",
+      "titleMn": "Улаанбаатарын Хоолны Хүрээллийн Уулзалт #2",
+      "titleEn": "Food Lovers Meetup Ulaanbaatar #2",
+      "start": "2026-12-30",
+      "allDay": true,
+      "location": "DeQuattro by Rosewood",
+      "locationEn": "DeQuattro by Rosewood",
+      "description": "A social meetup for food lovers, run by Nomade Table. Check the event page for the time.",
+      "category": "Community & Civic",
+      "tags": [
+        "food",
+        "meetup",
+        "social",
+        "хоол"
+      ],
+      "url": "https://allevents.in/ulaanbaatar/food-lovers-meetup-ulaanbaatar-2-Улаанбаатарын-Хоолны-Хүрээллийн-Уулзалт/200029938130242",
+      "sourceName": "allevents.in"
     },
     {
       "id": "mba-2026-12-30-the-league-games",
