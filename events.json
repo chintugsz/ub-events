@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T07:03:51+08:00",
+  "updatedAt": "2026-12-19T06:53:43+08:00",
   "publishers": [
     {
       "name": "MONTSAME",
@@ -366,54 +366,6 @@
       "image": "https://urlag.mn/wp-content/uploads/2026/12/Frost-outside-but-warmth-inside-B-Contemporary-Art-Gallery.jpg"
     },
     {
-      "id": "tengis-2026-12-18-avengers-doomsday",
-      "title": "Avengers: Doomsday",
-      "titleEn": "Avengers: Doomsday",
-      "start": "2026-12-18",
-      "allDay": true,
-      "location": "Тэнгис кино театр",
-      "locationEn": "Tengis Cinema",
-      "description": "The new Avengers superhero film (2 h 45 min) opens at Tengis. Rated PG-13.",
-      "category": "Film",
-      "tags": [
-        "film",
-        "Marvel",
-        "superhero",
-        "new release",
-        "кино",
-        "нээлт"
-      ],
-      "url": "https://www.tengis.mn/film/avengersdoomsday",
-      "sourceName": "Tengis Cinema",
-      "lat": 47.922806,
-      "lng": 106.90449,
-      "image": "https://www.tengis.mn/resource/tengis-v2/movies/posters/KVf0A-29teXqxWTzuIWWQ-0001001231/horizontal.jpg"
-    },
-    {
-      "id": "tengis-2026-12-18-dune-part-three",
-      "title": "Dune: Part Three",
-      "titleEn": "Dune: Part Three",
-      "start": "2026-12-18",
-      "allDay": true,
-      "location": "Тэнгис кино театр",
-      "locationEn": "Tengis Cinema",
-      "description": "The third Dune film (science fiction, 2 h 31 min) opens at Tengis. Rated PG-13.",
-      "category": "Film",
-      "tags": [
-        "film",
-        "sci-fi",
-        "Dune",
-        "new release",
-        "кино",
-        "нээлт"
-      ],
-      "url": "https://www.tengis.mn/film/dunepartthree",
-      "sourceName": "Tengis Cinema",
-      "lat": 47.922806,
-      "lng": 106.90449,
-      "image": "https://www.tengis.mn/resource/tengis-v2/movies/posters/KVf0A-29teXqxWTzuIWWQ-0001001232/horizontal.jpg"
-    },
-    {
       "id": "ticketmn-2026-12-18-nutcracker-corporate",
       "title": "П.И. Чайковский \"ЩЕЛКУНЧИК\" балет",
       "titleMn": "\"Щелкунчик\" балет",
@@ -435,50 +387,6 @@
       "url": "https://www.ticket.mn/event/3341",
       "sourceName": "Ticket.mn",
       "image": "https://www.ticket.mn/files/concerts/sliders/AIMAG-TsERGIIN-TsOLTOI-BOLON-ZALUU-BOKhChUUDIIN-BARILDAAN-12.png"
-    },
-    {
-      "id": "ticketmn-2026-12-18-world-of-classical-music",
-      "title": "The World of Classical Music",
-      "titleMn": "Сонгодог хөгжмийн ертөнц",
-      "titleEn": "The World of Classical Music",
-      "start": "2026-12-18",
-      "allDay": true,
-      "location": "Соёлын төв өргөө",
-      "locationEn": "Central Cultural Palace",
-      "description": "BN Team Orchestra plays classical favourites, including music from The Nutcracker and Swan Lake.",
-      "category": "Music & Performance",
-      "tags": [
-        "classical",
-        "orchestra",
-        "concert",
-        "сонгодог хөгжим"
-      ],
-      "url": "https://www.ticket.mn/event/3347",
-      "sourceName": "Ticket.mn",
-      "lat": 47.919491,
-      "lng": 106.919385,
-      "image": "https://www.ticket.mn/files/concerts/sliders/AIMAG-TsERGIIN-TsOLTOI-BOLON-ZALUU-BOKhChUUDIIN-BARILDAAN-15.png"
-    },
-    {
-      "id": "urlag-2026-12-18-mungun-shunu-2026",
-      "title": "\"Мөнгөн шөнө 2026\" гала үдэш",
-      "titleMn": "Мөнгөн шөнө 2026",
-      "titleEn": "Silver Night 2026 gala evening",
-      "start": "2026-12-18",
-      "allDay": true,
-      "location": "Зайсан Хилл эвент холл",
-      "locationEn": "Zaisan Hill Event Hall",
-      "description": "The yearly \"Silver Night\" gala with People's Artist and pop singer B. Sarantuya, held since 2013.",
-      "category": "Music & Performance",
-      "tags": [
-        "concert",
-        "pop",
-        "gala",
-        "тоглолт"
-      ],
-      "url": "https://urlag.mn/post/161060",
-      "sourceName": "Urlag.mn",
-      "image": "https://urlag.mn/wp-content/uploads/2026/10/%D0%91.%D0%A1%D0%B0%D1%80%D0%B0%D0%BD%D1%82%D1%83%D1%8F%D0%B0.png"
     },
     {
       "id": "ticketmn-2026-12-18-zaraa-bambaruush",
@@ -504,31 +412,6 @@
       "url": "https://www.ticket.mn/event/3379",
       "sourceName": "Ticket.mn",
       "image": "https://www.ticket.mn/files/concerts/sliders/AIMAG-TsERGIIN-TsOLTOI-BOLON-ZALUU-BOKhChUUDIIN-BARILDAAN-46.png"
-    },
-    {
-      "id": "bilet-2026-12-18-semester-off",
-      "title": "Semester Off",
-      "titleMn": "Semester Off",
-      "titleEn": "Semester Off",
-      "start": "2026-12-18T17:00",
-      "allDay": false,
-      "location": "ASA Arena",
-      "locationEn": "ASA Arena",
-      "description": "A big year-end show putting many of Mongolia's top acts on one stage: Sash, The Colors, Morningstar, The Lemons, Ginjin, Mrs.M, Vandebo, Tsetse, Compass, Foux, Becca, Cili and Enkhe x Erkhem, with DJs Mayaboi & Bilgwn. The ticket page gives 17:00 in its details and 18:00 in its header. Ages 16+. No refunds or exchanges.",
-      "cost": "from 69,000₮",
-      "category": "Music & Performance",
-      "tags": [
-        "concert",
-        "pop",
-        "live music",
-        "16+",
-        "тоглолт"
-      ],
-      "url": "https://bilet.mn/e/ext-shoppy-mn-6fba99d4fd78",
-      "sourceName": "bilet.mn",
-      "lat": 47.911971,
-      "lng": 106.907256,
-      "image": "https://cdn.cody.mn/img/508554/1200x400xwebp/1920x648_(2).jpg?h=58ada67a5c1714748aff416ffb8a80df42604c31"
     },
     {
       "id": "wca-2026-12-19-mongolian-juniors-cup-2026",
