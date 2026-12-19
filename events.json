@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T07:03:50+08:00",
+  "updatedAt": "2026-12-20T06:53:51+08:00",
   "publishers": [
     {
       "name": "MONTSAME",
@@ -436,49 +436,6 @@
       "url": "https://www.ticket.mn/event/3379",
       "sourceName": "Ticket.mn",
       "image": "https://www.ticket.mn/files/concerts/sliders/AIMAG-TsERGIIN-TsOLTOI-BOLON-ZALUU-BOKhChUUDIIN-BARILDAAN-46.png"
-    },
-    {
-      "id": "wca-2026-12-19-mongolian-juniors-cup-2026",
-      "title": "Mongolian Juniors Cup 2026",
-      "titleMn": "Mongolian Juniors Cup 2026 (хүүхдийн Рубик шооны тэмцээн)",
-      "titleEn": "Mongolian Juniors Cup 2026 (speedcubing for kids)",
-      "start": "2026-12-19",
-      "allDay": true,
-      "location": "Human International School, Sports Hall (2 давхар), Зайсан, Хан-Уул",
-      "locationEn": "Human International School, Sports Hall (2nd floor), Zaisan, Khan-Uul",
-      "description": "An official World Cube Association speedcubing competition (3x3, 2x2 and Pyraminx) aimed mainly at children, for up to 200 competitors. Spectators pay a 5,000₮ entry fee.",
-      "cost": "5,000₮ to watch",
-      "category": "Kids & Family",
-      "tags": [
-        "speedcubing",
-        "Rubik's cube",
-        "kids",
-        "competition",
-        "Рубик"
-      ],
-      "url": "https://www.worldcubeassociation.org/competitions/MongolianJuniorsCup2026",
-      "sourceName": "World Cube Association"
-    },
-    {
-      "id": "bilet-2026-12-19-t31-christmas-hyrox-simulation",
-      "title": "T31 Christmas Hyrox Simulation",
-      "titleEn": "T31 Christmas Hyrox Simulation",
-      "start": "2026-12-19T09:00",
-      "allDay": false,
-      "location": "Misheel Construction Mega mall",
-      "locationEn": "Misheel Construction Mega Mall",
-      "description": "A Christmas Hyrox-style fitness race you enter: eight 1 km runs, each followed by a station (SkiErg, sled push and pull, burpee broad jumps, rowing, farmer's carry, sandbag lunges and 100 wall balls). A half version with 4 km of running is also offered.",
-      "cost": "from 250,000₮",
-      "category": "Sports",
-      "tags": [
-        "fitness",
-        "hyrox",
-        "race",
-        "спорт"
-      ],
-      "url": "https://bilet.mn/e/ext-portal-mn-1052536ff081",
-      "sourceName": "bilet.mn",
-      "image": "https://cdn.portal.mn/uploads/9e0943da-6419-443a-86c3-73bb60de7d3c.webp"
     },
     {
       "id": "ticketmn-2026-12-20-coach-jargaa-book-launch",
