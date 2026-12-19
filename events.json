@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T06:53:51+08:00",
+  "updatedAt": "2026-12-20T07:03:08+08:00",
   "publishers": [
     {
       "name": "MONTSAME",
@@ -413,6 +413,29 @@
       "image": "https://www.ticket.mn/files/concerts/sliders/AIMAG-TsERGIIN-TsOLTOI-BOLON-ZALUU-BOKhChUUDIIN-BARILDAAN-12.png"
     },
     {
+      "id": "urlag-2026-12-18-nairamdal-druzhba-105",
+      "title": "«Найрамдал-Дружба: 105 жил» тусгай үзэсгэлэн",
+      "titleMn": "«Найрамдал-Дружба: 105 жил» тусгай үзэсгэлэн",
+      "titleEn": "Friendship: 105 years of Mongolia–Russia relations (exhibition)",
+      "start": "2026-12-18",
+      "end": "2027-01-20",
+      "allDay": true,
+      "location": "Монголын Үндэсний музей",
+      "locationEn": "National Museum of Mongolia",
+      "description": "A special exhibition for 105 years of Mongolia–Russia diplomatic relations: about 200 objects from the National Museum's collection plus rare documents from the state archives. Open until 20 January.",
+      "category": "Arts & Museums",
+      "tags": [
+        "exhibition",
+        "history",
+        "museum",
+        "үзэсгэлэн"
+      ],
+      "url": "https://urlag.mn/post/166221",
+      "sourceName": "Urlag.mn",
+      "lat": 47.920838,
+      "lng": 106.915355
+    },
+    {
       "id": "ticketmn-2026-12-18-zaraa-bambaruush",
       "title": "«Зараа Бамбарууш хоёр» шинэ жилийн хүүхэлдэйн жүжиг",
       "titleMn": "«ЗАРАА БАМБАРУУШ ХОЁР» шинэ жилийн хүүхэлдэйн жүжиг",
@@ -550,6 +573,30 @@
       "image": "https://cdn.prod.website-files.com/6723f2fa413489558b8ca27a/67294073da63d511c53f11bf_62dbd2c024754a1a9be6a7b4c45ff7f9_Share.webp"
     },
     {
+      "id": "bilet-2026-12-24-christmas-charlie-brown-fat-cat",
+      "title": "A Christmas with Charlie Brown",
+      "titleMn": "A Christmas with Charlie Brown",
+      "titleEn": "A Christmas with Charlie Brown",
+      "start": "2026-12-23T21:00",
+      "end": "2026-12-26",
+      "allDay": false,
+      "location": "Fat Cat Jazz Club",
+      "locationEn": "Fat Cat Jazz Club",
+      "description": "Four evenings of holiday jazz inspired by the \"A Charlie Brown Christmas\" soundtrack, with Uilen (vocals), Dodi (piano), Billy (bass) and Bondo (drums). On 23, 24, 25 and 26 December, from 21:00. Ages 18+ (16–17 with a parent).",
+      "cost": "from 45,000₮",
+      "category": "Music & Performance",
+      "tags": [
+        "jazz",
+        "christmas",
+        "live music",
+        "жазз"
+      ],
+      "url": "https://bilet.mn/e/ext-fatcatjazzclub-com-cf0d74fe4f1c",
+      "sourceName": "bilet.mn",
+      "lat": 47.915201,
+      "lng": 106.917441
+    },
+    {
       "id": "mba-2026-12-24-the-league-games",
       "title": "The League: сагсан бөмбөгийн тоглолтууд (12/24)",
       "titleMn": "Сагсан бөмбөгийн Үндэсний дээд лиг",
@@ -567,30 +614,6 @@
       ],
       "url": "https://talon.mn/event-groups/the-league",
       "sourceName": "talon.mn"
-    },
-    {
-      "id": "bilet-2026-12-24-christmas-charlie-brown-fat-cat",
-      "title": "A Christmas with Charlie Brown",
-      "titleMn": "A Christmas with Charlie Brown",
-      "titleEn": "A Christmas with Charlie Brown",
-      "start": "2026-12-24T21:00",
-      "end": "2026-12-26",
-      "allDay": false,
-      "location": "Fat Cat Jazz Club",
-      "locationEn": "Fat Cat Jazz Club",
-      "description": "Three evenings of holiday jazz inspired by the \"A Charlie Brown Christmas\" soundtrack, with Uilen (vocals), Dodi (piano), Billy (bass) and Bondo (drums). On 24, 25 and 26 December. Ages 18+ (16–17 with a parent).",
-      "cost": "from 45,000₮",
-      "category": "Music & Performance",
-      "tags": [
-        "jazz",
-        "christmas",
-        "live music",
-        "жазз"
-      ],
-      "url": "https://bilet.mn/e/ext-fatcatjazzclub-com-3688cf9179e6",
-      "sourceName": "bilet.mn",
-      "lat": 47.915201,
-      "lng": 106.917441
     },
     {
       "id": "urgoo-2026-12-25-angry-birds-movie-3",
