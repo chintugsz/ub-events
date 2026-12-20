@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T07:03:08+08:00",
+  "updatedAt": "2026-12-21T06:53:46+08:00",
   "publishers": [
     {
       "name": "MONTSAME",
@@ -177,31 +177,6 @@
       "image": "https://urlag.mn/wp-content/uploads/2026/11/849161361_28580265641637291_1615130788737943141_n.jpg"
     },
     {
-      "id": "mnb-2026-11-23-ilkhanate-persian-art",
-      "title": "Монголчуудын ертөнц: Ил хаант улс ба Персийн урлаг",
-      "titleMn": "Монголчуудын ертөнц: Ил хаант улс ба Персийн урлаг",
-      "titleEn": "The World of the Mongols: The Ilkhanate and Persian Art",
-      "start": "2026-11-23",
-      "end": "2026-12-20",
-      "allDay": true,
-      "location": "Чингис хаан үндэсний музей, 6 давхар",
-      "locationEn": "Chinggis Khaan National Museum, 6th floor",
-      "description": "An international special exhibition of 13 Ilkhanate-era objects lent by the Museum of Oriental Art in Turin, showing how art, sculpture, ceramics and architecture developed under the Mongol khans. On until 20 December.",
-      "cost": "20,000₮",
-      "category": "Arts & Museums",
-      "tags": [
-        "exhibition",
-        "history",
-        "museum",
-        "үзэсгэлэн"
-      ],
-      "url": "https://www.mnb.mn/article/mongolchuudyn-ertunts-il-khaant-uls-ba-persiin-urlag-olon-ulsyn-tusgai-uzesgeleng-neev-1250",
-      "sourceName": "MNB",
-      "lat": 47.922685,
-      "lng": 106.914879,
-      "image": "https://assets.mnb.mn/media/2026/11/cbb300a95654-926215610-3554261371428300-3295994879767246106-n.full.webp"
-    },
-    {
       "id": "talon-2026-11-26-volleyball-national-league",
       "title": "Волейболын Үндэсний Дээд Лиг 2026/27",
       "titleMn": "Волейболын Үндэсний Дээд Лиг 2026/27",
@@ -247,28 +222,6 @@
       "lat": 47.926224,
       "lng": 106.935273,
       "image": "https://www.ticket.mn/files/concerts/sliders/1200x630_AbvpbJB.jpg"
-    },
-    {
-      "id": "urlag-2026-12-11-bid-neg-uyiinkhen",
-      "title": "«Бид нэг үеийнхэн» үзэсгэлэн",
-      "titleMn": "«Бид нэг үеийнхэн» үзэсгэлэн",
-      "titleEn": "\"We Are One Generation\" art exhibition",
-      "start": "2026-12-11",
-      "end": "2026-12-20",
-      "allDay": true,
-      "location": "Монголын урчуудын эвлэлийн үзэсгэлэнгийн танхим",
-      "locationEn": "Union of Mongolian Artists exhibition hall",
-      "description": "A joint exhibition by the 1981 graduates of the Fine Arts Secondary School. Open until 20 December.",
-      "category": "Arts & Museums",
-      "tags": [
-        "exhibition",
-        "art",
-        "painting",
-        "үзэсгэлэн"
-      ],
-      "url": "https://urlag.mn/post/165814",
-      "sourceName": "Urlag.mn",
-      "image": "https://urlag.mn/wp-content/uploads/2026/12/935566239_1912472979907953_7667120873755694060_n-scaled.jpg"
     },
     {
       "id": "burged61-2026-12-12-mongol-mori-exhibition",
@@ -340,30 +293,6 @@
       "url": "https://www.ticket.mn/event/3307",
       "sourceName": "Ticket.mn",
       "image": "https://www.ticket.mn/files/concerts/sliders/Untitled-Design-2026-10-22T174601.553.png"
-    },
-    {
-      "id": "urlag-2026-12-16-philately-100-exhibition",
-      "title": "«Олон улсын Филателийн холбоо 100» маркийн үзэсгэлэн",
-      "titleMn": "«Олон улсын Филателийн холбоо 100 – Монголын филателистууд дэлхийд» тусгай үзэсгэлэн",
-      "titleEn": "Rare stamps: 100 years of the International Philatelic Federation",
-      "start": "2026-12-16",
-      "end": "2026-12-20",
-      "allDay": true,
-      "location": "Д.Занабазарын нэрэмжит Дүрслэх урлагийн музей",
-      "locationEn": "Zanabazar Museum of Fine Arts",
-      "description": "More than 300 rare stamp collections by Mongolian collectors, shown for the International Philatelic Federation's 100th anniversary. Open until 20 December.",
-      "category": "Arts & Museums",
-      "tags": [
-        "exhibition",
-        "stamps",
-        "museum",
-        "үзэсгэлэн"
-      ],
-      "url": "https://urlag.mn/post/166109",
-      "sourceName": "Urlag.mn",
-      "lat": 47.920172,
-      "lng": 106.90967,
-      "image": "https://urlag.mn/wp-content/uploads/2026/12/1-1-16.jpg"
     },
     {
       "id": "urlag-2026-12-17-contemporary-art-of-mongolia",
@@ -460,30 +389,6 @@
       "url": "https://www.ticket.mn/event/3379",
       "sourceName": "Ticket.mn",
       "image": "https://www.ticket.mn/files/concerts/sliders/AIMAG-TsERGIIN-TsOLTOI-BOLON-ZALUU-BOKhChUUDIIN-BARILDAAN-46.png"
-    },
-    {
-      "id": "ticketmn-2026-12-20-coach-jargaa-book-launch",
-      "title": "Номын нээлт: Көүч багш Жаргаа",
-      "titleMn": "Номын нээлт Көүч багш Жаргаа",
-      "titleEn": "Book launch: Coach Jargaa",
-      "start": "2026-12-20T11:00",
-      "allDay": false,
-      "location": "Чингис хаан Үндэсний музей",
-      "locationEn": "Chinggis Khaan National Museum",
-      "description": "Launch of coach-teacher Jargaa's book on inner healing, published in five languages.",
-      "cost": "150,000₮",
-      "category": "Talks & Learning",
-      "tags": [
-        "book launch",
-        "talk",
-        "self-help",
-        "ном"
-      ],
-      "url": "https://www.ticket.mn/event/3381",
-      "sourceName": "Ticket.mn",
-      "lat": 47.922685,
-      "lng": 106.914879,
-      "image": "https://www.ticket.mn/files/concerts/sliders/AIMAG-TsERGIIN-TsOLTOI-BOLON-ZALUU-BOKhChUUDIIN-BARILDAAN-48.png"
     },
     {
       "id": "talon-2026-12-21-mba-cup-semifinals",
