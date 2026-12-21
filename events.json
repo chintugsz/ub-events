@@ -458,7 +458,8 @@
         "кино"
       ],
       "url": "https://burged61.mn/p/14801",
-      "sourceName": "Burged61.mn"
+      "sourceName": "Burged61.mn",
+      "image": "https://burged61.mn/thumb/post/14801/46athisweek_1200x630.jpeg?v=1797842807"
     },
     {
       "id": "easl-2026-12-23-south-gobi-broncos-alvark-tokyo",
@@ -589,7 +590,8 @@
       "url": "https://new.urgoo.mn/movies/HO00001197",
       "sourceName": "Urgoo Cinema",
       "lat": 47.923515,
-      "lng": 106.87492
+      "lng": 106.87492,
+      "image": "https://new.urgoo.mn/movies/HO00001197/opengraph-image-122a59?9de437aa37addad2"
     },
     {
       "id": "mba-2026-12-25-the-league-games",
@@ -849,7 +851,8 @@
         "цагаан сар"
       ],
       "url": "https://ikon.mn/n/3sfq",
-      "sourceName": "iKon.mn"
+      "sourceName": "iKon.mn",
+      "image": "https://content.ikon.mn/news/2021/1/18/wudxox_MPA_PHOTO_2017-2724_x974.jpg"
     },
     {
       "id": "urgoo-2027-01-15-viqueens",
@@ -917,7 +920,8 @@
       "url": "https://bilet.mn/e/ext-ticket-mn-5d6f4229c55e",
       "sourceName": "bilet.mn",
       "lat": 47.914228,
-      "lng": 106.893028
+      "lng": 106.893028,
+      "image": "https://ticket.mn/files/concerts/sliders/1200_630-2.jpg"
     },
     {
       "id": "tedx-2026-11-21-ulaanbaatar-elite-youth",
