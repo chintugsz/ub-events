@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T06:53:51+08:00",
+  "updatedAt": "2026-12-22T07:06:53+08:00",
   "publishers": [
     {
       "name": "MONTSAME",
@@ -440,6 +440,27 @@
       "image": "https://www.ticket.mn/files/concerts/sliders/Ticket-02.png"
     },
     {
+      "id": "burged61-2026-12-22-chinggis-forgotten-cities-screening",
+      "title": "«Чингис хааны мартагдсан хотууд» баримтат кино (англи хэлээр)",
+      "titleMn": "«Чингис хааны мартагдсан хотууд» баримтат киноны англи хэлээрх тусгай үзвэр",
+      "titleEn": "The Forgotten Cities of Chinggis Khaan: documentary screening in English",
+      "start": "2026-12-22",
+      "allDay": true,
+      "location": "Америкийн соёл мэдээллийн төв",
+      "locationEn": "American Cultural and Information Center",
+      "description": "A special English-language screening of the documentary about the forgotten cities of Chinggis Khaan's empire.",
+      "category": "Film",
+      "tags": [
+        "film",
+        "documentary",
+        "history",
+        "English",
+        "кино"
+      ],
+      "url": "https://burged61.mn/p/14801",
+      "sourceName": "Burged61.mn"
+    },
+    {
       "id": "easl-2026-12-23-south-gobi-broncos-alvark-tokyo",
       "title": "EASL: South Gobi Broncos vs Alvark Tokyo",
       "titleEn": "EASL: South Gobi Broncos vs Alvark Tokyo",
@@ -545,6 +566,30 @@
       "lat": 47.923515,
       "lng": 106.87492,
       "image": "https://new.urgoo.mn/movies/HO00001169/opengraph-image-122a59?9de437aa37addad2"
+    },
+    {
+      "id": "urgoo-2026-12-25-khet-ikh-khair",
+      "title": "Хэт их хайр",
+      "titleMn": "Хэт Их Хайр",
+      "titleEn": "Too Much Love (Khet Ikh Khair)",
+      "start": "2026-12-25",
+      "allDay": true,
+      "location": "Өргөө кино театр",
+      "locationEn": "Urgoo Cinema",
+      "description": "Mongolian romantic comedy (1 h 45 min, PG-13): just as Khulan stops believing in love, all her exes come back at once. In cinemas from 25 December.",
+      "category": "Film",
+      "tags": [
+        "film",
+        "romance",
+        "comedy",
+        "Mongolian film",
+        "кино",
+        "нээлт"
+      ],
+      "url": "https://new.urgoo.mn/movies/HO00001197",
+      "sourceName": "Urgoo Cinema",
+      "lat": 47.923515,
+      "lng": 106.87492
     },
     {
       "id": "mba-2026-12-25-the-league-games",
@@ -785,6 +830,28 @@
       "image": "https://new.urgoo.mn/movies/HO00001188/opengraph-image-122a59?9de437aa37addad2"
     },
     {
+      "id": "ikon-2027-01-14-amar-baina-uu-2027-fair",
+      "title": "«Амар байна уу-2027» үзэсгэлэн худалдаа",
+      "titleMn": "Сар шинийн баярт зориулсан «Амар байна уу-2027» үзэсгэлэн худалдаа",
+      "titleEn": "\"Amar baina uu 2027\" Tsagaan Sar fair",
+      "start": "2027-01-14",
+      "end": "2027-02-06",
+      "allDay": true,
+      "location": "«Шинэ 100 айл» худалдааны төв",
+      "locationEn": "Shine 100 Ail trade centre",
+      "description": "The big Tsagaan Sar market: Mongolian producers, craftspeople and small businesses sell their goods ahead of the Lunar New Year. From 14 January to 6 February.",
+      "category": "Other",
+      "tags": [
+        "market",
+        "shopping",
+        "Tsagaan Sar",
+        "Mongolian products",
+        "цагаан сар"
+      ],
+      "url": "https://ikon.mn/n/3sfq",
+      "sourceName": "iKon.mn"
+    },
+    {
       "id": "urgoo-2027-01-15-viqueens",
       "title": "ViQueens",
       "titleMn": "ViQueens",
@@ -829,6 +896,28 @@
       "url": "https://bilet.mn/e/ext-narbar-mn-61a958646187",
       "sourceName": "bilet.mn",
       "image": "https://cdnp.cody.mn/spree/images/3866317/product/narbar_ungut.jpg?1796968763"
+    },
+    {
+      "id": "bilet-2027-01-21-zayaa-duuren-mongol",
+      "title": "«Заяа дүүрэн Монгол» уран бүтээлийн тоглолт",
+      "titleMn": "«ЗАЯА ДҮҮРЭН МОНГОЛ» уран бүтээлийн тоглолт",
+      "titleEn": "\"Zayaa Düüren Mongol\" concert",
+      "start": "2027-01-21T18:00",
+      "allDay": false,
+      "location": "МҮЭСТО",
+      "locationEn": "Trade Union Cultural Center Palace",
+      "description": "Singer and writer Khumbagaryn Batmend repeats his \"Zayaa Düüren Mongol\" show by audience request.",
+      "cost": "from 40,000₮",
+      "category": "Music & Performance",
+      "tags": [
+        "concert",
+        "Mongolian songs",
+        "тоглолт"
+      ],
+      "url": "https://bilet.mn/e/ext-ticket-mn-5d6f4229c55e",
+      "sourceName": "bilet.mn",
+      "lat": 47.914228,
+      "lng": 106.893028
     },
     {
       "id": "tedx-2026-11-21-ulaanbaatar-elite-youth",
