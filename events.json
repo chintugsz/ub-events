@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T07:06:53+08:00",
+  "updatedAt": "2026-12-23T06:53:38+08:00",
   "publishers": [
     {
       "name": "MONTSAME",
@@ -224,30 +224,6 @@
       "image": "https://www.ticket.mn/files/concerts/sliders/1200x630_AbvpbJB.jpg"
     },
     {
-      "id": "burged61-2026-12-12-mongol-mori-exhibition",
-      "title": "«Монгол морь» үзэсгэлэн",
-      "titleMn": "«Монгол морь» уран бүтээлчдийн хамтарсан үзэсгэлэн",
-      "titleEn": "\"Mongol Horse\" leather art exhibition",
-      "start": "2026-12-12",
-      "end": "2026-12-22",
-      "allDay": true,
-      "location": "Чингис хаан үндэсний музей",
-      "locationEn": "Chinggis Khaan National Museum",
-      "description": "About 20 artists show horse-themed leather appliqué, leather carving and leather sculpture. Open until 22 December.",
-      "category": "Arts & Museums",
-      "tags": [
-        "exhibition",
-        "leather art",
-        "horse",
-        "үзэсгэлэн"
-      ],
-      "url": "https://burged61.mn/p/14782",
-      "sourceName": "Burged61.mn",
-      "lat": 47.922685,
-      "lng": 106.914879,
-      "image": "https://burged61.mn/thumb/post/14782/1kha1onoo_1200x630.jpeg?v=1797387191"
-    },
-    {
       "id": "ticketmn-2026-12-12-tsumuukhei-ballet",
       "title": "П.И.Чайковский \"Цөмөөхэй\" балет",
       "titleMn": "\"Цөмөөхэй\" балет",
@@ -412,54 +388,6 @@
       "url": "https://www.ticket.mn/event/3340",
       "sourceName": "Ticket.mn",
       "image": "https://www.ticket.mn/files/concerts/sliders/AIMAG-TsERGIIN-TsOLTOI-BOLON-ZALUU-BOKhChUUDIIN-BARILDAAN-7.png"
-    },
-    {
-      "id": "ticketmn-2026-12-21-neujahrskonzert",
-      "title": "Шинэ жилийн концерт (Neujahrskonzert)",
-      "titleMn": "Шинэ жилийн концерт (NEUJAHRSKONZERT)",
-      "titleEn": "New Year Concert (Neujahrskonzert)",
-      "start": "2026-12-21T19:00",
-      "end": "2026-12-22",
-      "allDay": false,
-      "location": "Улсын филармони",
-      "locationEn": "State Philharmonic",
-      "description": "A New Year concert in the Viennese tradition by the Mongolian Youth Symphony Orchestra, conducted by Munkhbatyn Gerelsaikhan. On 21 and 22 December.",
-      "cost": "from 250,000₮",
-      "category": "Music & Performance",
-      "tags": [
-        "concert",
-        "classical",
-        "orchestra",
-        "new year",
-        "шинэ жил"
-      ],
-      "url": "https://www.ticket.mn/event/3373",
-      "sourceName": "Ticket.mn",
-      "lat": 47.919534,
-      "lng": 106.920049,
-      "image": "https://www.ticket.mn/files/concerts/sliders/Ticket-02.png"
-    },
-    {
-      "id": "burged61-2026-12-22-chinggis-forgotten-cities-screening",
-      "title": "«Чингис хааны мартагдсан хотууд» баримтат кино (англи хэлээр)",
-      "titleMn": "«Чингис хааны мартагдсан хотууд» баримтат киноны англи хэлээрх тусгай үзвэр",
-      "titleEn": "The Forgotten Cities of Chinggis Khaan: documentary screening in English",
-      "start": "2026-12-22",
-      "allDay": true,
-      "location": "Америкийн соёл мэдээллийн төв",
-      "locationEn": "American Cultural and Information Center",
-      "description": "A special English-language screening of the documentary about the forgotten cities of Chinggis Khaan's empire.",
-      "category": "Film",
-      "tags": [
-        "film",
-        "documentary",
-        "history",
-        "English",
-        "кино"
-      ],
-      "url": "https://burged61.mn/p/14801",
-      "sourceName": "Burged61.mn",
-      "image": "https://burged61.mn/thumb/post/14801/46athisweek_1200x630.jpeg?v=1797842807"
     },
     {
       "id": "easl-2026-12-23-south-gobi-broncos-alvark-tokyo",
