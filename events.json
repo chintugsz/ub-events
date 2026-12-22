@@ -472,7 +472,8 @@
         "шинэ жил"
       ],
       "url": "https://ikon.mn/n/3sfr",
-      "sourceName": "iKon.mn"
+      "sourceName": "iKon.mn",
+      "image": "https://content.ikon.mn/news/2026/12/21/lyqaqr_Jvjig_poster_2_-_836_x974.jpg"
     },
     {
       "id": "urgoo-2026-12-25-angry-birds-movie-3",
@@ -690,7 +691,8 @@
         "сагсан бөмбөг"
       ],
       "url": "https://talon.mn/event-groups/mba-cup-2026",
-      "sourceName": "talon.mn"
+      "sourceName": "talon.mn",
+      "image": "https://talon-bucket-s3.s3.ap-southeast-1.amazonaws.com/event-groups/e8171fdd-71d9-419f-a873-c7030551cba9/c208f2e5-b1d9-4324-9bf0-15dfcf1a8603.jpg"
     },
     {
       "id": "allevents-2026-12-29-arc-new-years-run",
@@ -796,7 +798,8 @@
       "url": "https://bilet.mn/e/ext-ubcomedy-mn-df4ad7dafd09",
       "sourceName": "bilet.mn",
       "lat": 47.914007,
-      "lng": 106.908807
+      "lng": 106.908807,
+      "image": "https://api.ubcomedy.mn/uploads/1797911423630_cover_cover2.png"
     },
     {
       "id": "mba-2026-12-31-the-league-games",
