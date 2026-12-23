@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T06:53:51+08:00",
+  "updatedAt": "2026-12-24T07:04:49+08:00",
   "publishers": [
     {
       "name": "MONTSAME",
@@ -388,6 +388,28 @@
       "url": "https://www.ticket.mn/event/3340",
       "sourceName": "Ticket.mn",
       "image": "https://www.ticket.mn/files/concerts/sliders/AIMAG-TsERGIIN-TsOLTOI-BOLON-ZALUU-BOKhChUUDIIN-BARILDAAN-7.png"
+    },
+    {
+      "id": "urlag-2026-12-23-ony-shildeg-buteel-2026",
+      "title": "«Оны шилдэг бүтээл-2026» үзэсгэлэн",
+      "titleMn": "«Оны шилдэг бүтээл-2026» үзэсгэлэн",
+      "titleEn": "Best Works of the Year 2026 exhibition",
+      "start": "2026-12-23",
+      "end": "2026-12-31",
+      "allDay": true,
+      "location": "Монголын урчуудын эвлэлийн галерей",
+      "locationEn": "Union of Mongolian Artists gallery",
+      "description": "The Artists' Union's year-end show: 91 works by 77 artists, from painting and sculpture to engraving, drawing, applied art and repoussé. Open until 31 December.",
+      "category": "Arts & Museums",
+      "tags": [
+        "exhibition",
+        "art",
+        "painting",
+        "sculpture",
+        "үзэсгэлэн"
+      ],
+      "url": "https://urlag.mn/post/166663",
+      "sourceName": "Urlag.mn"
     },
     {
       "id": "bilet-2026-12-24-christmas-charlie-brown-fat-cat",
@@ -845,6 +867,28 @@
       "sourceName": "talon.mn"
     },
     {
+      "id": "bilet-2027-01-01-sainuu-2027",
+      "title": "SAINUU 2027",
+      "titleMn": "SAINUU 2027",
+      "titleEn": "SAINUU 2027",
+      "start": "2027-01-01T16:00",
+      "allDay": false,
+      "location": "The Corporate Hotel & Convention Centre, 7 давхар, B заал",
+      "locationEn": "The Corporate Hotel & Convention Centre, 7th floor, B hall",
+      "description": "A New Year's Day rock and metal show with Growl of Clown, Recon Aravt, The Pips (Bilguun), Seventh September, The Logos, Choking Neck, Exiled Angels and Latveria. 50,000₮ at the door.",
+      "cost": "from 40,000₮",
+      "category": "Music & Performance",
+      "tags": [
+        "concert",
+        "rock",
+        "metal",
+        "live music",
+        "шинэ жил"
+      ],
+      "url": "https://bilet.mn/e/ext-shoppy-mn-2b795378549e",
+      "sourceName": "bilet.mn"
+    },
+    {
       "id": "mba-2027-01-02-the-league-games",
       "title": "The League: сагсан бөмбөгийн тоглолтууд (01/02)",
       "titleMn": "Сагсан бөмбөгийн Үндэсний дээд лиг",
@@ -1187,6 +1231,29 @@
       "lat": 47.914228,
       "lng": 106.893028,
       "image": "https://ticket.mn/files/concerts/sliders/1200_630-2.jpg"
+    },
+    {
+      "id": "urgoo-2027-01-22-children-of-blood-and-bone",
+      "title": "Children of Blood and Bone",
+      "titleMn": "Children of Blood and Bone",
+      "titleEn": "Children of Blood and Bone",
+      "start": "2027-01-22",
+      "allDay": true,
+      "location": "Өргөө кино театр",
+      "locationEn": "Urgoo Cinema",
+      "description": "Fantasy adventure (2 h 26 min, PG): in Orïsha, a young woman, her brother and the royal children fight a brutal regime to bring back the magic stolen from her people. Opens at Urgoo cinemas.",
+      "category": "Film",
+      "tags": [
+        "film",
+        "fantasy",
+        "adventure",
+        "кино",
+        "нээлт"
+      ],
+      "url": "https://new.urgoo.mn/movies/HO00001190",
+      "sourceName": "Urgoo Cinema",
+      "lat": 47.923515,
+      "lng": 106.87492
     },
     {
       "id": "tedx-2026-11-21-ulaanbaatar-elite-youth",
