@@ -409,7 +409,8 @@
         "үзэсгэлэн"
       ],
       "url": "https://urlag.mn/post/166663",
-      "sourceName": "Urlag.mn"
+      "sourceName": "Urlag.mn",
+      "image": "https://urlag.mn/wp-content/uploads/2026/12/6-17.jpg"
     },
     {
       "id": "bilet-2026-12-24-christmas-charlie-brown-fat-cat",
@@ -886,7 +887,8 @@
         "шинэ жил"
       ],
       "url": "https://bilet.mn/e/ext-shoppy-mn-2b795378549e",
-      "sourceName": "bilet.mn"
+      "sourceName": "bilet.mn",
+      "image": "https://cdn.cody.mn/img/516921/1200x400xwebp/New_Project_(25).png?h=58ada67a5c1714748aff416ffb8a80df42604c31"
     },
     {
       "id": "mba-2027-01-02-the-league-games",
@@ -1253,7 +1255,8 @@
       "url": "https://new.urgoo.mn/movies/HO00001190",
       "sourceName": "Urgoo Cinema",
       "lat": 47.923515,
-      "lng": 106.87492
+      "lng": 106.87492,
+      "image": "https://new.urgoo.mn/movies/HO00001190/opengraph-image-122a59?9de437aa37addad2"
     },
     {
       "id": "tedx-2026-11-21-ulaanbaatar-elite-youth",
