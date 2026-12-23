@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T07:05:30+08:00",
+  "updatedAt": "2026-12-24T06:53:51+08:00",
   "publishers": [
     {
       "name": "MONTSAME",
@@ -388,25 +388,6 @@
       "url": "https://www.ticket.mn/event/3340",
       "sourceName": "Ticket.mn",
       "image": "https://www.ticket.mn/files/concerts/sliders/AIMAG-TsERGIIN-TsOLTOI-BOLON-ZALUU-BOKhChUUDIIN-BARILDAAN-7.png"
-    },
-    {
-      "id": "easl-2026-12-23-south-gobi-broncos-alvark-tokyo",
-      "title": "EASL: South Gobi Broncos vs Alvark Tokyo",
-      "titleEn": "EASL: South Gobi Broncos vs Alvark Tokyo",
-      "start": "2026-12-23T19:10",
-      "allDay": false,
-      "location": "MBank arena, Ulaanbaatar",
-      "locationEn": "M Bank Arena",
-      "description": "An East Asia Super League group A game between Mongolia's South Gobi Broncos and Japan's Alvark Tokyo.",
-      "category": "Sports",
-      "tags": [
-        "basketball",
-        "EASL",
-        "сагсан бөмбөг"
-      ],
-      "url": "https://www.easl.basketball/schedule-results",
-      "sourceName": "EASL",
-      "image": "https://cdn.prod.website-files.com/6723f2fa413489558b8ca27a/67294073da63d511c53f11bf_62dbd2c024754a1a9be6a7b4c45ff7f9_Share.webp"
     },
     {
       "id": "bilet-2026-12-24-christmas-charlie-brown-fat-cat",
