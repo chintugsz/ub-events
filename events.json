@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T07:04:49+08:00",
+  "updatedAt": "2026-12-25T06:53:52+08:00",
   "publishers": [
     {
       "name": "MONTSAME",
@@ -435,25 +435,6 @@
       "sourceName": "bilet.mn",
       "lat": 47.915201,
       "lng": 106.917441
-    },
-    {
-      "id": "mba-2026-12-24-the-league-games",
-      "title": "The League: сагсан бөмбөгийн тоглолтууд (12/24)",
-      "titleMn": "Сагсан бөмбөгийн Үндэсний дээд лиг",
-      "titleEn": "The League: national basketball games (24 Dec)",
-      "start": "2026-12-24T13:00",
-      "allDay": false,
-      "location": "M Bank Arena",
-      "locationEn": "M Bank Arena",
-      "description": "Mongolian Basketball Federation top-league (2026/27) game day at M Bank Arena, from 13:00. Tickets on talon.mn.",
-      "category": "Sports",
-      "tags": [
-        "basketball",
-        "The League",
-        "сагсан бөмбөг"
-      ],
-      "url": "https://talon.mn/event-groups/the-league",
-      "sourceName": "talon.mn"
     },
     {
       "id": "ikon-2026-12-25-az-jargalyn-uildver",
