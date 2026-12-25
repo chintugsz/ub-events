@@ -491,7 +491,8 @@
         "үзэсгэлэн"
       ],
       "url": "https://urlag.mn/post/166893",
-      "sourceName": "Urlag.mn"
+      "sourceName": "Urlag.mn",
+      "image": "https://urlag.mn/wp-content/uploads/2026/12/0-10-5.jpg"
     },
     {
       "id": "bilet-2026-12-26-snow-melody-2027",
@@ -600,7 +601,8 @@
         "шинэ жил"
       ],
       "url": "https://www.showticket.mn/events/sine-ziliin-sidet-ulger-ipecw",
-      "sourceName": "showticket.mn"
+      "sourceName": "showticket.mn",
+      "image": "https://showbox-image.b-cdn.net/images/showticket/events/2026/12/485d45d5-2d8a-4364-8365-d689a7aaf657.png"
     },
     {
       "id": "talon-2026-12-29-mba-cup-final-round",
@@ -752,7 +754,8 @@
       "url": "https://www.mnb.mn/article/mungun-shunu-tsenguund-oroltsson-khumuust-niitiin-teever-18-chigleld-une-tulburgui-uilchilne-9688",
       "sourceName": "MNB",
       "lat": 47.919045,
-      "lng": 106.91755
+      "lng": 106.91755,
+      "image": "https://assets.mnb.mn/media/2026/12/70dbc34a2b1e-image.full.webp"
     },
     {
       "id": "mba-2026-12-31-the-league-games",
@@ -1078,7 +1081,8 @@
       "url": "https://bilet.mn/e/ext-ticket-mn-2355302fcc0d",
       "sourceName": "bilet.mn",
       "lat": 47.917851,
-      "lng": 106.935278
+      "lng": 106.935278,
+      "image": "https://ticket.mn/files/concerts/sliders/ticket-ok.jpg"
     },
     {
       "id": "urgoo-2027-01-15-viqueens",
