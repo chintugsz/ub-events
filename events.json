@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T07:06:56+08:00",
+  "updatedAt": "2026-12-26T06:53:49+08:00",
   "publishers": [
     {
       "name": "MONTSAME",
@@ -179,27 +179,6 @@
       "lat": 47.920838,
       "lng": 106.915355,
       "image": "https://urlag.mn/wp-content/uploads/2026/11/849161361_28580265641637291_1615130788737943141_n.jpg"
-    },
-    {
-      "id": "talon-2026-11-26-volleyball-national-league",
-      "title": "Волейболын Үндэсний Дээд Лиг 2026/27",
-      "titleMn": "Волейболын Үндэсний Дээд Лиг 2026/27",
-      "titleEn": "National Volleyball League 2026/27",
-      "start": "2026-11-26T14:00",
-      "end": "2026-12-25",
-      "allDay": false,
-      "location": "Спортын төв ордон",
-      "locationEn": "Central Sports Palace",
-      "description": "The Mongolian Volleyball Federation's 2026/27 top league at the Central Sports Palace. Game days on 30 November and on 1, 3–8, 10–15, 17–22, 24 and 25 December, starting at 12:00, 14:00 or 16:30 depending on the day. Tickets on talon.mn.",
-      "category": "Sports",
-      "tags": [
-        "volleyball",
-        "sports",
-        "волейбол"
-      ],
-      "url": "https://talon.mn/event-groups/mongolian-national-volleyball-league",
-      "sourceName": "talon.mn",
-      "image": "https://talon-bucket-s3.s3.ap-southeast-1.amazonaws.com/event-groups/e8171fdd-71d9-419f-a873-c7030551cba9/1b180502-c969-48d8-b16e-617cb585baa3.webp"
     },
     {
       "id": "ticketmn-2026-12-05-nutcracker-rcnk",
@@ -486,117 +465,6 @@
       "url": "https://ikon.mn/n/3sfr",
       "sourceName": "iKon.mn",
       "image": "https://content.ikon.mn/news/2026/12/21/lyqaqr_Jvjig_poster_2_-_836_x974.jpg"
-    },
-    {
-      "id": "urgoo-2026-12-25-angry-birds-movie-3",
-      "title": "The Angry Birds Movie 3",
-      "titleEn": "The Angry Birds Movie 3",
-      "start": "2026-12-25",
-      "allDay": true,
-      "location": "Өргөө кино театр",
-      "locationEn": "Urgoo Cinema",
-      "description": "Animated family film (G): Red becomes a father while facing his hardest challenge yet, saving the world. In cinemas from 25 December.",
-      "category": "Film",
-      "tags": [
-        "film",
-        "animation",
-        "family",
-        "кино",
-        "хүүхэлдэйн кино"
-      ],
-      "url": "https://new.urgoo.mn/movies/HO00001166",
-      "sourceName": "Urgoo Cinema",
-      "lat": 47.923515,
-      "lng": 106.87492,
-      "image": "https://new.urgoo.mn/movies/HO00001166/opengraph-image-122a59?9de437aa37addad2"
-    },
-    {
-      "id": "urgoo-2026-12-25-jumanji-open-world",
-      "title": "Jumanji: Open World",
-      "titleEn": "Jumanji: Open World",
-      "start": "2026-12-25",
-      "allDay": true,
-      "location": "Өргөө кино театр",
-      "locationEn": "Urgoo Cinema",
-      "description": "Comedy fantasy adventure (PG), the next Jumanji film. In cinemas from 25 December.",
-      "category": "Film",
-      "tags": [
-        "film",
-        "comedy",
-        "adventure",
-        "кино"
-      ],
-      "url": "https://new.urgoo.mn/movies/HO00001169",
-      "sourceName": "Urgoo Cinema",
-      "lat": 47.923515,
-      "lng": 106.87492,
-      "image": "https://new.urgoo.mn/movies/HO00001169/opengraph-image-122a59?9de437aa37addad2"
-    },
-    {
-      "id": "urgoo-2026-12-25-khet-ikh-khair",
-      "title": "Хэт их хайр",
-      "titleMn": "Хэт Их Хайр",
-      "titleEn": "Too Much Love (Khet Ikh Khair)",
-      "start": "2026-12-25",
-      "allDay": true,
-      "location": "Өргөө кино театр",
-      "locationEn": "Urgoo Cinema",
-      "description": "Mongolian romantic comedy (1 h 45 min, PG-13): just as Khulan stops believing in love, all her exes come back at once. In cinemas from 25 December.",
-      "category": "Film",
-      "tags": [
-        "film",
-        "romance",
-        "comedy",
-        "Mongolian film",
-        "кино",
-        "нээлт"
-      ],
-      "url": "https://new.urgoo.mn/movies/HO00001197",
-      "sourceName": "Urgoo Cinema",
-      "lat": 47.923515,
-      "lng": 106.87492,
-      "image": "https://new.urgoo.mn/movies/HO00001197/opengraph-image-122a59?9de437aa37addad2"
-    },
-    {
-      "id": "mba-2026-12-25-the-league-games",
-      "title": "The League: сагсан бөмбөгийн тоглолтууд (12/25)",
-      "titleMn": "Сагсан бөмбөгийн Үндэсний дээд лиг",
-      "titleEn": "The League: national basketball games (25 Dec)",
-      "start": "2026-12-25T13:00",
-      "allDay": false,
-      "location": "M Bank Arena",
-      "locationEn": "M Bank Arena",
-      "description": "Mongolian Basketball Federation top-league (2026/27) game day at M Bank Arena, from 13:00. Tickets on talon.mn.",
-      "category": "Sports",
-      "tags": [
-        "basketball",
-        "The League",
-        "сагсан бөмбөг"
-      ],
-      "url": "https://talon.mn/event-groups/the-league",
-      "sourceName": "talon.mn"
-    },
-    {
-      "id": "bilet-2026-12-25-the-colors-narbar",
-      "title": "The Colors",
-      "titleMn": "The Colors",
-      "titleEn": "The Colors",
-      "start": "2026-12-25T21:00",
-      "allDay": false,
-      "location": "NARBAR",
-      "locationEn": "NARBAR",
-      "description": "A Christmas-night standing live show by the band The Colors. Doors at 20:00. Online pre-registration is required and tickets are limited. Ages 16+, ID checked at the door.",
-      "cost": "from 80,000₮",
-      "category": "Music & Performance",
-      "tags": [
-        "band",
-        "live music",
-        "christmas",
-        "16+"
-      ],
-      "url": "https://bilet.mn/e/ext-narbar-mn-d4df4f1a470a",
-      "sourceName": "bilet.mn",
-      "image": "https://cdnp.cody.mn/spree/images/3847182/product/12x25a.jpg?1796110113"
     },
     {
       "id": "bilet-2026-12-26-snow-melody-2027",
