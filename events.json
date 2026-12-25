@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T06:53:49+08:00",
+  "updatedAt": "2026-12-26T07:04:46+08:00",
   "publishers": [
     {
       "name": "MONTSAME",
@@ -152,6 +152,10 @@
     {
       "name": "Eguur.mn",
       "url": "https://eguur.mn"
+    },
+    {
+      "name": "showticket.mn",
+      "url": "https://www.showticket.mn"
     }
   ],
   "events": [
@@ -467,6 +471,29 @@
       "image": "https://content.ikon.mn/news/2026/12/21/lyqaqr_Jvjig_poster_2_-_836_x974.jpg"
     },
     {
+      "id": "urlag-2026-12-25-bogd-khaany-zarlig-lunden",
+      "title": "«Богд хааны зарлиг, лүндэн» үзэсгэлэн",
+      "titleMn": "«Богд хааны зарлиг, лүндэн» үзэсгэлэн",
+      "titleEn": "Decrees of the Bogd Khaan exhibition",
+      "start": "2026-12-25",
+      "end": "2027-01-21",
+      "allDay": true,
+      "location": "Үндэсний номын сангийн Үнэт ховор номын музей",
+      "locationEn": "National Library, Rare Books Museum",
+      "description": "Decrees and edicts of the Bogd Khaan on show at the National Library's rare books museum. Free, on working days during working hours, until 21 January.",
+      "cost": "Free",
+      "category": "Arts & Museums",
+      "tags": [
+        "exhibition",
+        "history",
+        "museum",
+        "free",
+        "үзэсгэлэн"
+      ],
+      "url": "https://urlag.mn/post/166893",
+      "sourceName": "Urlag.mn"
+    },
+    {
       "id": "bilet-2026-12-26-snow-melody-2027",
       "title": "SNOW MELODY 2027 – Шинэ жилийн баярын концерт",
       "titleMn": "Шинэ жилийн баярын концерт",
@@ -553,6 +580,27 @@
       ],
       "url": "https://allevents.in/ulaanbaatar/shangri-la-centre-10th-anniversary-special-concert-with-uka/200031355820150",
       "sourceName": "allevents.in"
+    },
+    {
+      "id": "showticket-2026-12-28-shine-jiliin-shidet-ulger",
+      "title": "«Шинэ жилийн шидэт үлгэр» хүүхдийн жүжиг",
+      "titleMn": "«ШИНЭ ЖИЛИЙН ШИДЭТ ҮЛГЭР»",
+      "titleEn": "A Magic New Year Tale: a children's play",
+      "start": "2026-12-28T14:00",
+      "allDay": false,
+      "location": "Жанжин клуб, Баянзүрх дүүрэг",
+      "locationEn": "Janjin Club, Bayanzürkh district",
+      "description": "A 60-minute New Year play for primary and middle-school children about light and darkness, friendship and magic. Ages 6+.",
+      "cost": "from 25,000₮",
+      "category": "Kids & Family",
+      "tags": [
+        "kids",
+        "theatre",
+        "new year",
+        "шинэ жил"
+      ],
+      "url": "https://www.showticket.mn/events/sine-ziliin-sidet-ulger-ipecw",
+      "sourceName": "showticket.mn"
     },
     {
       "id": "talon-2026-12-29-mba-cup-final-round",
@@ -680,6 +728,31 @@
       "lat": 47.914007,
       "lng": 106.908807,
       "image": "https://api.ubcomedy.mn/uploads/1797911423630_cover_cover2.png"
+    },
+    {
+      "id": "mnb-2026-12-31-ulaanbaatar-mungun-shunu-2026",
+      "title": "«Улаанбаатарын мөнгөн шөнө 2026» цэнгүүн",
+      "titleMn": "«Улаанбаатарын мөнгөн шөнө 2026» цэнгүүн",
+      "titleEn": "Ulaanbaatar Silver Night 2026: New Year's Eve on the square",
+      "start": "2026-12-31",
+      "allDay": true,
+      "location": "Сүхбаатарын талбай",
+      "locationEn": "Sükhbaatar Square",
+      "description": "The city's free open-air New Year's Eve party with live performances on Sükhbaatar Square. Afterwards, buses on 18 routes from the square are free.",
+      "cost": "Free",
+      "category": "Music & Performance",
+      "tags": [
+        "new year",
+        "New Year's Eve",
+        "concert",
+        "free",
+        "шинэ жил",
+        "мөнгөн шөнө"
+      ],
+      "url": "https://www.mnb.mn/article/mungun-shunu-tsenguund-oroltsson-khumuust-niitiin-teever-18-chigleld-une-tulburgui-uilchilne-9688",
+      "sourceName": "MNB",
+      "lat": 47.919045,
+      "lng": 106.91755
     },
     {
       "id": "mba-2026-12-31-the-league-games",
@@ -983,6 +1056,29 @@
       ],
       "url": "https://talon.mn/event-groups/the-league",
       "sourceName": "talon.mn"
+    },
+    {
+      "id": "bilet-2027-01-14-mendbayar-second-concert",
+      "title": "«Мэндбаяр» Second Concert",
+      "titleMn": "«Мэндбаяр» Second Concert",
+      "titleEn": "Mendbayar: Second Concert",
+      "start": "2027-01-14T19:00",
+      "allDay": false,
+      "location": "Монгол бөхийн өргөө",
+      "locationEn": "Mongolian Wrestling Palace",
+      "description": "Young singer Bor Mendee (B. Mendbayar) gives his second solo concert. Three of his songs have passed three million views on YouTube.",
+      "cost": "from 60,000₮",
+      "category": "Music & Performance",
+      "tags": [
+        "concert",
+        "pop",
+        "live music",
+        "тоглолт"
+      ],
+      "url": "https://bilet.mn/e/ext-ticket-mn-2355302fcc0d",
+      "sourceName": "bilet.mn",
+      "lat": 47.917851,
+      "lng": 106.935278
     },
     {
       "id": "urgoo-2027-01-15-viqueens",
