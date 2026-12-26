@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T07:04:46+08:00",
+  "updatedAt": "2026-12-27T06:53:40+08:00",
   "publishers": [
     {
       "name": "MONTSAME",
@@ -282,29 +282,6 @@
       "image": "https://urlag.mn/wp-content/uploads/2026/12/Frost-outside-but-warmth-inside-B-Contemporary-Art-Gallery.jpg"
     },
     {
-      "id": "ticketmn-2026-12-18-nutcracker-corporate",
-      "title": "П.И. Чайковский \"ЩЕЛКУНЧИК\" балет",
-      "titleMn": "\"Щелкунчик\" балет",
-      "titleEn": "Tchaikovsky's \"The Nutcracker\" (ballet)",
-      "start": "2026-12-18",
-      "end": "2026-12-26",
-      "allDay": true,
-      "location": "THE CORPORATE HOTEL AND CONVENTION CENTRE",
-      "locationEn": "The Corporate Hotel and Convention Centre",
-      "description": "A New Year staging of Tchaikovsky's ballet \"The Nutcracker\". On 18, 19, 20 and 23 to 26 December.",
-      "category": "Music & Performance",
-      "tags": [
-        "ballet",
-        "classical",
-        "Tchaikovsky",
-        "New Year",
-        "балет"
-      ],
-      "url": "https://www.ticket.mn/event/3341",
-      "sourceName": "Ticket.mn",
-      "image": "https://www.ticket.mn/files/concerts/sliders/AIMAG-TsERGIIN-TsOLTOI-BOLON-ZALUU-BOKhChUUDIIN-BARILDAAN-12.png"
-    },
-    {
       "id": "urlag-2026-12-18-nairamdal-druzhba-105",
       "title": "«Найрамдал-Дружба: 105 жил» тусгай үзэсгэлэн",
       "titleMn": "«Найрамдал-Дружба: 105 жил» тусгай үзэсгэлэн",
@@ -354,29 +331,6 @@
       "image": "https://www.ticket.mn/files/concerts/sliders/AIMAG-TsERGIIN-TsOLTOI-BOLON-ZALUU-BOKhChUUDIIN-BARILDAAN-46.png"
     },
     {
-      "id": "ticketmn-2026-12-21-ireeduig-avarsan-ayalal",
-      "title": "«Ирээдүйг аварсан аялал» хүүхдийн жүжиг",
-      "titleMn": "«ИРЭЭДҮЙГ АВАРСАН АЯЛАЛ» хүүхдийн жүжиг",
-      "titleEn": "The Journey That Saved the Future: a children's play",
-      "start": "2026-12-21T15:00",
-      "end": "2026-12-26",
-      "allDay": false,
-      "location": "Монгол Улсын Хүүхэлдэйн Театр",
-      "locationEn": "State Puppet Theatre of Mongolia",
-      "description": "A children's play about the environment: in a polluted 2056, a scientist and three children travel back in time to save the Earth. Daily from 21 to 26 December.",
-      "cost": "from 20,000₮",
-      "category": "Kids & Family",
-      "tags": [
-        "kids",
-        "theatre",
-        "environment",
-        "хүүхдийн жүжиг"
-      ],
-      "url": "https://www.ticket.mn/event/3340",
-      "sourceName": "Ticket.mn",
-      "image": "https://www.ticket.mn/files/concerts/sliders/AIMAG-TsERGIIN-TsOLTOI-BOLON-ZALUU-BOKhChUUDIIN-BARILDAAN-7.png"
-    },
-    {
       "id": "urlag-2026-12-23-ony-shildeg-buteel-2026",
       "title": "«Оны шилдэг бүтээл-2026» үзэсгэлэн",
       "titleMn": "«Оны шилдэг бүтээл-2026» үзэсгэлэн",
@@ -398,30 +352,6 @@
       "url": "https://urlag.mn/post/166663",
       "sourceName": "Urlag.mn",
       "image": "https://urlag.mn/wp-content/uploads/2026/12/6-17.jpg"
-    },
-    {
-      "id": "bilet-2026-12-24-christmas-charlie-brown-fat-cat",
-      "title": "A Christmas with Charlie Brown",
-      "titleMn": "A Christmas with Charlie Brown",
-      "titleEn": "A Christmas with Charlie Brown",
-      "start": "2026-12-23T21:00",
-      "end": "2026-12-26",
-      "allDay": false,
-      "location": "Fat Cat Jazz Club",
-      "locationEn": "Fat Cat Jazz Club",
-      "description": "Four evenings of holiday jazz inspired by the \"A Charlie Brown Christmas\" soundtrack, with Uilen (vocals), Dodi (piano), Billy (bass) and Bondo (drums). On 23, 24, 25 and 26 December, from 21:00. Ages 18+ (16–17 with a parent).",
-      "cost": "from 45,000₮",
-      "category": "Music & Performance",
-      "tags": [
-        "jazz",
-        "christmas",
-        "live music",
-        "жазз"
-      ],
-      "url": "https://bilet.mn/e/ext-fatcatjazzclub-com-fca046742a5a",
-      "sourceName": "bilet.mn",
-      "lat": 47.915201,
-      "lng": 106.917441
     },
     {
       "id": "eguur-2026-12-24-freestyle-wrestling-national-championship",
@@ -493,52 +423,6 @@
       "url": "https://urlag.mn/post/166893",
       "sourceName": "Urlag.mn",
       "image": "https://urlag.mn/wp-content/uploads/2026/12/0-10-5.jpg"
-    },
-    {
-      "id": "bilet-2026-12-26-snow-melody-2027",
-      "title": "SNOW MELODY 2027 – Шинэ жилийн баярын концерт",
-      "titleMn": "Шинэ жилийн баярын концерт",
-      "titleEn": "Snow Melody 2027: New Year concert",
-      "start": "2026-12-26T16:00",
-      "allDay": false,
-      "location": "Соёлын төв өргөө",
-      "locationEn": "Central Cultural Palace",
-      "description": "The State Philharmonic's 11th yearly New Year concert of holiday and winter music, with the morin khuur orchestra conducted by N. Jigjiddorj and guest singers B. Sarantuya, U. Uyanga, N. Naranbaatar and B. Odmandakh.",
-      "cost": "from 60,000₮",
-      "category": "Music & Performance",
-      "tags": [
-        "concert",
-        "new year",
-        "morin khuur",
-        "шинэ жил"
-      ],
-      "url": "https://bilet.mn/e/ext-ticket-mn-da7920701c61",
-      "sourceName": "bilet.mn",
-      "lat": 47.919491,
-      "lng": 106.919385,
-      "image": "https://ticket.mn/files/concerts/sliders/AIMAG-TsERGIIN-TsOLTOI-BOLON-ZALUU-BOKhChUUDIIN-BARILDAAN-37.png"
-    },
-    {
-      "id": "ticketmn-2026-12-26-candlelight-christmas-classics",
-      "title": "Candlelight Concert \"Christmas Classics\"",
-      "titleMn": "Candlelight Concert \"Christmas Classics\"",
-      "titleEn": "Candlelight Concert: Christmas Classics",
-      "start": "2026-12-26T20:00",
-      "allDay": false,
-      "location": "Зам тээврийн яам, Их нүүдэл танхим",
-      "locationEn": "Ministry of Road and Transport, Ikh Nuudel Hall",
-      "description": "An evening of classical pieces and Christmas tunes played by candlelight.",
-      "cost": "from 110,000₮",
-      "category": "Music & Performance",
-      "tags": [
-        "concert",
-        "classical",
-        "christmas",
-        "тоглолт"
-      ],
-      "url": "https://www.ticket.mn/event/3370",
-      "sourceName": "Ticket.mn",
-      "image": "https://www.ticket.mn/files/concerts/sliders/AIMAG-TsERGIIN-TsOLTOI-BOLON-ZALUU-BOKhChUUDIIN-BARILDAAN-38.png"
     },
     {
       "id": "urlag-2026-12-27-jojo-night-of-a-thousand-lights",
