@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T06:53:40+08:00",
+  "updatedAt": "2026-12-27T07:05:27+08:00",
   "publishers": [
     {
       "name": "MONTSAME",
@@ -659,6 +659,29 @@
       ],
       "url": "https://talon.mn/event-groups/the-league",
       "sourceName": "talon.mn"
+    },
+    {
+      "id": "bilet-2026-12-31-posthaus-new-year-narbar",
+      "title": "Posthaus [New Year Edition]",
+      "titleMn": "Posthaus [New Year Edition]",
+      "titleEn": "Posthaus [New Year Edition]",
+      "start": "2026-12-31T23:00",
+      "end": "2027-01-01T04:00",
+      "allDay": false,
+      "location": "NARBAR",
+      "locationEn": "NARBAR",
+      "description": "Posthaus's New Year's Eve DJ night at NARBAR with ELC.TSOGTT (vinyl set), SKHNA b2b DEENA, EAUXING b2b COOLSCHEISSE, WAHYAHSEH b2b BAYR and MC MONKE, plus visuals. Standing, doors 23:00, bar until 04:00. Ages 21+ with ID; online pre-registration, limited tickets.",
+      "cost": "from 20,000₮",
+      "category": "Music & Performance",
+      "tags": [
+        "club night",
+        "DJ",
+        "New Year's Eve",
+        "21+",
+        "шинэ жил"
+      ],
+      "url": "https://bilet.mn/e/ext-narbar-mn-a5213727a798",
+      "sourceName": "bilet.mn"
     },
     {
       "id": "urgoo-2027-01-01-artificial",
