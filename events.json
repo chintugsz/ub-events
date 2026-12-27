@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T06:53:43+08:00",
+  "updatedAt": "2026-12-28T07:03:45+08:00",
   "publishers": [
     {
       "name": "MONTSAME",
@@ -256,6 +256,27 @@
       "image": "https://urlag.mn/wp-content/uploads/2026/12/6-17.jpg"
     },
     {
+      "id": "urlag-2026-12-24-tumen-sureg-bazarvaan",
+      "title": "С.Базарваань «Түмэн сүрэг» үзэсгэлэн",
+      "titleMn": "Зураач С.Базарваань «Түмэн сүрэг» бие даасан үзэсгэлэн",
+      "titleEn": "\"Tümen Süreg\" (Ten Thousand Herds): paintings by S. Bazarvaan",
+      "start": "2026-12-24",
+      "end": "2027-01-09",
+      "allDay": true,
+      "location": "Hue арт галерей",
+      "locationEn": "Hue Art Gallery",
+      "description": "A solo show of paintings by S. Bazarvaan on the spirit and temperament of Mongolian horses, in contemporary technique and colour. Open until 9 January.",
+      "category": "Arts & Museums",
+      "tags": [
+        "exhibition",
+        "painting",
+        "horses",
+        "үзэсгэлэн"
+      ],
+      "url": "https://urlag.mn/post/166800",
+      "sourceName": "Urlag.mn"
+    },
+    {
       "id": "urlag-2026-12-25-bogd-khaany-zarlig-lunden",
       "title": "«Богд хааны зарлиг, лүндэн» үзэсгэлэн",
       "titleMn": "«Богд хааны зарлиг, лүндэн» үзэсгэлэн",
@@ -429,6 +450,28 @@
       "image": "https://api.ubcomedy.mn/uploads/1797911423630_cover_cover2.png"
     },
     {
+      "id": "bilet-2026-12-30-temka-band-ft-martin-fat-cat",
+      "title": "Temka's band ft. Martin",
+      "titleMn": "Temka's band ft. Martin",
+      "titleEn": "Temka's band ft. Martin: last jazz night of 2026",
+      "start": "2026-12-30T21:00",
+      "allDay": false,
+      "location": "Fat Cat Jazz Club",
+      "locationEn": "Fat Cat Jazz Club",
+      "description": "Fat Cat's last concert of 2026: live jazz with Temka on saxophone and the band, featuring Martin. Ages 18+ (16–17 with a parent).",
+      "cost": "from 45,000₮",
+      "category": "Music & Performance",
+      "tags": [
+        "jazz",
+        "live music",
+        "жазз"
+      ],
+      "url": "https://bilet.mn/e/ext-fatcatjazzclub-com-96fbdb2e9f8d",
+      "sourceName": "bilet.mn",
+      "lat": 47.915201,
+      "lng": 106.917441
+    },
+    {
       "id": "mnb-2026-12-31-ulaanbaatar-mungun-shunu-2026",
       "title": "«Улаанбаатарын мөнгөн шөнө 2026» цэнгүүн",
       "titleMn": "«Улаанбаатарын мөнгөн шөнө 2026» цэнгүүн",
@@ -496,30 +539,6 @@
       "url": "https://bilet.mn/e/ext-narbar-mn-a5213727a798",
       "sourceName": "bilet.mn",
       "image": "https://cdnp.cody.mn/spree/images/3885103/product/12.31.jpg?1798265071"
-    },
-    {
-      "id": "urgoo-2027-01-01-artificial",
-      "title": "Artificial",
-      "titleMn": "Artificial",
-      "titleEn": "Artificial",
-      "start": "2027-01-01",
-      "allDay": true,
-      "location": "Өргөө кино театр",
-      "locationEn": "Urgoo Cinema",
-      "description": "A comedy-drama drawn from recent history (2 h 20 min, PG-13). Opens at Urgoo cinemas.",
-      "category": "Film",
-      "tags": [
-        "film",
-        "comedy",
-        "drama",
-        "кино",
-        "нээлт"
-      ],
-      "url": "https://new.urgoo.mn/movies/HO00001187",
-      "sourceName": "Urgoo Cinema",
-      "lat": 47.923515,
-      "lng": 106.87492,
-      "image": "https://new.urgoo.mn/movies/HO00001187/opengraph-image-122a59?9de437aa37addad2"
     },
     {
       "id": "mba-2027-01-01-the-league-games",
