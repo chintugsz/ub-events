@@ -541,7 +541,8 @@
       "url": "https://new.urgoo.mn/movies/HO00001198",
       "sourceName": "Urgoo Cinema",
       "lat": 47.923515,
-      "lng": 106.87492
+      "lng": 106.87492,
+      "image": "https://new.urgoo.mn/movies/HO00001198/opengraph-image-122a59?9de437aa37addad2"
     },
     {
       "id": "mba-2027-01-01-the-league-games",
@@ -702,7 +703,8 @@
       "url": "https://new.urgoo.mn/movies/HO00001199",
       "sourceName": "Urgoo Cinema",
       "lat": 47.923515,
-      "lng": 106.87492
+      "lng": 106.87492,
+      "image": "https://new.urgoo.mn/movies/HO00001199/opengraph-image-122a59?9de437aa37addad2"
     },
     {
       "id": "urgoo-2027-01-08-pendulum",
