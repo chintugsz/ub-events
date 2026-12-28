@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T07:03:45+08:00",
+  "updatedAt": "2026-12-29T06:53:49+08:00",
   "publishers": [
     {
       "name": "MONTSAME",
@@ -300,28 +300,6 @@
       "url": "https://urlag.mn/post/166893",
       "sourceName": "Urlag.mn",
       "image": "https://urlag.mn/wp-content/uploads/2026/12/0-10-5.jpg"
-    },
-    {
-      "id": "showticket-2026-12-28-shine-jiliin-shidet-ulger",
-      "title": "«Шинэ жилийн шидэт үлгэр» хүүхдийн жүжиг",
-      "titleMn": "«ШИНЭ ЖИЛИЙН ШИДЭТ ҮЛГЭР»",
-      "titleEn": "A Magic New Year Tale: a children's play",
-      "start": "2026-12-28T14:00",
-      "allDay": false,
-      "location": "Жанжин клуб, Баянзүрх дүүрэг",
-      "locationEn": "Janjin Club, Bayanzürkh district",
-      "description": "A 60-minute New Year play for primary and middle-school children about light and darkness, friendship and magic. Ages 6+.",
-      "cost": "from 25,000₮",
-      "category": "Kids & Family",
-      "tags": [
-        "kids",
-        "theatre",
-        "new year",
-        "шинэ жил"
-      ],
-      "url": "https://www.showticket.mn/events/sine-ziliin-sidet-ulger-ipecw",
-      "sourceName": "showticket.mn",
-      "image": "https://showbox-image.b-cdn.net/images/showticket/events/2026/12/485d45d5-2d8a-4364-8365-d689a7aaf657.png"
     },
     {
       "id": "talon-2026-12-29-mba-cup-final-round",
