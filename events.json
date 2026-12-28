@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T06:53:49+08:00",
+  "updatedAt": "2026-12-29T07:07:24+08:00",
   "publishers": [
     {
       "name": "MONTSAME",
@@ -451,32 +451,6 @@
       "lng": 106.917441
     },
     {
-      "id": "mnb-2026-12-31-ulaanbaatar-mungun-shunu-2026",
-      "title": "«Улаанбаатарын мөнгөн шөнө 2026» цэнгүүн",
-      "titleMn": "«Улаанбаатарын мөнгөн шөнө 2026» цэнгүүн",
-      "titleEn": "Ulaanbaatar Silver Night 2026: New Year's Eve on the square",
-      "start": "2026-12-31",
-      "allDay": true,
-      "location": "Сүхбаатарын талбай",
-      "locationEn": "Sükhbaatar Square",
-      "description": "The city's free open-air New Year's Eve party with live performances on Sükhbaatar Square. Afterwards, buses on 18 routes from the square are free.",
-      "cost": "Free",
-      "category": "Music & Performance",
-      "tags": [
-        "new year",
-        "New Year's Eve",
-        "concert",
-        "free",
-        "шинэ жил",
-        "мөнгөн шөнө"
-      ],
-      "url": "https://www.mnb.mn/article/mungun-shunu-tsenguund-oroltsson-khumuust-niitiin-teever-18-chigleld-une-tulburgui-uilchilne-9688",
-      "sourceName": "MNB",
-      "lat": 47.919045,
-      "lng": 106.91755,
-      "image": "https://assets.mnb.mn/media/2026/12/70dbc34a2b1e-image.full.webp"
-    },
-    {
       "id": "mba-2026-12-31-the-league-games",
       "title": "The League: сагсан бөмбөгийн тоглолтууд (12/31)",
       "titleMn": "Сагсан бөмбөгийн Үндэсний дээд лиг",
@@ -494,6 +468,32 @@
       ],
       "url": "https://talon.mn/event-groups/the-league",
       "sourceName": "talon.mn"
+    },
+    {
+      "id": "mnb-2026-12-31-ulaanbaatar-mungun-shunu-2026",
+      "title": "«Улаанбаатарын мөнгөн шөнө 2026» цэнгүүн",
+      "titleMn": "«Улаанбаатарын мөнгөн шөнө 2026» цэнгүүн",
+      "titleEn": "Ulaanbaatar Silver Night 2026: New Year's Eve on the square",
+      "start": "2026-12-31T20:00",
+      "allDay": false,
+      "location": "Сүхбаатарын талбай",
+      "locationEn": "Sükhbaatar Square",
+      "description": "The city's free open-air New Year's Eve party with live performances on Sükhbaatar Square, from 20:00. Nearby roads close from 22:00; afterwards, buses on 18 routes from the square are free.",
+      "cost": "Free",
+      "category": "Music & Performance",
+      "tags": [
+        "new year",
+        "New Year's Eve",
+        "concert",
+        "free",
+        "шинэ жил",
+        "мөнгөн шөнө"
+      ],
+      "url": "https://www.mnb.mn/article/mungun-shunu-tsenguund-oroltsson-khumuust-niitiin-teever-18-chigleld-une-tulburgui-uilchilne-9688",
+      "sourceName": "MNB",
+      "lat": 47.919045,
+      "lng": 106.91755,
+      "image": "https://assets.mnb.mn/media/2026/12/70dbc34a2b1e-image.full.webp"
     },
     {
       "id": "bilet-2026-12-31-posthaus-new-year-narbar",
@@ -518,6 +518,30 @@
       "url": "https://bilet.mn/e/ext-narbar-mn-a5213727a798",
       "sourceName": "bilet.mn",
       "image": "https://cdnp.cody.mn/spree/images/3885103/product/12.31.jpg?1798265071"
+    },
+    {
+      "id": "urgoo-2027-01-01-namaig-egchee-gej-duudaarai",
+      "title": "Намайг эгчээ гэж дуудаарай",
+      "titleMn": "Намайг эгчээ гэж дуудаарай",
+      "titleEn": "Call Me Sister (Namaig Egchee Gej Duudaarai)",
+      "start": "2027-01-01",
+      "allDay": true,
+      "location": "Өргөө кино театр",
+      "locationEn": "Urgoo Cinema",
+      "description": "Mongolian comedy-drama (1 h 51 min, PG): a strict retiree, Badamaa, and Ryan, a young man who dreams of making games, get past their misunderstandings and form a bond that changes both their lives. Opens at Urgoo cinemas.",
+      "category": "Film",
+      "tags": [
+        "film",
+        "comedy",
+        "drama",
+        "Mongolian film",
+        "кино",
+        "нээлт"
+      ],
+      "url": "https://new.urgoo.mn/movies/HO00001198",
+      "sourceName": "Urgoo Cinema",
+      "lat": 47.923515,
+      "lng": 106.87492
     },
     {
       "id": "mba-2027-01-01-the-league-games",
@@ -655,6 +679,30 @@
       ],
       "url": "https://talon.mn/event-groups/the-league",
       "sourceName": "talon.mn"
+    },
+    {
+      "id": "urgoo-2027-01-07-khuviin-bie-khamgaalagchid",
+      "title": "Хувийн бие хамгаалагчид",
+      "titleMn": "Хувийн бие хамгаалагчид",
+      "titleEn": "Private Bodyguards (Khuviin Bie Khamgaalagchid)",
+      "start": "2027-01-07",
+      "allDay": true,
+      "location": "Өргөө кино театр",
+      "locationEn": "Urgoo Cinema",
+      "description": "Mongolian action comedy (1 h 56 min, PG-13): two young men who run a security firm agree to protect a YouTuber, Misheel, whose mysterious request hides some danger. Opens at Urgoo cinemas.",
+      "category": "Film",
+      "tags": [
+        "film",
+        "action",
+        "comedy",
+        "Mongolian film",
+        "кино",
+        "нээлт"
+      ],
+      "url": "https://new.urgoo.mn/movies/HO00001199",
+      "sourceName": "Urgoo Cinema",
+      "lat": 47.923515,
+      "lng": 106.87492
     },
     {
       "id": "urgoo-2027-01-08-pendulum",
