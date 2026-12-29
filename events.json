@@ -1005,7 +1005,8 @@
       "url": "https://bilet.mn/e/ext-ticket-mn-50f88cd493d1",
       "sourceName": "bilet.mn",
       "lat": 47.919491,
-      "lng": 106.919385
+      "lng": 106.919385,
+      "image": "https://ticket.mn/files/concerts/sliders/1-10.png"
     }
   ]
 }
