@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T07:07:24+08:00",
+  "updatedAt": "2026-12-30T06:53:47+08:00",
   "publishers": [
     {
       "name": "MONTSAME",
@@ -300,47 +300,6 @@
       "url": "https://urlag.mn/post/166893",
       "sourceName": "Urlag.mn",
       "image": "https://urlag.mn/wp-content/uploads/2026/12/0-10-5.jpg"
-    },
-    {
-      "id": "talon-2026-12-29-mba-cup-final-round",
-      "title": "МСБХ-ны холбооны цом: шигшээ шатны тоглолтууд",
-      "titleMn": "МСБХ-ны Холбооны цомын тэмцээний шигшээ шатны тоглолтууд",
-      "titleEn": "MBA Federation Cup: final-round games",
-      "start": "2026-12-29T14:00",
-      "allDay": false,
-      "location": "M Bank Arena",
-      "locationEn": "M Bank Arena",
-      "description": "The final-round games of the Mongolian Basketball Federation Cup at M Bank Arena, from 14:00. Tickets on talon.mn.",
-      "category": "Sports",
-      "tags": [
-        "basketball",
-        "cup",
-        "сагсан бөмбөг"
-      ],
-      "url": "https://talon.mn/event-groups/mba-cup-2026",
-      "sourceName": "talon.mn",
-      "image": "https://talon-bucket-s3.s3.ap-southeast-1.amazonaws.com/event-groups/e8171fdd-71d9-419f-a873-c7030551cba9/c208f2e5-b1d9-4324-9bf0-15dfcf1a8603.jpg"
-    },
-    {
-      "id": "allevents-2026-12-29-arc-new-years-run",
-      "title": "ARC New Year's Run",
-      "titleMn": "ARC шинэ жилийн гүйлт",
-      "titleEn": "ARC New Year's Run",
-      "start": "2026-12-29T17:00",
-      "end": "2026-12-29T21:00",
-      "allDay": false,
-      "location": "Double Shot Coffee & Cocktail, Чингисийн өргөн чөлөө",
-      "locationEn": "Double Shot Coffee & Cocktail, Chinggis Avenue",
-      "description": "A festive 3 km year-end group run from Double Shot to Sükhbaatar Square and back, with a look back at 2026 and the 2027 runners' calendar. Meet at 17:00.",
-      "category": "Sports",
-      "tags": [
-        "running",
-        "group run",
-        "new year",
-        "гүйлт"
-      ],
-      "url": "https://allevents.in/ulaanbaatar/arc-new-years-run/200031355819848",
-      "sourceName": "allevents.in"
     },
     {
       "id": "allevents-2026-12-30-food-lovers-meetup-2",
