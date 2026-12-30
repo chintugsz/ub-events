@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T06:53:45+08:00",
+  "updatedAt": "2026-12-31T07:02:59+08:00",
   "publishers": [
     {
       "name": "MONTSAME",
@@ -156,6 +156,10 @@
     {
       "name": "showticket.mn",
       "url": "https://www.showticket.mn"
+    },
+    {
+      "name": "Global AI Community",
+      "url": "https://globalai.community"
     }
   ],
   "events": [
@@ -657,6 +661,29 @@
       "sourceName": "talon.mn"
     },
     {
+      "id": "globalai-2027-01-14-ignite-localhost-ulaanbaatar",
+      "title": "Ignite //localhost – Ulaanbaatar",
+      "titleMn": "Ignite //localhost – Улаанбаатар",
+      "titleEn": "Ignite //localhost – Ulaanbaatar",
+      "start": "2027-01-14T18:00",
+      "end": "2027-01-14T20:45",
+      "allDay": false,
+      "location": "Empasoft Academy, Бага тойруу",
+      "locationEn": "Empasoft Academy, Baga Toiruu street",
+      "description": "The Global AI Ulaanbaatar community brings the best of Microsoft Ignite to local developers. Free and in person; registration required on the event page.",
+      "cost": "Free",
+      "category": "Talks & Learning",
+      "tags": [
+        "tech",
+        "AI",
+        "developers",
+        "meetup",
+        "free"
+      ],
+      "url": "https://globalai.community/e/nwdberkj",
+      "sourceName": "Global AI Community"
+    },
+    {
       "id": "bilet-2027-01-14-mendbayar-second-concert",
       "title": "«Мэндбаяр» Second Concert",
       "titleMn": "«Мэндбаяр» Second Concert",
@@ -782,6 +809,27 @@
       ],
       "url": "https://talon.mn/event-groups/the-league",
       "sourceName": "talon.mn"
+    },
+    {
+      "id": "ticketmn-2027-01-20-nukhurlul-joint-concert",
+      "title": "«Нөхөрлөл» хамтарсан тоглолт",
+      "titleMn": "«НӨХӨРЛӨЛ» хамтарсан тоглолт",
+      "titleEn": "\"Nökhörlöl\" (Friendship): joint concert",
+      "start": "2027-01-20",
+      "allDay": true,
+      "location": "Монгол бөхийн өргөө",
+      "locationEn": "Mongolian Wrestling Palace",
+      "description": "A joint concert by State Honoured Artist Ya. Gerelchuluun with D. Naidandorj, E. Chinbayar and B. Bold.",
+      "category": "Music & Performance",
+      "tags": [
+        "concert",
+        "Mongolian songs",
+        "тоглолт"
+      ],
+      "url": "https://www.ticket.mn/event/3390",
+      "sourceName": "Ticket.mn",
+      "lat": 47.917851,
+      "lng": 106.935278
     },
     {
       "id": "bilet-2027-01-21-zayaa-duuren-mongol",
