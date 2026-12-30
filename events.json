@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T07:10:40+08:00",
+  "updatedAt": "2026-12-31T06:53:45+08:00",
   "publishers": [
     {
       "name": "MONTSAME",
@@ -185,30 +185,6 @@
       "image": "https://urlag.mn/wp-content/uploads/2026/11/849161361_28580265641637291_1615130788737943141_n.jpg"
     },
     {
-      "id": "ticketmn-2026-12-12-tsumuukhei-ballet",
-      "title": "П.И.Чайковский \"Цөмөөхэй\" балет",
-      "titleMn": "\"Цөмөөхэй\" балет",
-      "titleEn": "Tchaikovsky's \"The Nutcracker\" (ballet)",
-      "start": "2026-12-12",
-      "end": "2026-12-30",
-      "allDay": true,
-      "location": "Соёлын төв өргөө",
-      "locationEn": "Central Cultural Palace",
-      "description": "Tchaikovsky's ballet \"The Nutcracker\", staged by People's Artist and Cultural Envoy D. Altankhuyag. On 12, 13, 28, 29 and 30 December.",
-      "category": "Music & Performance",
-      "tags": [
-        "ballet",
-        "classical",
-        "Tchaikovsky",
-        "балет"
-      ],
-      "url": "https://www.ticket.mn/event/3322",
-      "sourceName": "Ticket.mn",
-      "lat": 47.919491,
-      "lng": 106.919385,
-      "image": "https://www.ticket.mn/files/concerts/sliders/Untitled-Design-2026-10-29T180048.183.png"
-    },
-    {
       "id": "urlag-2026-12-18-nairamdal-druzhba-105",
       "title": "«Найрамдал-Дружба: 105 жил» тусгай үзэсгэлэн",
       "titleMn": "«Найрамдал-Дружба: 105 жил» тусгай үзэсгэлэн",
@@ -300,114 +276,6 @@
       "url": "https://urlag.mn/post/166893",
       "sourceName": "Urlag.mn",
       "image": "https://urlag.mn/wp-content/uploads/2026/12/0-10-5.jpg"
-    },
-    {
-      "id": "allevents-2026-12-30-food-lovers-meetup-2",
-      "title": "Food Lovers Meetup Ulaanbaatar #2",
-      "titleMn": "Улаанбаатарын Хоолны Хүрээллийн Уулзалт #2",
-      "titleEn": "Food Lovers Meetup Ulaanbaatar #2",
-      "start": "2026-12-30",
-      "allDay": true,
-      "location": "DeQuattro by Rosewood",
-      "locationEn": "DeQuattro by Rosewood",
-      "description": "A social meetup for food lovers, run by Nomade Table. Check the event page for the time.",
-      "category": "Community & Civic",
-      "tags": [
-        "food",
-        "meetup",
-        "social",
-        "хоол"
-      ],
-      "url": "https://allevents.in/ulaanbaatar/food-lovers-meetup-ulaanbaatar-2-Улаанбаатарын-Хоолны-Хүрээллийн-Уулзалт/200029938130242",
-      "sourceName": "allevents.in"
-    },
-    {
-      "id": "mba-2026-12-30-the-league-games",
-      "title": "The League: сагсан бөмбөгийн тоглолтууд (12/30)",
-      "titleMn": "Сагсан бөмбөгийн Үндэсний дээд лиг",
-      "titleEn": "The League: national basketball games (30 Dec)",
-      "start": "2026-12-30T13:00",
-      "allDay": false,
-      "location": "M Bank Arena",
-      "locationEn": "M Bank Arena",
-      "description": "Mongolian Basketball Federation top-league (2026/27) game day at M Bank Arena, from 13:00. Tickets on talon.mn.",
-      "category": "Sports",
-      "tags": [
-        "basketball",
-        "The League",
-        "сагсан бөмбөг"
-      ],
-      "url": "https://talon.mn/event-groups/the-league",
-      "sourceName": "talon.mn"
-    },
-    {
-      "id": "ticketmn-2026-12-30-movie-motivation-invictus",
-      "title": "Movie Motivation: Invictus",
-      "titleMn": "MOVIE MOTIVATION | INVICTUS",
-      "titleEn": "Movie Motivation: Invictus",
-      "start": "2026-12-30T19:00",
-      "allDay": false,
-      "location": "Skywing Center, 4 давхар, Зайсан",
-      "locationEn": "Skywing Center, 4th floor, Zaisan",
-      "description": "A screening of Invictus, the true story of Nelson Mandela and rugby captain François Pienaar, followed by a talk on leadership, unity and forgiveness.",
-      "cost": "from 50,000₮",
-      "category": "Film",
-      "tags": [
-        "film",
-        "screening",
-        "talk",
-        "leadership",
-        "кино"
-      ],
-      "url": "https://www.ticket.mn/event/3383",
-      "sourceName": "Ticket.mn",
-      "image": "https://www.ticket.mn/files/concerts/sliders/AIMAG-TsERGIIN-TsOLTOI-BOLON-ZALUU-BOKhChUUDIIN-BARILDAAN-50.png"
-    },
-    {
-      "id": "bilet-2026-12-30-beegii-headline-show",
-      "title": "Beegii's Headline Show",
-      "titleMn": "Бээгийн хэдлайн шоу",
-      "titleEn": "Beegii's Headline Show",
-      "start": "2026-12-30T20:00",
-      "allDay": false,
-      "location": "UB Comedy Club",
-      "locationEn": "UB Comedy Club",
-      "description": "A one-night stand-up special headlined by comedian Beegii. Ages 18+.",
-      "cost": "from 33,000₮",
-      "category": "Music & Performance",
-      "tags": [
-        "comedy",
-        "stand-up",
-        "18+",
-        "инээдмийн шоу"
-      ],
-      "url": "https://bilet.mn/e/ext-ubcomedy-mn-df4ad7dafd09",
-      "sourceName": "bilet.mn",
-      "lat": 47.914007,
-      "lng": 106.908807,
-      "image": "https://api.ubcomedy.mn/uploads/1797911423630_cover_cover2.png"
-    },
-    {
-      "id": "bilet-2026-12-30-temka-band-ft-martin-fat-cat",
-      "title": "Temka's band ft. Martin",
-      "titleMn": "Temka's band ft. Martin",
-      "titleEn": "Temka's band ft. Martin: last jazz night of 2026",
-      "start": "2026-12-30T21:00",
-      "allDay": false,
-      "location": "Fat Cat Jazz Club",
-      "locationEn": "Fat Cat Jazz Club",
-      "description": "Fat Cat's last concert of 2026: live jazz with Temka on saxophone and the band, featuring Martin. Ages 18+ (16–17 with a parent).",
-      "cost": "from 45,000₮",
-      "category": "Music & Performance",
-      "tags": [
-        "jazz",
-        "live music",
-        "жазз"
-      ],
-      "url": "https://bilet.mn/e/ext-fatcatjazzclub-com-96fbdb2e9f8d",
-      "sourceName": "bilet.mn",
-      "lat": 47.915201,
-      "lng": 106.917441
     },
     {
       "id": "mba-2026-12-31-the-league-games",
