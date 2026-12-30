@@ -681,7 +681,8 @@
         "free"
       ],
       "url": "https://globalai.community/e/nwdberkj",
-      "sourceName": "Global AI Community"
+      "sourceName": "Global AI Community",
+      "image": "https://globalai.community/e/nwdberkj/share.png?v=8c64d399b0d9"
     },
     {
       "id": "bilet-2027-01-14-mendbayar-second-concert",
@@ -829,7 +830,8 @@
       "url": "https://www.ticket.mn/event/3390",
       "sourceName": "Ticket.mn",
       "lat": 47.917851,
-      "lng": 106.935278
+      "lng": 106.935278,
+      "image": "https://www.ticket.mn/files/concerts/sliders/N_1200X630-copy.jpg"
     },
     {
       "id": "bilet-2027-01-21-zayaa-duuren-mongol",
