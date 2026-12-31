@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T07:02:59+08:00",
+  "updatedAt": "2027-01-01T06:53:40+08:00",
   "publishers": [
     {
       "name": "MONTSAME",
@@ -213,29 +213,6 @@
       "image": "https://urlag.mn/wp-content/uploads/2026/12/2-5-7.jpg"
     },
     {
-      "id": "urlag-2026-12-23-ony-shildeg-buteel-2026",
-      "title": "«Оны шилдэг бүтээл-2026» үзэсгэлэн",
-      "titleMn": "«Оны шилдэг бүтээл-2026» үзэсгэлэн",
-      "titleEn": "Best Works of the Year 2026 exhibition",
-      "start": "2026-12-23",
-      "end": "2026-12-31",
-      "allDay": true,
-      "location": "Монголын урчуудын эвлэлийн галерей",
-      "locationEn": "Union of Mongolian Artists gallery",
-      "description": "The Artists' Union's year-end show: 91 works by 77 artists, from painting and sculpture to engraving, drawing, applied art and repoussé. Open until 31 December.",
-      "category": "Arts & Museums",
-      "tags": [
-        "exhibition",
-        "art",
-        "painting",
-        "sculpture",
-        "үзэсгэлэн"
-      ],
-      "url": "https://urlag.mn/post/166663",
-      "sourceName": "Urlag.mn",
-      "image": "https://urlag.mn/wp-content/uploads/2026/12/6-17.jpg"
-    },
-    {
       "id": "urlag-2026-12-24-tumen-sureg-bazarvaan",
       "title": "С.Базарваань «Түмэн сүрэг» үзэсгэлэн",
       "titleMn": "Зураач С.Базарваань «Түмэн сүрэг» бие даасан үзэсгэлэн",
@@ -280,51 +257,6 @@
       "url": "https://urlag.mn/post/166893",
       "sourceName": "Urlag.mn",
       "image": "https://urlag.mn/wp-content/uploads/2026/12/0-10-5.jpg"
-    },
-    {
-      "id": "mba-2026-12-31-the-league-games",
-      "title": "The League: сагсан бөмбөгийн тоглолтууд (12/31)",
-      "titleMn": "Сагсан бөмбөгийн Үндэсний дээд лиг",
-      "titleEn": "The League: national basketball games (31 Dec)",
-      "start": "2026-12-31T11:00",
-      "allDay": false,
-      "location": "M Bank Arena",
-      "locationEn": "M Bank Arena",
-      "description": "Mongolian Basketball Federation top-league (2026/27) game day at M Bank Arena on New Year's Eve, from 11:00. Tickets on talon.mn.",
-      "category": "Sports",
-      "tags": [
-        "basketball",
-        "The League",
-        "сагсан бөмбөг"
-      ],
-      "url": "https://talon.mn/event-groups/the-league",
-      "sourceName": "talon.mn"
-    },
-    {
-      "id": "mnb-2026-12-31-ulaanbaatar-mungun-shunu-2026",
-      "title": "«Улаанбаатарын мөнгөн шөнө 2026» цэнгүүн",
-      "titleMn": "«Улаанбаатарын мөнгөн шөнө 2026» цэнгүүн",
-      "titleEn": "Ulaanbaatar Silver Night 2026: New Year's Eve on the square",
-      "start": "2026-12-31T20:00",
-      "allDay": false,
-      "location": "Сүхбаатарын талбай",
-      "locationEn": "Sükhbaatar Square",
-      "description": "The city's free open-air New Year's Eve party on Sükhbaatar Square from 20:00, with B. Sarantuya, rapper Tsetse, Ginjin, Enerel, The Lemons and the Bayan Mongol ensemble. Nearby roads close 22:00–00:00; free buses on 18 routes run from the square from 00:30.",
-      "cost": "Free",
-      "category": "Music & Performance",
-      "tags": [
-        "new year",
-        "New Year's Eve",
-        "concert",
-        "free",
-        "шинэ жил",
-        "мөнгөн шөнө"
-      ],
-      "url": "https://www.mnb.mn/article/mungun-shunu-tsenguund-oroltsson-khumuust-niitiin-teever-18-chigleld-une-tulburgui-uilchilne-9688",
-      "sourceName": "MNB",
-      "lat": 47.919045,
-      "lng": 106.91755,
-      "image": "https://assets.mnb.mn/media/2026/12/70dbc34a2b1e-image.full.webp"
     },
     {
       "id": "bilet-2026-12-31-posthaus-new-year-narbar",
