@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T06:53:40+08:00",
+  "updatedAt": "2027-01-01T07:06:25+08:00",
   "publishers": [
     {
       "name": "MONTSAME",
@@ -494,6 +494,46 @@
       "image": "https://new.urgoo.mn/movies/HO00001188/opengraph-image-122a59?9de437aa37addad2"
     },
     {
+      "id": "mba-2027-01-09-the-league-all-star",
+      "title": "The League: Бүх оддын тоглолт (01/09)",
+      "titleMn": "Сагсан бөмбөгийн Үндэсний дээд лигийн Бүх оддын тоглолт",
+      "titleEn": "The League All-Star Game (9 Jan)",
+      "start": "2027-01-09T13:00",
+      "allDay": false,
+      "location": "M Bank Arena",
+      "locationEn": "M Bank Arena",
+      "description": "The national basketball top league's (2026/27) All-Star event at M Bank Arena, from 13:00. Tickets on talon.mn.",
+      "category": "Sports",
+      "tags": [
+        "basketball",
+        "The League",
+        "All-Star",
+        "сагсан бөмбөг"
+      ],
+      "url": "https://talon.mn/event-groups/the-league",
+      "sourceName": "talon.mn"
+    },
+    {
+      "id": "mba-2027-01-10-the-league-all-star",
+      "title": "The League: Бүх оддын тоглолт (01/10)",
+      "titleMn": "Сагсан бөмбөгийн Үндэсний дээд лигийн Бүх оддын тоглолт",
+      "titleEn": "The League All-Star Game (10 Jan)",
+      "start": "2027-01-10T13:00",
+      "allDay": false,
+      "location": "M Bank Arena",
+      "locationEn": "M Bank Arena",
+      "description": "The national basketball top league's (2026/27) All-Star event at M Bank Arena, from 13:00. Tickets on talon.mn.",
+      "category": "Sports",
+      "tags": [
+        "basketball",
+        "The League",
+        "All-Star",
+        "сагсан бөмбөг"
+      ],
+      "url": "https://talon.mn/event-groups/the-league",
+      "sourceName": "talon.mn"
+    },
+    {
       "id": "mba-2027-01-11-the-league-games",
       "title": "The League: сагсан бөмбөгийн тоглолтууд (01/11)",
       "titleMn": "Сагсан бөмбөгийн Үндэсний дээд лиг",
@@ -744,28 +784,6 @@
       "sourceName": "talon.mn"
     },
     {
-      "id": "ticketmn-2027-01-20-nukhurlul-joint-concert",
-      "title": "«Нөхөрлөл» хамтарсан тоглолт",
-      "titleMn": "«НӨХӨРЛӨЛ» хамтарсан тоглолт",
-      "titleEn": "\"Nökhörlöl\" (Friendship): joint concert",
-      "start": "2027-01-20",
-      "allDay": true,
-      "location": "Монгол бөхийн өргөө",
-      "locationEn": "Mongolian Wrestling Palace",
-      "description": "A joint concert by State Honoured Artist Ya. Gerelchuluun with D. Naidandorj, E. Chinbayar and B. Bold.",
-      "category": "Music & Performance",
-      "tags": [
-        "concert",
-        "Mongolian songs",
-        "тоглолт"
-      ],
-      "url": "https://www.ticket.mn/event/3390",
-      "sourceName": "Ticket.mn",
-      "lat": 47.917851,
-      "lng": 106.935278,
-      "image": "https://www.ticket.mn/files/concerts/sliders/N_1200X630-copy.jpg"
-    },
-    {
       "id": "bilet-2027-01-21-zayaa-duuren-mongol",
       "title": "«Заяа дүүрэн Монгол» уран бүтээлийн тоглолт",
       "titleMn": "«ЗАЯА ДҮҮРЭН МОНГОЛ» уран бүтээлийн тоглолт",
@@ -857,6 +875,29 @@
       "lat": 47.919491,
       "lng": 106.919385,
       "image": "https://ticket.mn/files/concerts/sliders/1-10.png"
+    },
+    {
+      "id": "ticketmn-2027-01-31-world-of-classical-music",
+      "title": "The World of Classical Music",
+      "titleMn": "The World of Classical Music",
+      "titleEn": "The World of Classical Music",
+      "start": "2027-01-31T17:00",
+      "allDay": false,
+      "location": "Соёлын төв өргөө",
+      "locationEn": "Central Cultural Palace",
+      "description": "The BN Team Orchestra plays popular classical works by Mozart, Tchaikovsky (The Nutcracker, Swan Lake), Vivaldi (The Four Seasons), Beethoven, Rachmaninoff and Strauss.",
+      "cost": "from 67,000₮",
+      "category": "Music & Performance",
+      "tags": [
+        "concert",
+        "classical",
+        "orchestra",
+        "тоглолт"
+      ],
+      "url": "https://bilet.mn/e/ext-ticket-mn-ab14aa5482a5",
+      "sourceName": "bilet.mn",
+      "lat": 47.919491,
+      "lng": 106.919385
     }
   ]
 }
