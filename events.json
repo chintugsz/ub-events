@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T06:53:46+08:00",
+  "updatedAt": "2027-01-02T07:05:54+08:00",
   "publishers": [
     {
       "name": "MONTSAME",
@@ -691,6 +691,28 @@
       ],
       "url": "https://talon.mn/event-groups/the-league",
       "sourceName": "talon.mn"
+    },
+    {
+      "id": "bilet-2027-01-20-nukhurlul-joint-concert",
+      "title": "«Нөхөрлөл» хамтарсан тоглолт",
+      "titleMn": "«НӨХӨРЛӨЛ» хамтарсан тоглолт",
+      "titleEn": "\"Nökhörlöl\" (Friendship): joint concert",
+      "start": "2027-01-20T19:00",
+      "allDay": false,
+      "location": "Монгол бөхийн өргөө",
+      "locationEn": "Mongolian Wrestling Palace",
+      "description": "A joint concert by State Honoured Artist Ya. Gerelchuluun with D. Naidandorj, E. Chinbayar and B. Bold.",
+      "cost": "from 40,000₮",
+      "category": "Music & Performance",
+      "tags": [
+        "concert",
+        "Mongolian songs",
+        "тоглолт"
+      ],
+      "url": "https://bilet.mn/e/ext-ticket-mn-700f1cba23b2",
+      "sourceName": "bilet.mn",
+      "lat": 47.917851,
+      "lng": 106.935278
     },
     {
       "id": "bilet-2027-01-21-zayaa-duuren-mongol",
